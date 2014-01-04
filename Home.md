@@ -10,7 +10,7 @@ If you are not here and you should be, add yourself!
 |Klára Pešková | @peskk3am | CUNI | dev |
 | Pietari Hyvärinen | @Kallio | CSC | deployment lead |
 | Lassi Lehtinen | @llehtine | CSC | deployment / dev |
-| Ilja Livenson | @livenson | KTH | original architect / dev |
+| Ilja Livenson | @livenson | KTH | dev |
 | Huw Morris | @huwmorris | STFC | dev |
 | Carl Johan Håkansson | @cjhak | KTH | documentation / dev |
 | Urpo Kaila | @ukaila | CSC | security |
