@@ -61,7 +61,7 @@ Registered and unregistered users can use the search field on the B2SHARE home p
 By clicking the down-pointing arrow to the right of the search field, a more specific search form will show up. The form is helpful for specifying search queries and has two search modes, simple and advanced. The default search mode is simple search, which provides an input box where your queries can be typed, followed by a possibility to choose one of the common indexes to search within. Usually it is sufficient to just type some keywords one is interested in and hit return.
 For advanced search, it is possible to specify search fields, use boolean methods in various indices and use regular expressions and other search operators (spans, refersto, citedby), as per the figure below. An extensive search guide is available by clicking the question mark to the left of the search field.
 
-![](/download/attachments/35422741/b2share_search.png?version=1&modificationDate=1387538799925)
+![](images/screenshots/b2share_search.png)
 
 Files can be downloaded by clicking one of the links on the line marked "Fulltext" in the search results.
 
@@ -70,7 +70,7 @@ Register as a user
 
 Users need to be registered in order to upload and share data. To register, go to the [registration page](https://b2share.eudat.eu/youraccount/register) of the B2SHARE website and click the button "Sign up now". In the form you will need to fill in your e-mail address, a user name and password. An email will be sent to the account that you specify, so as to validate the registration.
 
-![](wiki/images/screenshots/b2share_register.png)
+![](images/screenshots/b2share_register.png)
 
 Log in
 ------
@@ -84,11 +84,11 @@ Only registered users can upload data. To upload data, first click "Deposit" in 
 Deposits are done in 3 steps:
 
 1.  Select and upload one or several data resources by first clicking the button marked "Select files" and select a file to upload in the pop-up file browser window. Repeat the process for uploading more than one file. If you make a mistake, it is possible to remove the uploaded copy by clicking the dust-bin to the right of the file name. When ready, click the button marked "Start upload".
-    ![](wiki/images/screenshots/b2share_select_upload.png)
+    ![](images/screenshots/b2share_select_upload.png)
 2.  Select a metadata set to describe the resource(s). Choose the description set which best fits to your data.
-    ![](wiki/images/screenshots/b2share_domain_upload.png)
+    ![](images/screenshots/b2share_domain_upload.png)
 3.  Fill in the metadata form. Fields marked with an asterisk are mandatory. Which fields appear in the form, and which are mandatory, depends on the chosen description set. E.g. for the generic set (like in the figure below), title and description are mandatory fields, while creator, open access, licence, publisher, publication date and tags are optional. Hovering the mouse-pointer over the icon to the right of the field will show a description of the purpose of the field. Clicking the button "Add more details?" will show more metadata fields. When happy with the metadata, deposit the selected resource and its metadata elements by clicking the button "Deposit". The deposit takes a moment to be processed. You will get a reference URL at once.
-    ![](wiki/images/screenshots/b2share_metadata_upload.png)
+    ![](images/screenshots/b2share_metadata_upload.png)
 
 Your account
 ------------
