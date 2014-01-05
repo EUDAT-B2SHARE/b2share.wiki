@@ -11,5 +11,5 @@ Issue Details
 
 The materials we have:
 - [MS Word document on EUON](files/EUON.doc), 
-- [Photoshop logo of EUON](wiki/files/euon-Logo.psd), and 
-- [EPS logo of EUON](wiki/files/euon-Logo.eps)
+- [Photoshop logo of EUON](files/euon-Logo.psd), and 
+- [EPS logo of EUON](files/euon-Logo.eps)
