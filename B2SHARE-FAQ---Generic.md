@@ -1,6 +1,3 @@
-B2SHARE FAQ - Generic
-======================
-
 1. What can I deposit in B2SHARE?
 -----------------------------------------------
 
@@ -69,7 +66,6 @@ Yes, B2SHARE is the place to bridge the gap between citizen scientists
 and researchers to enable and stimulate collaboration and sharing
 research data. 
 
-\
 
  6. Is the data deposited open to anybody?
 -----------------------------------------------
@@ -81,7 +77,6 @@ and phone numbers, is by defaultmust be publicly available. As the
 service is dedicated to research data, the names and affiliations of the
 data owner and/or the data depositor must be publicly available.
 
-\
 
 7. Does EUDAT own my data once I deposit it in B2SHARE?
 -----------------------------------------------
@@ -89,7 +84,6 @@ data owner and/or the data depositor must be publicly available.
 No. EUDAT has no claim over the data deposited in B2SHARE and depositors
 remain entirely responsible for the data they deposit. 
 
-\
 
 8. Where is my data actually physically stored?
 -----------------------------------------------
@@ -102,7 +96,6 @@ coming monthsthe future we plan to offer users the possibilitywill be
 able to choose their preferred deposit storage center provider from a
 selection of EUDAT centres in various European locations.
 
-\
 
 9. How safe is my data in B2SHARE?
 -----------------------------------
@@ -114,7 +107,6 @@ certified by the ISO/IEC 27001:2005 standard for its information
 security management system. The B2SHARE repository will also use EUDATs
 Safe Replication service.
 
-\
 
 10. How long will you keep my data?
 ---------------------------------------------
