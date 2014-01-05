@@ -26,13 +26,12 @@ Project Cleanup
     + If they are obsolete, delete them (their respective authors).
     + If they are not obsolete, finish them and create pull requests.
     + Either way, resolve the original JIRA issues.
-- We still have a lot of open Issues in the [EUDAT JIRA][jira]
-    + can we really move to the primitive Github tracker?
+- We still have a lot of open Issues in the [EUDAT JIRA][jira]. Can we really move to the Github tracker?
     + I find using the CSC JIRA horrible:
         - I need to login every second click
         - 30% of time links don't work for me. E.g. claiming: "the value 'EUDAT' does not exist for the field 'project'."
         - In one view I see [25 Issues for component=SimpleStore](https://jira.csc.fi/sr/jira.issueviews:searchrequest-printable/temp/SearchRequest.html?jqlQuery=project+%3D+EUDAT+AND+issuetype+%3D+Task+AND+component+%3D+SimpleStore+AND+status+in+%28Open%2C+%22In+Progress%22%2C+Reopened%29+ORDER+BY+due+ASC%2C+labels+ASC%2C+assignee+ASC&tempMax=1000). If I go to the same JIRA from a different place [it looks different and gives me 34 unrecolved Issues][jira].
-    + At the same time Github tracker has problems too:
+    + At the same time Github tracker has problems too. It is very primitive:
         - No priorities. We could use tags, but they can not be used to sort for instance.
         - No attachments. Other than gif, jpg, or png, you can't include any file. A logfile? No way.
         - No componets. Not sure we need them, but it might be useful: GUI, OAI-PMH, Invenio, OAI-PMH?
