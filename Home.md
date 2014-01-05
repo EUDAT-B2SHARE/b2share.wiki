@@ -25,8 +25,8 @@ Project Cleanup
     + If they are obsolete, delete them (their respective authors).
     + If they are not obsolete, finish them and create pull requests.
     + Either way, resolve the original JIRA issues.
+- We still have a lot of open Issues in the [EUDAT JIRA][jira]
+    + can we really move to the primitive Github tracker?
 
 [branches]: https://github.com/SimpleStore/simplestore/branches
-
-
-This is a screenshot ![B2SHARE login](wiki/images/screenshots/b2share.png)
+[jira]:     https://jira.csc.fi/issues/?jql=project%20%3D%20EUDAT%20AND%20resolution%20%3D%20Unresolved%20AND%20component%20%3D%20SimpleStore%20ORDER%20BY%20priority%20DESC
