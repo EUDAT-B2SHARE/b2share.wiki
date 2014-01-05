@@ -26,6 +26,5 @@ Project Cleanup
 
 [branches]: https://github.com/SimpleStore/simplestore/branches
 
-[MS Word document on EUON](wiki/files/EUON.doc), [Photoshop logo of EUON](wiki/files/euon-Logo.psd), and [EPS logo of EUON](wiki/files/euon-Logo.eps)
 
 This is a screenshot ![B2SHARE login](wiki/images/screenshots/b2share.png)
