@@ -25,3 +25,7 @@ Project Cleanup
     + Either way, resolve the original JIRA issues.
 
 [branches]: https://github.com/SimpleStore/simplestore/branches
+
+[MS Word document on EUON](files/EUON.doc), [Photoshop logo of EUON](files/euon-Logo.psd), and [EPS logo of EUON](files/euon-Logo.eps)
+
+This is a screenshot ![B2SHARE login](images/screenshots/b2share.png).
