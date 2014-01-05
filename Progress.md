@@ -7,8 +7,7 @@ Issue Details
 
 ### GUI for communities
 
-#### EUON GUI
-[Issue #21](https://github.com/SimpleStore/simplestore/issues/21)
+#### EUON GUI – [Issue #21](https://github.com/SimpleStore/simplestore/issues/21)
 
 The materials we have:
 - [MS Word document on EUON](wiki/files/EUON.doc), 
