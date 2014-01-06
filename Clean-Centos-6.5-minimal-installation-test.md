@@ -1,0 +1,8 @@
+## Starting points
+- Centos 6.5, minimal iso
+- Virtualbox
+- code repositories as seen on 6.01
+
+# OS Installation
+- <no special comments>
+- DHCP for eth0
