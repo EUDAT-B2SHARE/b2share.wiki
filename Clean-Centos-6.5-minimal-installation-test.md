@@ -9,12 +9,12 @@
 
 # Installation phase
 
-## getting required linux tools
+## Getting required linux tools
 ```
 yum install wget vim
 ```
 
-## disable selinux
+## Disable selinux
 ```
 vim /etc/selinux/config  # change to SELINUX=disabled 
 ```
@@ -31,3 +31,9 @@ wget https://raw.github.com/SimpleStore/invenio-scripts/master/install/invenio-l
 bash wipe-and-install-invenio-rh.sh
 ```
 
+## B2Share installation
+```
+git clone https://github.com/SimpleStore/simplestore.git
+cd simplestore
+deployment/deploy_overlay-rh.sh # to get overlay code in place
+```
