@@ -14,6 +14,11 @@
 yum install wget vim
 ```
 
+## disable selinux
+```
+vim /etc/selinux/config  # change to SELINUX=disabled 
+```
+
 ## getting Invenio deployment script
 ```
 wget https://raw.github.com/SimpleStore/invenio-scripts/master/install/install-invenio-deps-rh.sh
