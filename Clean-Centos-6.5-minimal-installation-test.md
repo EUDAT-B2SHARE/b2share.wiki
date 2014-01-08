@@ -19,9 +19,15 @@ yum install wget vim
 vim /etc/selinux/config  # change to SELINUX=disabled 
 ```
 
-## getting Invenio deployment script
+## Invenio deployment script
 ```
 wget https://raw.github.com/SimpleStore/invenio-scripts/master/install/install-invenio-deps-rh.sh
 bash install-invenio-deps-rh.sh
+
+# get installer scripts
+wget https://raw.github.com/SimpleStore/invenio-scripts/master/install/wipe-and-install-invenio-rh.sh
+wget https://raw.github.com/SimpleStore/invenio-scripts/master/install/invenio-local.conf
+# run installation, a lengthy process
+bash wipe-and-install-invenio-rh.sh
 ```
 
