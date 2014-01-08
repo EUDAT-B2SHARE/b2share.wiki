@@ -36,4 +36,5 @@ bash wipe-and-install-invenio-rh.sh
 git clone https://github.com/SimpleStore/simplestore.git
 cd simplestore
 deployment/deploy_overlay-rh.sh # to get overlay code in place
+# browser now shows https://www.dropbox.com/s/agan9xkdwvjiebz/Screenshot%202014-01-08%2018.46.12.png
 ```
