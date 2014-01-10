@@ -1,4 +1,4 @@
-# B2SHARE
+# About B2SHARE
 ## What is it?
 
 The majority of researchers need a user-friendly, reliable way to store and share their research data. Data which is often smaller in volume per user, but more complex. The users often have large numbers of small files, for example, files containing derived data in the form of spread sheets or analysis results. And while the information in these small data sets is important, often these data sets do not belong to users from large research collaborations which follow well-defined data management strategies. This type of data, known as “long tail data”, is often stored on disconnected machines such as notebooks, desktops or departmental servers thereby risking scientific data loss, either because other researchers do not have easy access to the data or because such storage is often relatively insecure. EUDAT offers the B2SHARE service that addresses this by:
