@@ -8,7 +8,10 @@
 - DHCP for eth0
 
 # Installation phase
-
+# let's build in /root because we can
+```
+cd /root
+```
 ## Getting required linux tools
 ```
 yum install wget vim
@@ -28,6 +31,7 @@ bash install-invenio-deps-rh.sh
 wget https://raw.github.com/SimpleStore/invenio-scripts/master/install/wipe-and-install-invenio-rh.sh
 wget https://raw.github.com/SimpleStore/invenio-scripts/master/install/invenio-local.conf
 wget https://raw.github.com/SimpleStore/invenio-scripts/master/install/collections.sql
+wget https://raw.github.com/SimpleStore/invenio-scripts/master/install/start-daemons-rh.sh
 # run installation, a lengthy process
 bash wipe-and-install-invenio-rh.sh
 ```
@@ -38,4 +42,10 @@ git clone https://github.com/SimpleStore/simplestore.git
 cd simplestore
 deployment/deploy_overlay-rh.sh # to get overlay code in place
 # browser now shows https://www.dropbox.com/s/agan9xkdwvjiebz/Screenshot%202014-01-08%2018.46.12.png
+```
+
+# start daemons
+```
+cd /root
+bash start-daemons-rh.sh
 ```
