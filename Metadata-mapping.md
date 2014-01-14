@@ -1,3 +1,6 @@
+### Generic metadata
+These attributes are displayed (and can be filled) for all records during deposit.
+
 | UI field | Semantics | MARC XML field |
 |----------|-----------|----------------|
 | Title | Name of the submission | 245a |
@@ -19,3 +22,9 @@
 | `<system>` | site name | 264b |
 | `<system>` | creation time | 264c |
 | `<system>` | record id | 001 |
+
+### Domains 
+These are domain (scientific field) specific metadata extensions. The attributes, their display values and descriptions are documented by the source code of the mapping files below. In the MARC XML serialisation all these extensions are implemented in the '^()' field as specified above. Each '690' element inclueds 2 elements `a` and `b` that we use for the key:value pair of `attibute:value`.
+
+####Linguistics
+See [this source file](https://github.com/SimpleStore/simplestore/blob/master/simplestore/lib/simplestore_model/metadata/linguistics_metadata_config.py#L5) documenting the attributes:
