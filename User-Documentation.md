@@ -17,13 +17,13 @@ User documentation about the EUDAT B2SHARE service.
 
 **Service:** B2SHARE
 
-**DocVersion:** 0.5
+**DocVersion:** 0.6
 
-**Authors: **Carl Johan Håkansson,****[cjhak@kth.se](mailto:cjhak@kth.se)
+**Authors: **Carl Johan Håkansson,** [cjhak@kth.se](mailto:cjhak@kth.se)
 
 **Created:** 03 Oct 2013
 
-**Modified:**20 Dec 2013
+**Modified:** 14 Jan 2014
 
 **DocStatus:** draft
 
@@ -41,8 +41,7 @@ B2SHARE is designed to be easy to use and currently supports access restrictions
 How to access the B2SHARE service
 =================================
 
-B2SHARE is available from the following URL: [http://b2share.eudat.eu](http://b2share.eudat.eu). A screenshot is provided below:
-
+B2SHARE is available from the following URL: [http://b2share.eudat.eu](http://b2share.eudat.eu).
 
 Support
 =======
@@ -58,24 +57,26 @@ Search and download
 -------------------
 
 Registered and unregistered users can use the search field on the B2SHARE home page. Enter text in the search field and click the "Search" button. The text entered can be part of a title, keyword, abstract or any other metadata. Unregistered users can only search for data sets that are publicly accessible.
-By clicking the down-pointing arrow to the right of the search field, a more specific search form will open. This form is for specifying search queries and has two search modes, simple and advanced. The default search mode is simple search, which provides an input box where your queries can be typed, followed by a possibility to choose one of the common indexes to search within. Usually it is sufficient to just type some keywords one is interested in and hit return.
-For advanced search, it is possible to specify search fields, use boolean methods in various indices and use regular expressions and other search operators (spans, refersto, citedby), as per the figure below. An extensive search guide is available by clicking the question mark to the left of the search field.
+By clicking the down-pointing arrow to the right of the search field, a more specific search form will open as shown in the screenshot below. This form is for specifying search queries and has two search modes, simple and advanced. The default search mode is simple search, which provides an input box where your queries can be typed, followed by a possibility to choose one of the common indexes to search within. Usually it is sufficient to just type some keywords one is interested in and hit return.
+For advanced search, it is possible to specify search fields, use boolean methods in various indices and use regular expressions and other search operators (spans, refersto, citedby). An extensive search guide is available by clicking the question mark to the left of the search field.
 
 ![](images/screenshots/b2share_search.png)
 
 Files can be downloaded by clicking one of the links on the line marked "Fulltext" in the search results.
 
+It is also possible to browse the B2SHARE content. The browse page can be reached either by clicking the "Search"-button while the search field is left empty, or by clicking the "Browse"-button on the drop-down search form.
+
 Register as a user
 ------------------
 
-Users must register in order to upload and share data. To register, go to the [registration page](https://b2share.eudat.eu/youraccount/register) on the B2SHARE website and click the button "Sign up now". In the form you are required to include your e-mail address, a user name and password. An email will be sent to the account that you specify to validate the registration.
+Users must register in order to upload and share data. To register, go to the [registration page](https://b2share.eudat.eu/youraccount/register) on the B2SHARE website. In the form you are required to include your e-mail address, a user name and password and then click the button "Sign up"  An email will be sent to the account that you specify to validate the registration.
 
 ![](images/screenshots/b2share_register.png)
 
 Log in
 ------
 
-To log in, click the down-pointing arrow in the upper right corner and then click "Login" in the drop-down menu.
+To log in, click on the link "Login >>>" on the home page, then fill in user name and password and click the link "Login >>>" beneath the fields.
 
 Deposit
 -------
