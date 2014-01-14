@@ -8,8 +8,8 @@
 - DHCP for eth0
 
 # Installation phase
-# let's build in /root because we can
 ```
+# let's build in /root because we can
 cd /root
 ```
 ## Getting required linux tools
