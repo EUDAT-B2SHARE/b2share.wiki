@@ -74,4 +74,4 @@ Technical and operational support is available via the EUDAT website:
 [http://www.eudat.eu/support-request](http://www.eudat.eu/support-request).
 If you are interested in contributing to the development of the service,
 or wish to offer a customised interface for your community or project,
-please contact:  eudat-simplestore@postit.csc.fi 
+please contact:  eudat-b2share@postit.csc.fi 
