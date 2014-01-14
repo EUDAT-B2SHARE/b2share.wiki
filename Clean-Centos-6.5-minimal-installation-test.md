@@ -44,7 +44,7 @@ deployment/deploy_overlay-rh.sh # to get overlay code in place
 # browser now shows https://www.dropbox.com/s/agan9xkdwvjiebz/Screenshot%202014-01-08%2018.46.12.png
 ```
 
-# start daemons
+## start daemons
 ```
 cd /root
 bash start-daemons-rh.sh
