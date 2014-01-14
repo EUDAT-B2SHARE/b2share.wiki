@@ -25,7 +25,7 @@ User documentation about the EUDAT B2SHARE service.
 
 **Modified:** 14 Jan 2014
 
-**DocStatus:** draft
+**Doc Status:** draft
 
 Synopsis
 ========
