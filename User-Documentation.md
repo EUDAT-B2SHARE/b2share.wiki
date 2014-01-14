@@ -69,7 +69,7 @@ It is also possible to browse the B2SHARE content. The browse page can be reache
 Register as a user
 ------------------
 
-Users must register in order to upload and share data. To register, go to the [registration page](https://b2share.eudat.eu/youraccount/register) on the B2SHARE website. In the form you are required to include your e-mail address, a user name and password and then click the button "Sign up"  An email will be sent to the account that you specify to validate the registration.
+Users must register in order to upload and share data. To register, go to the [registration page](https://b2share.eudat.eu/youraccount/register) on the B2SHARE website. In the form you are required to include your e-mail address, a user name and password and then click the button "Sign up".  An email will be sent to the account that you specify to validate the registration.
 
 ![](images/screenshots/b2share_register.png)
 
