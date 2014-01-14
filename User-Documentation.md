@@ -58,7 +58,7 @@ Search and download
 
 Registered and unregistered users can use the search field on the B2SHARE home page. Enter text in the search field and click the "Search" button. The text entered can be part of a title, keyword, abstract or any other metadata. Unregistered users can only search for data sets that are publicly accessible.
 By clicking the down-pointing arrow to the right of the search field, a more specific search form will open as shown in the screenshot below. This form is for specifying search queries and has two search modes, simple and advanced. The default search mode is simple search, which provides an input box where your queries can be typed, followed by a possibility to choose one of the common indexes to search within. Usually it is sufficient to just type some keywords one is interested in and hit return.
-For advanced search, it is possible to specify search fields, use boolean methods in various indices and use regular expressions and other search operators (spans, refersto, citedby). An extensive search guide is available by clicking the question mark to the left of the search field.
+For advanced search, it is possible to specify search fields, use boolean methods in various indices and use regular expressions and other search operators (spans, refersto, citedby). An extensive search guide is available by clicking the question mark to the left of the search field in the top bar.
 
 ![](images/screenshots/b2share_search.png)
 
