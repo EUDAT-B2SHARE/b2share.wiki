@@ -27,6 +27,7 @@ bash install-invenio-deps-rh.sh
 # get installer scripts
 wget https://raw.github.com/SimpleStore/invenio-scripts/master/install/wipe-and-install-invenio-rh.sh
 wget https://raw.github.com/SimpleStore/invenio-scripts/master/install/invenio-local.conf
+wget https://raw.github.com/SimpleStore/invenio-scripts/master/install/collections.sql
 # run installation, a lengthy process
 bash wipe-and-install-invenio-rh.sh
 ```
