@@ -51,7 +51,7 @@ Support is available via the EUDAT ticketing system through the webform at [http
 Usage
 =====
 
-B2SHARE is a graphical, web-based tool, which is designed to be self-explanatory. Some basic functionalities, are illustrated below.
+B2SHARE is a graphical, web-based tool, which is designed to be self-explanatory. Some basic functionalities are explained below.
 
 Search and download
 -------------------
