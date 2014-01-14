@@ -27,4 +27,10 @@ These attributes are displayed (and can be filled) for all records during deposi
 These are domain (scientific field) specific metadata extensions. The attributes, their display values and descriptions are documented by the source code of the mapping files below. In the MARC XML serialisation all these extensions are implemented in the '^()' field as specified above. Each '690' element inclueds 2 elements `a` and `b` that we use for the key:value pair of `attibute:value`.
 
 ####Linguistics
-See [this source file](https://github.com/SimpleStore/simplestore/blob/master/simplestore/lib/simplestore_model/metadata/linguistics_metadata_config.py#L5) documenting the attributes:
+See [this source file](https://github.com/SimpleStore/simplestore/blob/master/simplestore/lib/simplestore_model/metadata/linguistics_metadata_config.py#L5) documenting the attributes.
+
+####DRIHM
+https://github.com/SimpleStore/simplestore/blob/master/simplestore/lib/simplestore_model/metadata/drihm_metadata_config.py#L14
+
+####EUON
+Not implemented yet, but the metadata attributes we are *going to* implement are documented in [Issue #21](https://github.com/SimpleStore/simplestore/issues/21)
