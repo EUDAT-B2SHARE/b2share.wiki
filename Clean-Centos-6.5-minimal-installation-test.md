@@ -20,6 +20,7 @@ yum install wget vim
 ## Disable selinux
 ```
 vim /etc/selinux/config  # change to SELINUX=disabled 
+# reboot to activate 
 ```
 
 ## Invenio deployment script
