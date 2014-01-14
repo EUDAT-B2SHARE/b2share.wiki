@@ -58,7 +58,7 @@ Search and download
 
 Registered and unregistered users can use the search field on the B2SHARE home page. Enter text in the search field and click the "Search" button. The text entered can be part of a title, keyword, abstract or any other metadata. Unregistered users can only search for data sets that are publicly accessible.
 By clicking the down-pointing arrow to the right of the search field, a more specific search form will open as shown in the screenshot below. This form is for specifying search queries and has two search modes, simple and advanced. The default search mode is simple search, which provides an input box where your queries can be typed, followed by a possibility to choose one of the common indexes to search within. Usually it is sufficient to just type some keywords one is interested in and hit return.
-For advanced search, it is possible to specify search fields, use boolean methods in various indices and use regular expressions and other search operators (spans, refersto, citedby). An extensive search guide is available by clicking the question mark to the left of the search field.
+For advanced search, it is possible to specify search fields, use boolean methods in various indices and use regular expressions and other search operators (spans, refersto, citedby). An extensive search guide is available by clicking the question mark to the left of the search field in the top bar.
 
 ![](images/screenshots/b2share_search.png)
 
@@ -69,7 +69,7 @@ It is also possible to browse the B2SHARE content. The browse page can be reache
 Register as a user
 ------------------
 
-Users must register in order to upload and share data. To register, go to the [registration page](https://b2share.eudat.eu/youraccount/register) on the B2SHARE website. In the form you are required to include your e-mail address, a user name and password and then click the button "Sign up"  An email will be sent to the account that you specify to validate the registration.
+Users must register in order to upload and share data. To register, go to the [registration page](https://b2share.eudat.eu/youraccount/register) on the B2SHARE website. In the form you are required to include your e-mail address, a user name and password and then click the button "Sign up".  An email will be sent to the account that you specify to validate the registration.
 
 ![](images/screenshots/b2share_register.png)
 
@@ -86,10 +86,15 @@ Only registered users can upload data. To upload data, first click "Deposit" in 
 **Deposit data in 3 steps:**
 
 1.  Select and upload one or several data resources either by dragging and dropping from your file browser window to the field marked "Drag and drop files here" (see screnshot below), or by first clicking the button marked "Select files" and select a file to upload in the pop-up file browser window. Repeat the process for uploading more than one file. If you make a mistake, it is possible to remove the uploaded copy by clicking the dust-bin to the right of the file name. When ready, click the button marked "Start upload".
+
     ![](images/screenshots/b2share_select_upload.png)
+
 2.  Select a domain or project specific metadata set to describe the resource(s). Choose the domain or project which best fits to your data.
+
     ![](images/screenshots/b2share_domain_upload.png)
+
 3.  Fill in the metadata form. Fields marked with an asterisk are mandatory. The selection of fields (and whether they are mandatory or not) that appear depends on the chosen description set. e.g. for the generic set (like in the figure below), title and description are mandatory fields, while creator, open access, licence, publisher, publication date and tags are optional. Hovering the mouse-pointer over the icon to the right of the field will show a description of the purpose of the field. Clicking the button "Add more details?" will show more metadata fields. Once you have completed the metadata, deposit the selected resource and its metadata elements by clicking the button "Deposit". The deposit takes a moment to be processed. You will get a reference URL immediately.
+
     ![](images/screenshots/b2share_metadata_upload.png)
 
 Your account
