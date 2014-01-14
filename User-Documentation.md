@@ -19,7 +19,7 @@ User documentation about the EUDAT B2SHARE service.
 
 **DocVersion:** 0.6
 
-**Authors: **Carl Johan Håkansson,** [cjhak@kth.se](mailto:cjhak@kth.se)
+**Authors:** Carl Johan Håkansson, [cjhak@kth.se](mailto:cjhak@kth.se)
 
 **Created:** 03 Oct 2013
 
