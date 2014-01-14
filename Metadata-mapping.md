@@ -12,10 +12,10 @@
 | License | License of the deposit | 540a | 
 | Tags | Freeform tags | 653a |
 | Version | Submission version | 250a |
-| EPIC PID | Record handle | 024a |
-| Files checksum | Checksum of the data | 024a |
 | Domain fields | Domain specific fields | 690a : 690b |
-| <system> | user email | 856f |
-| <system> | site name | 264b |
-| <system> | creation time | 264c |
-| <system> | record id | 001 |
+| `<system>` | EPIC PID record handle | 024a |
+| `<system>` | Checksum of the data | 024a |
+| `<system>` | user email | 856f |
+| `<system>` | site name | 264b |
+| `<system>` | creation time | 264c |
+| `<system>` | record id | 001 |
