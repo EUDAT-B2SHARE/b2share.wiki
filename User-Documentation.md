@@ -82,11 +82,12 @@ Deposit
 -------
 
 Only registered users can upload data. To upload data, first click "Deposit" in the top menu. Sign in to B2SHARE if you haven't already.
-Deposit data in 3 steps:
 
-1.  Select and upload one or several data resources by first clicking the button marked "Select files" and select a file to upload in the pop-up file browser window. Repeat the process for uploading more than one file. If you make a mistake, it is possible to remove the uploaded copy by clicking the dust-bin to the right of the file name. When ready, click the button marked "Start upload".
+**Deposit data in 3 steps:**
+
+1.  Select and upload one or several data resources either by dragging and dropping from your file browser window to the field marked "Drag and drop files here" (see screnshot below), or by first clicking the button marked "Select files" and select a file to upload in the pop-up file browser window. Repeat the process for uploading more than one file. If you make a mistake, it is possible to remove the uploaded copy by clicking the dust-bin to the right of the file name. When ready, click the button marked "Start upload".
     ![](images/screenshots/b2share_select_upload.png)
-2.  Select a metadata set to describe the resource(s). Choose the description set which best fits to your data.
+2.  Select a domain or project specific metadata set to describe the resource(s). Choose the domain or project which best fits to your data.
     ![](images/screenshots/b2share_domain_upload.png)
 3.  Fill in the metadata form. Fields marked with an asterisk are mandatory. The selection of fields (and whether they are mandatory or not) that appear depends on the chosen description set. e.g. for the generic set (like in the figure below), title and description are mandatory fields, while creator, open access, licence, publisher, publication date and tags are optional. Hovering the mouse-pointer over the icon to the right of the field will show a description of the purpose of the field. Clicking the button "Add more details?" will show more metadata fields. Once you have completed the metadata, deposit the selected resource and its metadata elements by clicking the button "Deposit". The deposit takes a moment to be processed. You will get a reference URL immediately.
     ![](images/screenshots/b2share_metadata_upload.png)
