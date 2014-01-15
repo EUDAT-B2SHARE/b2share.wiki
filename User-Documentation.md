@@ -100,4 +100,8 @@ Only registered users can upload data. To upload data, first click "Deposit" in 
 Your account
 ------------
 
-When you are logged in, clicking your user name to the right will show your account information and list your submitted materials.
+When you are logged in, clicking on your user name on the right side of the home page will show your account information and list your submitted materials.
+
+Log out
+-------
+To explicitly log out from the service, go to the account page as described above, then click on "Logout" in the lower left corner.
