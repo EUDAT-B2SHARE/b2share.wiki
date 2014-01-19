@@ -9,7 +9,7 @@ Any kind of data which can be considered illegal in the real or digital
 world, this includes content of child sexual abuse and extreme violence
 and racist material.  EUDAT respects the intellectual property rights of
 others and will respond to notices of alleged copyright infringement
-that comply with applicable law properly provided to us..
+that comply with applicable law properly provided to us.
 
 
 2. What is research data?
