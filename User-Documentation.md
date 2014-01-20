@@ -62,7 +62,7 @@ For advanced search, it is possible to specify search fields, use boolean method
 
 ![](img/guide/b2share_search.png)
 
-Files can be downloaded by clicking one of the links on the line marked "Fulltext" in the search results.
+Files can be downloaded either by clicking on the download symbol at the right in the search result or by first clicking on a title in the search result page and then click on the download-button in the displayed view.
 
 It is also possible to browse the B2SHARE content. The browse page can be reached either by clicking the "Search"-button while the search field is left empty, or by clicking the "Browse"-button on the drop-down search form.
 
@@ -96,6 +96,8 @@ Only registered users can upload data. To upload data, first click "Deposit" in 
 3.  Fill in the metadata form. Fields marked with an asterisk are mandatory. The selection of fields (and whether they are mandatory or not) that appear depends on the chosen description set. e.g. for the generic set (like in the figure below), title and description are mandatory fields, while creator, open access, licence, publisher, publication date and tags are optional. Hovering the mouse-pointer over the icon to the right of the field will show a description of the purpose of the field. Clicking the button "Add more details?" will show more metadata fields. Once you have completed the metadata, deposit the selected resource and its metadata elements by clicking the button "Deposit". The deposit takes a moment to be processed. You will get a reference URL immediately.
 
     ![](img/guide/b2share_metadata_upload.png)
+
+Uploaded files are normally downloadable by anyone. Clicking the button marked "On" in the field "Open Access" will restrict file access so files can not be downloaded by unregistred users. Metadata will always be publicly available.
 
 Your account
 ------------
