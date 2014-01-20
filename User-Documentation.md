@@ -62,7 +62,7 @@ For advanced search, it is possible to specify search fields, use boolean method
 
 ![](img/guide/b2share_search.png)
 
-Files can be downloaded either by clicking on the download symbol at the right in the search result or by first clicking on a title in the search result page and then click on the download-button in the displayed view.
+Files can be downloaded either by clicking on the download symbol at the right for each item in the search result list or by first clicking on a title in the search result page and then click on the download-button in the displayed view.
 
 It is also possible to browse the B2SHARE content. The browse page can be reached either by clicking the "Search"-button while the search field is left empty, or by clicking the "Browse"-button on the drop-down search form.
 
