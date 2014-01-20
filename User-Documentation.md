@@ -62,7 +62,7 @@ For advanced search, it is possible to specify search fields, use boolean method
 
 ![](img/guide/b2share_search.png)
 
-Files can be downloaded either by clicking on the download symbol at the right for each item in the search result list or by first clicking on a title in the search result page and then click on the download-button in the displayed view.
+Files can be downloaded either by clicking on the download symbol to the right of each item in the search result list or by first clicking on a title in the search result page and then click on the download-button in the displayed view.
 
 It is also possible to browse the B2SHARE content. The browse page can be reached either by clicking the "Search"-button while the search field is left empty, or by clicking the "Browse"-button on the drop-down search form.
 
@@ -97,7 +97,7 @@ Only registered users can upload data. To upload data, first click "Deposit" in 
 
     ![](img/guide/b2share_metadata_upload.png)
 
-Uploaded files are normally downloadable by anyone. Clicking the button marked "On" in the field "Open Access" will restrict file access so files can not be downloaded by unregistred users. Metadata will always be publicly available.
+Uploaded files are normally downloadable by anyone. Clicking the button marked "On" in the field "Open Access" will restrict file access so files can not be downloaded by unregistered users. Metadata will always be publicly available.
 
 Your account
 ------------
