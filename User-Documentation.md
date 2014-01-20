@@ -17,15 +17,15 @@ User documentation about the EUDAT B2SHARE service.
 
 **Service:** B2SHARE
 
-**DocVersion:** 0.6
+**DocVersion:** 1.0
 
 **Authors:** Carl Johan Håkansson, [cjhak@kth.se](mailto:cjhak@kth.se)
 
 **Created:** 03 Oct 2013
 
-**Modified:** 14 Jan 2014
+**Modified:** 20 Jan 2014
 
-**Doc Status:** draft
+**Doc Status:** Ready to Publish
 
 Synopsis
 ========
