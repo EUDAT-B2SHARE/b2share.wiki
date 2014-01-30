@@ -19,6 +19,7 @@ If you are not here and you should be, add yourself!
 | Urpo Kaila           | @ukaila      | CSC   | security       |
 | ~~Adrian Mouat~~     | @amouat      |~~KTH~~| original architect & dev (retired) |
 | Hilary Hanahoe       | @hhanahoe    | TRUST | communications |
+| Mikael Karlsson      | @noumar      | CSC   |                |
 
 
 Project Cleanup
