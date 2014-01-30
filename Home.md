@@ -17,7 +17,7 @@ If you are not here and you should be, add yourself!
 | Carl Johan Håkansson | @cjhak       | KTH   | documentation / dev |
 | Emanuel Dima         | @emanueldima | EKUT  | dev            |
 | Urpo Kaila           | @ukaila      | CSC   | security       |
-| Adrian Mouat         | @amouat      |~~KTH~~| original architect & dev (retired) |
+| ~~Adrian Mouat~~     | @amouat      |~~KTH~~| original architect & dev (retired) |
 | Hilary Hanahoe       | @hhanahoe    | TRUST | communications |
 
 
