@@ -19,7 +19,7 @@ If you are not here and you should be, add yourself!
 | Urpo Kaila           | @ukaila      | CSC   | security       |
 | ~~Adrian Mouat~~     | @amouat      |~~KTH~~| original architect & dev (retired) |
 | Hilary Hanahoe       | @hhanahoe    | TRUST | communications |
-| Mikael Karlsson      | @noumar      | CSC   | dev: OAI-PMH   |
+| Mikael Karlsson      | @noumar      | CSC   | OAI-PMH, metadata |
 | Sarah Berenji Ardestani | @sarahba  | KTH   | dev |
 | Martin Philipp Hellmich |           | CERN  | B2SHARE (and Invenio) / B2SAFE interaction |
 
