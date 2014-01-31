@@ -21,6 +21,7 @@ If you are not here and you should be, add yourself!
 | Hilary Hanahoe       | @hhanahoe    | TRUST | communications |
 | Mikael Karlsson      | @noumar      | CSC   | dev: OAI-PMH   |
 | Sarah Berenji Ardestani | @sarahba  | KTH   | dev |
+| Martin Philipp Hellmich |           | CERN  | B2SHARE (and Invenio) / B2SAFE interaction |
 
 
 
