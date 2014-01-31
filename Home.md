@@ -20,6 +20,8 @@ If you are not here and you should be, add yourself!
 | ~~Adrian Mouat~~     | @amouat      |~~KTH~~| original architect & dev (retired) |
 | Hilary Hanahoe       | @hhanahoe    | TRUST | communications |
 | Mikael Karlsson      | @noumar      | CSC   | dev: OAI-PMH   |
+| Sarah Berenji Ardestani | @sarahba  | KTH   | dev |
+
 
 
 Project Cleanup
