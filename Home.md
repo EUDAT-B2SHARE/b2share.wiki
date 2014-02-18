@@ -12,7 +12,7 @@ If you are not here and you should be, add yourself!
 | Klára Pešková        | @peskk3am    | CUNI  | dev            |
 | Pietari Hyvärinen    | @Kallio      | CSC   | deployment lead|
 | Lassi Lehtinen       | @llehtine    | CSC   | deployment / dev |
-| Ilja Livenson        | @livenson    | KTH   | dev            |
+| Ilja Livenson        | @livenson    | KTH   | dev (emergency help only) |
 | Huw Morris           | @huwmorris   | STFC  | dev            |
 | Carl Johan Håkansson | @cjhak       | KTH   | documentation / dev |
 | Emanuel Dima         | @emanueldima | EKUT  | dev            |
