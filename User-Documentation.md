@@ -1,32 +1,3 @@
--   [About](#UserDocumentation-B2SHARE-About)
--   [Synopsis](#UserDocumentation-B2SHARE-Synopsis)
--   [How to access the B2SHARE service](#UserDocumentation-B2SHARE-HowtoaccesstheB2SHAREservice)
--   [Support](#UserDocumentation-B2SHARE-Support)
--   [Usage](#UserDocumentation-B2SHARE-Usage)
-    -   [Search and download](#UserDocumentation-B2SHARE-Searchanddownload)
-    -   [Register as a user](#UserDocumentation-B2SHARE-Registerasauser)
-    -   [Log in](#UserDocumentation-B2SHARE-Login)
-    -   [Deposit](#UserDocumentation-B2SHARE-Deposit)
-    -   [Your account](#UserDocumentation-B2SHARE-Youraccount)
-    -   [Log out](#UserDocumentation-B2SHARE-Logout)
-
-About
-=====
-
-User documentation about the EUDAT B2SHARE service.
-
-**Service:** B2SHARE
-
-**DocVersion:** 1.0
-
-**Authors:** Carl Johan Håkansson, [cjhak@kth.se](mailto:cjhak@kth.se)
-
-**Created:** 03 Oct 2013
-
-**Modified:** 20 Jan 2014
-
-**Doc Status:** Ready to Publish
-
 Synopsis
 ========
 
