@@ -10,3 +10,11 @@
     5. `image` is the image name, located in the image folder (`/opt/invenio/var/www/img`). The image should be less than 64px wide, but test and change it to make it look better.
 
 4. Change the `fields` vector to contain the metadata fields appropriate for the community.
+    - `name`: the field name
+    - `col_type`: the data type
+    - `display_text`: what the user will see
+    - `description`: helpful tooltip for the field
+    - `required`: True or False, whether the field is absolutely required or not
+    - autocomplete suggestions for text fields can be added by setting:
+        - `data_provide` : `typeahead` 
+        - and `data_source` to a json list of accepted values (expressed in Python: `json.dumps(['value1', 'value2'])`
