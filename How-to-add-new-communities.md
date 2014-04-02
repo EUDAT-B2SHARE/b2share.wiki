@@ -19,5 +19,8 @@
         - `data_provide` : `typeahead` 
         - and `data_source` to a json list of accepted values (expressed in Python: `json.dumps(['value1', 'value2'])`
 
-5. Add the new domain to the list of configured domains, in invenio-local.conf (https://github.com/B2SHARE/invenio-scripts)
+5. Add the new domain to the list of configured domains, in `invenio-local.conf` (https://github.com/B2SHARE/invenio-scripts)
 
+6. Add the new domain in the MySQL collections table:
+    - add a corresponding row in `collections.sql` (https://github.com/B2SHARE/invenio-scripts)
+    - make sure the collections table on the testing machines and in production are properly updated
