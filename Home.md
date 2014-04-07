@@ -14,6 +14,10 @@ We run three publicly available B2SHARE instances managed by the CSC deployment 
 - **[https://test-eudatis.csc.fi](https://test-eudatis.csc.fi)**
     - this is our developers' testing repository: We deploy new features here, complete and test releases before deployment. Running the latest HEAD from our Master branch.
 
+How to add a community extension
+--------------------------------
+
+A wiki page for this is [here](https://github.com/B2SHARE/b2share/wiki/How-to-add-new-communities)
 
 The team
 ---------
