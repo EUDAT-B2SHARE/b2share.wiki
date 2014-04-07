@@ -8,6 +8,7 @@
     3. `table_name` is not currently used, but should be the same as `domain`
     4. `kind` is not used anymore; it can be set to either 'domain' or 'project'. In the case of a community, it's better to set it to 'project'
     5. `image` is the image name, located in the image folder (`/opt/invenio/var/www/img`). The image should be less than 64px wide, but test and change it to make it look better.
+    6. `domaindesc` is a description of the domain that is used as a tooltip.
 
 4. Change the `fields` vector to contain the metadata fields appropriate for the community.
     - `name`: the field name
