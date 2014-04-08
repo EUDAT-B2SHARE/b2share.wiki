@@ -8,4 +8,4 @@ How to enable: add `werkzeug-debugger` to CFG_DEVEL_TOOLS, then rebuild config.p
 
 The Flask debug toolbar creates a debugging toolbar on the right side of the web page which allows to inspect the HTTP headers and request variables, view the sql calls and logs messages. It also has profiling capabilities.
 
-How to enable: add `debug-toolbar` to CFG_DEVEL_TOOLS, and set CFG_DEVEL_SITE to 9; then rebuild config.py
+How to enable: add `debug-toolbar` to CFG_DEVEL_TOOLS and set CFG_DEVEL_SITE to 9; then rebuild config.py
