@@ -1,0 +1,9 @@
+### Werkzeug debugger 
+
+In case an exception occurs while rendering a web page, the werkzeug debugger prints in the browser a stack trace with full information. On the same browser page one can view the source code for each stack frame and also create interactive Python interpreters, allowing for inspection and modification of the code.
+
+How to enable: add `werkzeug-debugger` to CFG_DEVEL_TOOLS, then rebuild config.py
+
+### Flask debug toolbar
+
+The Flask debug toolbar creates a debugging toolbar on the right side of the web page which allows to inspect the HTTP headers and request variables, view the sql calls and logs messages. It also has profiling capabilities.
