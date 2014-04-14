@@ -4,6 +4,8 @@ In case an exception occurs while rendering a web page, the werkzeug debugger pr
 
 How to enable: add `werkzeug-debugger` to CFG_DEVEL_TOOLS; then rebuild config.py and restart httpd
 
+See also: http://werkzeug.pocoo.org/docs/debug/
+
 ### Flask debug toolbar
 
 The Flask debug toolbar creates a debugging toolbar on the right side of the web page which allows to inspect the HTTP headers and request variables, view the sql calls and logs messages. It also has profiling capabilities.
