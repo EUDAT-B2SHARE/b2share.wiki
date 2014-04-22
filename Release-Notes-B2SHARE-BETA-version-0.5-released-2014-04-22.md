@@ -12,107 +12,107 @@ Detailed Changelog
 
 ### Metadata form and depositing:
 
-\#98 adding tags afterwards (improvement)
+[#98](../issues/98) adding tags afterwards (improvement)
 
-\#109 Immediate ingest (improvement)
+[#109](../issues/109) Immediate ingest (improvement)
 
-\#154 Tooltips should use Bootstrap instead of JQuery (improvement)
+[#154](../issues/154) Tooltips should use Bootstrap instead of JQuery (improvement)
 
-\#161 Fix "Creator" and "Contributor" attributes (improvement)
+[#161](../issues/161) Fix "Creator" and "Contributor" attributes (improvement)
 
-\#167 Improve metadata form (tooltips texts, placeholders, input fields, automatically generated values for publisher, publication date and language) (improvement)
+[#167](../issues/167) Improve metadata form (tooltips texts, placeholders, input fields, automatically generated values for publisher, publication date and language) (improvement)
 
-\#194 Contact info attributes (improvement)
+[#194](../issues/194) Contact info attributes (improvement)
 
-\#204 The list controls in deposits should allow for multiple values (improvement)
+[#204](../issues/204) The list controls in deposits should allow for multiple values (improvement)
 
 
 ### Search and browse:
 
-\#43 Inconsistent placement of search bar in the blue bar (new design) (improvement)
+[#43](../issues/43) Inconsistent placement of search bar in the blue bar (new design) (improvement)
 
-\#91 Truncate "latest deposits" text of each record, only show the first line(s) (improvement)
+[#91](../issues/91) Truncate "latest deposits" text of each record, only show the first line(s) (improvement)
 
-\#93 Modify installation script to make domains to websearch configuration also (improvement)
+[#93](../issues/93) Modify installation script to make domains to websearch configuration also (improvement)
 
-\#113 Make toggle character of collections obvious (improvement)
+[#113](../issues/113) Make toggle character of collections obvious (improvement)
 
-\#213 Search results - download doesn't work (improvement)
+[#213](../issues/213) Search results - download doesn't work (improvement)
 
-\#225 Some records are not displayed correctly in search results (missing title, description) (bugfix)
+[#225](../issues/225) Some records are not displayed correctly in search results (missing title, description) (bugfix)
 
 
 ### Community extensions:
 
-\#96 Improve the list of ontology languages for EUON (controlled vocabulary) (improvement)
+[#96](../issues/96) Improve the list of ontology languages for EUON (controlled vocabulary) (improvement)
 
-\#150 Community extension for BBMRI (new feature)
+[#150](../issues/150) Community extension for BBMRI (new feature)
 
-\#205 The list fields (when depositing) should only allow predefined values from the lists (improvement)
+[#205](../issues/205) The list fields (when depositing) should only allow predefined values from the lists (improvement)
 
-\#207 Change icon for Biomedical Research domain (improvement)
+[#207](../issues/207) Change icon for Biomedical Research domain (improvement)
 
 
 ### Record page:
 
-\#206 The record page doesn't need to show the checksum so prominently (improvement)
+[#206](../issues/206) The record page doesn't need to show the checksum so prominently (improvement)
 
-\#209 Displaying records in the same collection (from record page) doesn't work (bugfix)
+[#209](../issues/209) Displaying records in the same collection (from record page) doesn't work (bugfix)
 
-\#224 Record page says new record, although the record is non-existing (bugfix)
+[#224](../issues/224) Record page says new record, although the record is non-existing (bugfix)
 
-\#231 The record page should return "Error" when the URL is incorrect (bugfix)
+[#231](../issues/231) The record page should return "Error" when the URL is incorrect (bugfix)
 
-\#235 The "new record" page should look better and be dynamic (improvement)
+[#235](../issues/235) The "new record" page should look better and be dynamic (improvement)
 
 
 ### Documentation:
 
-\#54 The ToU, FAQ, About markup documents should be copyed from the wiki during build (improvement)
+[#54](../issues/54) The ToU, FAQ, About markup documents should be copyed from the wiki during build (improvement)
 
-\#215 Make wiki page for adding community extensions (new feature)
+[#215](../issues/215) Make wiki page for adding community extensions (new feature)
 
 
 ### Restricted data:
 
-\#101 closed data not clearly indicated in GUI. (improvement)
+[#101](../issues/101) closed data not clearly indicated in GUI. (improvement)
 
-\#187 "Request data" for closed resources (new feature)
+[#187](../issues/187) "Request data" for closed resources (new feature)
 
 
 ### PIDs:
 
-\#155 B2SHARE Handle prefix (improvement)
+[#155](../issues/155) B2SHARE Handle prefix (improvement)
 
 
 ### General configuration:
 
-\#139 CFG_SITE_NAME variable defined as "SimpleStore" in configuration (changed to 'B2SHARE') (bugfix)
+[#139](../issues/139) CFG_SITE_NAME variable defined as "SimpleStore" in configuration (changed to 'B2SHARE') (bugfix)
 
-\#236 Move invenio-local.conf data to invenio.conf, keep only passwords in invenio-local.conf (improvement)
+[#236](../issues/236) Move invenio-local.conf data to invenio.conf, keep only passwords in invenio-local.conf (improvement)
 
 
 ### Metadata harvesting:
 
-\#40 Change /oai2d to answer through normal http, not https (bugfix)
+[#40](../issues/40) Change /oai2d to answer through normal http, not https (bugfix)
 
-\#116 Improve sets provided through OAI-PMH (improvement)
+[#116](../issues/116) Improve sets provided through OAI-PMH (improvement)
 
 
 ### Abuse form:
 
-\#246 Update abuse_form.html (bugfix)
+[#246](../issues/246) Update abuse_form.html (bugfix)
 
-\#260 Abuse form returns "Internal Server Error" on submit (bugfix)
+[#260](../issues/260) Abuse form returns "Internal Server Error" on submit (bugfix)
 
-\#265 Add field for captcha public key (bugfix)
+[#265](../issues/265) Add field for captcha public key (bugfix)
 
 
 ### Previewing:
 
-\#238 PDF Previewing won't work due to incorrect URL generated (bugfix)
+[#238](../issues/238) PDF Previewing won't work due to incorrect URL generated (bugfix)
 
 
 ### User accounts:
 
-\#73 accounts seem to be usable even with account policy requiring account activation (bugfix)
+[#73](../issues/73) accounts seem to be usable even with account policy requiring account activation (bugfix)
