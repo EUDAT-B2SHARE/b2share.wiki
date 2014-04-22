@@ -1,6 +1,6 @@
 Overview
 --------
-Release 0.5 features mainly bug fixes and improvements to existing functionality. Major improvements have been made to in particular metadata, depositing and search/browse functionality. A new community extension (BBMRI) has been added and others have been improved.
+Release 0.5 features mainly bug fixes and improvements to existing functionality. Major improvements have been made to in particular metadata, depositing and search/browse functionality. A new community extension has been added and others have been improved.
 
 Changelog
 ---------
