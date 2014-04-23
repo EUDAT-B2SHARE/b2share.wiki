@@ -1,11 +1,11 @@
 Overview
 --------
-- Major improvements have been made to in particular
+- Major improvements have been made to:
   - metadata creation interface, 
   - depositing, and 
   - search/browse functionality,
-- a brand new community extension has been added (BBMRI) and others have been improved, and
-- various bugs have been fixed, of course.
+- a new community extension has been added (BBMRI), and
+- various bugs have been fixed.
 
 Detailed Changelog
 ---------
