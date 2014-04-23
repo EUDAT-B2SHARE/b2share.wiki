@@ -1,6 +1,6 @@
 Overview
 --------
-- Major improvements have been made to in particular to 
+- Major improvements have been made to in particular
   - metadata creation interface, 
   - depositing, and 
   - search/browse functionality,
