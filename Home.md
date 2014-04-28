@@ -28,16 +28,16 @@ If you are not here and you should be, add yourself!
 |dev's name            | Github login | From  | Responsibility |
 |----------------------|--------------|-------|----------------|
 | Emanuel Dima         | @emanueldima | EKUT  | lead developer |
-| Pavel Straňák        | @stranak     | CUNI  | product manager (retired) |
 | Klára Pešková        | @peskk3am    | CUNI  | dev            |
 | Pietari Hyvärinen    | @Kallio      | CSC   | deployment lead|
 | Lassi Lehtinen       | @llehtine    | CSC   | deployment / dev |
-| Ilja Livenson        | @livenson    | KTH   | dev (emergency help only) |
 | Huw Morris           | @huwmorris   | STFC  | dev            |
 | Carl Johan Håkansson | @cjhak       | KTH   | documentation / dev |
 | Urpo Kaila           | @ukaila      | CSC   | security       |
-| ~~Adrian Mouat~~     | @amouat      |~~KTH~~| original architect & dev (retired) |
 | Hilary Hanahoe       | @hhanahoe    | TRUST | communications |
 | Mikael Karlsson      | @noumar      | CSC   | OAI-PMH, metadata |
 | Sarah Berenji Ardestani | @sarahba  | KTH   | dev |
 | Martin Philipp Hellmich | @mhellmic | CERN  | B2SHARE (and Invenio) / B2SAFE interaction |
+| ~~Adrian Mouat~~     | @amouat      |~~KTH~~| original architect & dev (retired) |
+| Ilja Livenson        | @livenson    | KTH   | dev (emergency help only) |
+| Pavel Straňák        | @stranak     | CUNI  | product manager (retired) |
