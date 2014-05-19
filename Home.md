@@ -27,12 +27,12 @@ If you are not here and you should be, add yourself!
 
 |dev's name            | Github login | From  | Responsibility |
 |----------------------|--------------|-------|----------------|
+| Carl Johan Håkansson | @cjhak       | KTH   | product manager / documentation / dev |
 | Emanuel Dima         | @emanueldima | EKUT  | lead developer |
 | Klára Pešková        | @peskk3am    | CUNI  | dev            |
 | Pietari Hyvärinen    | @Kallio      | CSC   | deployment lead|
 | Lassi Lehtinen       | @llehtine    | CSC   | deployment / dev |
 | Huw Morris           | @huwmorris   | STFC  | dev            |
-| Carl Johan Håkansson | @cjhak       | KTH   | documentation / dev |
 | Urpo Kaila           | @ukaila      | CSC   | security       |
 | Hilary Hanahoe       | @hhanahoe    | TRUST | communications |
 | Mikael Karlsson      | @noumar      | CSC   | OAI-PMH, metadata |
