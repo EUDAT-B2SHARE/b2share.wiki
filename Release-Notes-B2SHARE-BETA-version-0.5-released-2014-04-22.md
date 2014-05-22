@@ -1,3 +1,5 @@
+# B2SHARE BETA version 0.5 released 2014 04 22
+
 Overview
 --------
 - Major improvements have been made to:
