@@ -1,4 +1,25 @@
-# B2SHARE BETA version 0.5 released 2014 04 22
+# B2SHARE BETA version 0.5.1
+Released 2014-05-22
+
+Overview
+--------
+The BETA version 0.5.1 is a strict bug fix release.
+
+Detailed Changelog
+------------------
+[#214](../issues/214) "Output format" in SEARCH SETTINGS doesn't do anything
+
+[#272](../issues/272) Comment text field too large
+
+[#282](../issues/282) Comment link is missing record path
+
+[#287](../issues/287) "Request data for closed Data" form has no recaptcha box
+
+[#290](../issues/290) Access to user account failed
+
+
+# B2SHARE BETA version 0.5
+Released 2014-04-22
 
 Overview
 --------
