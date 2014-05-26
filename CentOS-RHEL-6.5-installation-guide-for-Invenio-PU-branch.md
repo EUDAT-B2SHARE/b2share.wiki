@@ -28,7 +28,6 @@ Invenio requires Python 2.7 which might break e.g. yum on CentOS/RHEL.
 For safe compilation and installation, the following code could be run in a script
 (adapted from http://rajaseelan.com/2012/01/28/installing-python-2-dot-7-2-on-centos-5-dot-2/):
 
-    ====================================================================================
     #!/bin/bash
     # v0.0.1
     # Compile Python 2.7.6 from scratch 
@@ -238,12 +237,6 @@ For safe compilation and installation, the following code could be run in a scri
     }
 
     build_python27
-
-
-    =======================================================================================
-    END OF THE SCRIPT
-    =======================================================================================`
-
 
 
 ### Set up your path
