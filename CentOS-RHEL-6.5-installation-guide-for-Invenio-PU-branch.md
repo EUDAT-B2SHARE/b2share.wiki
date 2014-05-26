@@ -240,7 +240,7 @@ For safe compilation and installation, the following code could be run in a scri
 
 
 ### Set up your path
-    export PATH="/usr/local/bin:$PATH”
+    export PATH="/usr/local/bin:$PATH"
     export PATH="/opt/python-2.7.2/bin/:$PATH"
 
 ### Install setuptools for version 2.7.6
