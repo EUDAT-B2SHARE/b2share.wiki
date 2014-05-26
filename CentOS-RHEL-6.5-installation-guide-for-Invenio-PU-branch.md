@@ -353,7 +353,7 @@ Once you have everything installed you can create database and populate it with 
     (invenio)$ inveniomanage database create
     (invenio)$ inveniomanage demosite create
 
-Now you should be able to run the development server. Invenio uses Celery <http://www.celeryproject.org/> and Redis <http://redis.io/> which must be running alongside with the web server.
+Now you should be able to run the development server. Invenio uses Celery (<http://www.celeryproject.org/>) and Redis (<http://redis.io/>) which must be running alongside with the web server.
 
     $ # make sure that redis is running
     $ sudo service redis-server status
@@ -373,9 +373,9 @@ Now you should be able to run the development server. Invenio uses Celery <http:
 
 
 **Troubleshooting:** As a developer, you may want to use the provided
-``Procfile`` with honcho <https://pypi.python.org/pypi/honcho>. It
+``Procfile`` with honcho (<https://pypi.python.org/pypi/honcho>). It
 starts all the services at once with nice colors. Be default, it also runs
-flower <https://pypi.python.org/pypi/flower> which offers a web interface
+flower (<https://pypi.python.org/pypi/flower>) which offers a web interface
 to monitor the *Celery* tasks.
 
     (invenio)$ pip install flower
