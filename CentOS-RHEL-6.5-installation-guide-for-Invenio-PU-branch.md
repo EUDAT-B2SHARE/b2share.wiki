@@ -256,6 +256,7 @@ For safe compilation and installation, the following code could be run in a scri
     $ easy_install Babel
     $ pip install -U virtualenvwrapper
     $ source .bashrc
+    $ export PATH+=:$HOME/bin
 
 
 ### Running MySQL 
