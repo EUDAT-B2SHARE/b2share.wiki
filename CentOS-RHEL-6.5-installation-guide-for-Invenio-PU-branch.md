@@ -256,7 +256,14 @@ For safe compilation and installation, the following code could be run in a scri
     $ easy_install Babel
     $ pip install -U virtualenvwrapper
     $ source .bashrc
+    $ mkdir -p $HOME/bin
+    $ which git-new-workdir || { \
+         wget https://raw.github.com/git/git/master/contrib/workdir/git-new-workdir \
+         -O $HOME/bin/git-new-workdir; chmod +x $HOME/bin/git-new-workdir; }
+NOTE: Check that ~/bin is in your $PATH.
+
     $ export PATH+=:$HOME/bin
+    
 
 
 ### Running MySQL 
