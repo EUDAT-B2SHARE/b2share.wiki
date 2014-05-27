@@ -254,7 +254,13 @@ For safe compilation and installation, the following code could be run in a scri
     easy_install pip
     pip install virtualenv
     easy_install Babel
+    pip install -U virtualenvwrapper
 
+### Running MySQL 
+    /etc/init.d/mysqld start
+     export MYSQL_ROOT=invenio
+     mysqladmin -u root password $MYSQL_ROOT
+    
 
 ## Install Invenio PU branch
 Copied from: https://github.com/jirikuncar/invenio/blob/pu/INSTALL.rst
@@ -401,9 +407,9 @@ Good luck, and thanks for choosing Invenio.
 
 `$ find / -iname virtualenvwrapper.sh`
 
-`/opt/python-2.7.2/bin/virtualenvwrapper.sh`
+`/opt/python-2.7.6/bin/virtualenvwrapper.sh`
 
-`$ source /opt/python-2.7.2/bin/virtualenvwrapper.sh`
+`$ source /opt/python-2.7.6/bin/virtualenvwrapper.sh`
 
 ### node command not found when running Bower/ Grunt
 
