@@ -241,7 +241,7 @@ For safe compilation and installation, the following code could be run in a scri
 
 ### Set up your path
     export PATH="/usr/local/bin:$PATH"
-    export PATH="/opt/python-2.7.2/bin/:$PATH"
+    export PATH="/opt/python-2.7.6/bin/:$PATH"
 
 ### Install setuptools for version 2.7.6
     wget --no-check-certificate https://pypi.python.org/packages/source/s/setuptools/setuptools-1.4.2.tar.gz
