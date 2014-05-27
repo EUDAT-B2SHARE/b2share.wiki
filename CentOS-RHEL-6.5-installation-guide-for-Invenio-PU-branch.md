@@ -250,11 +250,13 @@ For safe compilation and installation, the following code could be run in a scri
     python2.7 setup.py install
 
 ### Install pip and virtualenv for Python 2.7.6 
-    curl https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py | python2.7 -
-    easy_install pip
-    pip install virtualenv
-    easy_install Babel
-    pip install -U virtualenvwrapper
+    $ curl https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py | python2.7 -
+    $ easy_install pip
+    $ pip install virtualenv
+    $ easy_install Babel
+    $ pip install -U virtualenvwrapper
+    $ source .bashrc
+
 
 ### Running MySQL 
     /etc/init.d/mysqld start
