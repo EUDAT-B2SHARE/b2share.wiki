@@ -253,6 +253,8 @@ For safe compilation and installation, the following code could be run in a scri
     curl https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py | python2.7 -
     easy_install pip
     pip install virtualenv
+    easy_install Babel
+
 
 ## Install Invenio PU branch
 Copied from: https://github.com/jirikuncar/invenio/blob/pu/INSTALL.rst
@@ -391,3 +393,22 @@ Good luck, and thanks for choosing Invenio.
        - Invenio Development Team
          <info@invenio-software.org>
          <http://invenio-software.org/>
+
+
+## Tips: 
+
+### mkvirtualenv command not found
+
+`$ find / -iname virtualenvwrapper.sh`
+
+`/opt/python-2.7.2/bin/virtualenvwrapper.sh`
+
+`$ source /opt/python-2.7.2/bin/virtualenvwrapper.sh`
+
+### node command not found when running Bower/ Grunt
+
+Do $ which nodejs and create a softlink to it named node in the same directory where nodejs is located. Note that some UNIX systems might have another utility called node already installed.
+
+### Bower and Grunt not found:
+
+`$ npm install -g grunt-cli bower`
