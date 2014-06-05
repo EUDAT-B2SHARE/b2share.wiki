@@ -9,7 +9,15 @@
 
 # Development workflow
 
-- python sources: the installation creates a python egg link (an 'editable' package) for the sources. The sources can be edited directly then just a server restart is needed. 
+For development, start b2share with:
+
+````
+$ inveniomanage runserver -d -r
+````
+
+This will enable the debug mode (the werkzeug debugger) and automatic monitoring of the python files for changes.
+
+- python sources: the installation creates a python egg link (an 'editable' package) for the sources, which can be edited directly. 
 - most of the img, js, css files are located in `invenio/base/static`; all the statics are copied to the `.virtualenv/var/invenio.base-instance/` folder by the `$ inveniomanage collect` command (uses flask-collect)
 - the templates are located in several extensions/modules, in `templates` folders.
 
