@@ -14,7 +14,7 @@ The installation creates a python egg link (an 'editable' package) for the sourc
 # Code paths
 
 - running `inveniomanage xxx` seems to map to the python code in `base/scripts/xxx.py`, via `flask.script` (see [http://flask-script.readthedocs.org/](http://flask-script.readthedocs.org/))
-- `inveniomanage runserver` starts the server in debug mode, also via flask script extension [http://flask-script.readthedocs.org/#runserver](http://flask-script.readthedocs.org/#runserver)
+- `inveniomanage runserver` starts the server in debug mode, also via flask script extension [http://flask-script.readthedocs.org/#runserver](http://flask-script.readthedocs.org/#runserver). The root function that creates and initialises the app object is `base/factory.py/create_app`; presumably when running on apache, the `base/factory.py/create_wsgi_app` function must be called.
 
 # Transition of files
 
