@@ -1,5 +1,7 @@
 This installation guide is based on CentOS 6.5 minimal iso.
 
+All the current instructions have been integrated into a vagrant file and 2 scripts, see [https://github.com/B2SHARE/invenio-scripts/tree/master/invenio-pu](https://github.com/B2SHARE/invenio-scripts/tree/master/invenio-pu)
+
 ### Stop and disable iptables:
     /etc/init.d/iptables stop
     chkconfig iptables off
