@@ -9,7 +9,9 @@
 
 # Development workflow
 
-The installation creates a python egg link (an 'editable' package) for the sources (the sources can be edited directly). The asset files seem to be located into the virtualenv/var/invenio.base-instance; changing such a file (img, js, css) will require a build step (yet unclear).
+- python sources: the installation creates a python egg link (an 'editable' package) for the sources. The sources can be edited directly then just a server restart is needed. 
+- most of the img, js, css files are located in `invenio/base/static`; all the statics are copied to the `.virtualenv/var/invenio.base-instance/` folder by the `$ inveniomanage collect` command (uses flask-collect)
+- the templates are located in several extensions/modules, in `templates` folders.
 
 # Code paths
 
