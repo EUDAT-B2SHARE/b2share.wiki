@@ -16,6 +16,8 @@ The installation creates a python egg link (an 'editable' package) for the sourc
 - running `inveniomanage xxx` seems to map to the python code in `base/scripts/xxx.py`, via `flask.script` (see [http://flask-script.readthedocs.org/](http://flask-script.readthedocs.org/))
 - `inveniomanage runserver` starts the server in debug mode, also via flask script extension [http://flask-script.readthedocs.org/#runserver](http://flask-script.readthedocs.org/#runserver). The root function that creates and initialises the app object is `base/factory.py/create_app`; presumably when running on apache, the `base/factory.py/create_wsgi_app` function must be called.
 
+- the packages/blueprints/modules/extensions are automatically discovered through the use of the flask registry extension (written by the Invenio people themselves) [http://flask-registry.readthedocs.org/](http://flask-registry.readthedocs.org/). 
+
 # Transition of files
 
 Below is a list of files belonging to the old "next" branch of invenio that have been modified for our purposes in b2share. For each one of these files we must find the modified code (diff) and port it to the new "b2share-pu" branch, if the change is still needed. It is preferable that the code changes be not ported at all, if they can be replaced by configuration options or by developing additional extensions.
