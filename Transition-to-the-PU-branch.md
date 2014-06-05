@@ -1,3 +1,20 @@
+# Tools & Services
+
+- the installation uses the python environments (virtualenv); grunt tasks don't work properly without it
+- **bower** is a package management used for automatically downloading front-end packages. The installation script uses it to download locally (to the `bower_components` folder) all the packages specified in `bower.json`. The important ones are `bootstrap`, `bootstrap-switch`, `less`, `jquery`, `plupload`, `typeahead`.
+- **grunt** is a javascript task runner. It is used during the installation to copy the front-end files downloaded by bower to the final installation path, then to minify some javascript files (see `Gruntfile.js` and the `grunt` folder).
+- **celery** is a (distributed) task queue. Not sure exactly what it is used for.
+- **mysql** is used for the database, via SQL-Alchemy
+- **redis** is used as cache for search results
+
+# Code paths
+
+The installation creates a python egg link (an 'editable' package) for the sources (the sources can be edited directly). The asset files seem to be located into the virtualenv/var/invenio.base-instance; changing such a file (img, js, css) will require a build step (yet unclear).
+
+
+
+# Transition of files
+
 Below is a list of files belonging to the old "next" branch of invenio that have been modified for our purposes in b2share. For each one of these files we must find the modified code (diff) and port it to the new "b2share-pu" branch, if the change is still needed. It is preferable that the code changes be not ported at all, if they can be replaced by configuration options or by developing additional extensions.
 
 	lib/bibdocfile.py
