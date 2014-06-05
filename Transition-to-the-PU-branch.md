@@ -7,10 +7,13 @@
 - **mysql** is used for the database, via SQL-Alchemy
 - **redis** is used as cache for search results
 
-# Code paths
+# Development workflow
 
 The installation creates a python egg link (an 'editable' package) for the sources (the sources can be edited directly). The asset files seem to be located into the virtualenv/var/invenio.base-instance; changing such a file (img, js, css) will require a build step (yet unclear).
 
+# Code paths
+
+- running `inveniomanage xxx` seems to map to the python code in `base/scripts/xxx.py`, via `flask.script` 
 
 
 # Transition of files
