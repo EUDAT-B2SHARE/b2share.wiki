@@ -1,3 +1,25 @@
+# git: structure and tools
+
+During the transition to the invenio/PU branch, there will be two important git branches: 
+
+ - `master`: contains the overlays for the old invenio/next and deployment scripts for the overlays. The folders in this branch are `invenio` (changes of original invenio files), `simplestore` (new files needed by b2share) and `deployment` (scripts for adding the overlays)
+ - `b2share-pu`: contains a full copy of the invenio/pu branch, modified as needed by b2share. It is no longer an overlay but a full modification of invenio
+
+The transition plan is to migrate the overlay code from `master` to `b2share-pu` and then replace master with b2share-pu completely.
+
+The diff between our b2share-pu branch and the invenio code can now be inspected with:
+
+````
+$ git diff b2share-pu...jiri/pu
+````
+
+where `jiri` is supposed to be a git remote which can be set up with the command: 
+
+````
+$ git remote add jiri https://github.com/jirikuncar/invenio.git
+````
+
+
 # Tools & Services
 
 - the installation uses the python environments (virtualenv); grunt tasks don't work properly without it
