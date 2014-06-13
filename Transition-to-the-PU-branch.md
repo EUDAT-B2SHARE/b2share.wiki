@@ -1,4 +1,4 @@
-# git: structure and tools
+# git repository: structure and tools
 
 During the transition to the invenio/PU branch, there will be two important git branches: 
 
