@@ -1,4 +1,4 @@
-This page is dedicated to testing of [Invenio](http://invenio-software.org) and the [B2Share](https://github.com/B2SHARE/b2share) overlay.
+This page is dedicated to testing of [Invenio](http://invenio-software.org) and the [B2Share](https://github.com/B2SHARE/b2share) overlay. More information from Invenio about the tests-suite can be found in their hacking section: http://invenio-demo.cern.ch/help/hacking/test-suite
 
 # Testing basics 
 
