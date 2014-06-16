@@ -68,6 +68,11 @@ All tests are redirected to the `testutils.py` module:
     * collects all `*_flask_tests.py` files within 'invenio' recursive
     * inherits: `FlaskSQLAlchemyTest` -> flask dependency
 
+#### Enable X-Forwarding
+
+* stub
+
+
 ## B2Share Overlay Tests
 
 B2share is an extension on Invenio...
