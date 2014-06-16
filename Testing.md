@@ -34,6 +34,17 @@ sudo su -c "sudo -u apache /opt/invenio/bin/inveniocfg --run-web-tests"
 sudo su -c "sudo -u apache /opt/invenio/bin/inveniocfg --run-regression-tests"
 ```
 
+**Run individual tests**
+
+```bash
+INVENIO_DIR="/opt/invenio"
+sudo su -c "sudo -u apache python $INVENIO_DIR/lib/python/invenio/XXX_unit_tests.py"
+# spawns Firefox Selenium
+sudo su -c "sudo -u apache python $INVENIO_DIR/lib/python/invenio/XXX_web_tests.py"
+sudo su -c "sudo -u apache python $INVENIO_DIR/lib/python/invenio/XXX_regression_tests.py"
+# NOTE: flask and js do not execute directly from cli
+```
+
 #### Inner working
 
 The subroutine call path that is being executed from `inveniocfg` to execute `--run-XX-tests` is described below:
