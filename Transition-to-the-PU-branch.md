@@ -1,22 +1,22 @@
 # git repository structure
 
-During the transition to the invenio/PU branch, there will be two important git branches: 
+During the transition to the new version of the invenio/next branch, there will be two important git branches in our repository: 
 
  - `master`: contains the overlays for the old invenio/next and deployment scripts for the overlays. The folders in this branch are `invenio` (changes of original invenio files), `simplestore` (new files needed by b2share) and `deployment` (scripts for adding the overlays)
- - `b2share-pu`: contains a full copy of the invenio/pu branch, modified as needed by b2share. It is no longer an overlay but a full modification of invenio
+ - `b2share-next`: contains a full copy of the invenio/next branch, modified as needed by b2share. It is no longer an overlay but a full modification of invenio (hopefully our code will be in new modules and extensions)
 
-The transition plan is to migrate the overlay code from `master` to `b2share-pu` and then replace master with b2share-pu completely.
+The transition plan is to migrate the overlay code from `master` to `b2share-next` and then replace master with b2share-next completely.
 
-The diff between our b2share-pu branch and the invenio code can now be inspected with:
-
-````
-$ git diff b2share-pu...jiri/pu
-````
-
-where `jiri` is supposed to be a git remote which can be set up with the command: 
+The diff between our b2share-next branch and the invenio code can now be inspected with:
 
 ````
-$ git remote add jiri https://github.com/jirikuncar/invenio.git
+$ git diff b2share-next invenio/next
+````
+
+where `invenio` is supposed to be a git remote. This git remote can be set up with the command:
+
+````
+$ git remote add invenio https://github.com/inveniosoftware/invenio.git
 ````
 
 
