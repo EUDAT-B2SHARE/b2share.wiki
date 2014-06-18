@@ -1,3 +1,8 @@
+# Problems
+
+- `BundleError: something/something.css does not exist`
+    + Solution: rerun `$ inveniomanage collect`
+
 # git repository structure
 
 During the transition to the new version of the invenio/next branch, there will be two important git branches in our repository: 
