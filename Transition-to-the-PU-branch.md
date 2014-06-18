@@ -30,7 +30,7 @@ $ git remote add invenio https://github.com/inveniosoftware/invenio.git
 - the installation uses the python environments (virtualenv); grunt tasks don't work properly without it
 - **bower** is a package management used for automatically downloading front-end packages. The installation script uses it to download locally (to the `bower_components` folder) all the packages specified in `bower.json`. The important ones are `bootstrap`, `bootstrap-switch`, `less`, `jquery`, `plupload`, `typeahead`.
 - **grunt** is a javascript task runner. It is used during the installation to copy the front-end files downloaded by bower to the final installation path, then to minify some javascript files (see `Gruntfile.js` and the `grunt` folder).
-- **celery** is a (distributed) task queue. Not sure exactly what it is used for.
+- **celery** is a (distributed) task queue. Not sure exactly what it is used for. We can use **flower** to monitor the celery tasks: [flower-docs](http://celery.readthedocs.org/en/latest/userguide/monitoring.html#flower-real-time-celery-web-monitor)
 - **mysql** is used for the database, via SQL-Alchemy
 - **redis** is used as cache for search results
 
