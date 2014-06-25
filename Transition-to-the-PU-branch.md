@@ -1,8 +1,3 @@
-# Problems
-
-- `BundleError: something/something.css does not exist`
-    + Solution: rerun `$ inveniomanage collect`
-
 # git repository structure
 
 During the transition to the new version of the invenio/next branch, there will be two important git branches in our repository: 
@@ -34,6 +29,11 @@ $ git remote add invenio https://github.com/inveniosoftware/invenio.git
 - **mysql** is used for the database, via SQL-Alchemy
 - **redis** is used as cache for search results
 
+# Problems
+
+- `BundleError: something/something.css does not exist`
+    + Solution: rerun `$ inveniomanage collect`
+
 # Development workflow
 
 For development, start b2share with:
@@ -46,7 +46,9 @@ This will enable the debug mode (the werkzeug debugger) and automatic monitoring
 
 - python sources: the installation creates a python egg link (an 'editable' package) for the sources, which can be edited directly. 
 - the templates are located in several extensions/modules, in `templates` folders. They can also be edited directly and are reloaded automatically when using the `inveniomanage runserver -r`
-- most of the img, js, css files are located in `invenio/base/static`; all the statics are copied to the `.virtualenv/var/invenio.base-instance/` folder by the `$ inveniomanage collect` command (uses flask-collect)
+- most of the img, js, css files are located in `invenio/base/static`; all the statics are copied to the `.virtualenv/var/invenio.base-instance/` folder by the `$ inveniomanage collect` command (uses flask-collect). 
+
+**After editing css or js files, run `inveniomanage collect` for the changes to take effect**.
 
 # Code paths
 
