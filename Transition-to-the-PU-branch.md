@@ -119,29 +119,15 @@ Below is a list of files belonging to the old "next" branch of invenio that have
 		- unported
 	templates/format_templates/Default_HTML_brief.tpl
 		- unported
-	templates/header.html
-		- unported
-	templates/mail_html.tpl
-		- unported
-	templates/mail_text.tpl
-		- unported
-	templates/page.html
-		- unported
 	templates/record.html
 		- unported
 	templates/webaccount_index.html
 		- unported
 	templates/webaccount_login.html
 		- unported
-	templates/websearch_helpers.html
-		- unported
-	templates/websearch_index.html
-		- unported
 	templates/websearch_results.html
 		- unported
 	templates/websearch_search.html
 		- unported
 	templates/websession_account_address_activation_email_body.html
-		- unported
-	var/www/css/websearch_index.css
 		- unported
