@@ -38,6 +38,7 @@ If you are not here and you should be, add yourself!
 | Mikael Karlsson      | @noumar      | CSC   | OAI-PMH, metadata |
 | Sarah Berenji Ardestani | @sarahba  | KTH   | dev |
 | Martin Philipp Hellmich | @mhellmic | CERN  | B2SHARE (and Invenio) / B2SAFE interaction |
+| Dennis Blommensteijn | @dblommesteijn | SURFsara | dev |
 | ~~Adrian Mouat~~     | @amouat      |~~KTH~~| original architect & dev (retired) |
-| Ilja Livenson        | @livenson    | KTH   | dev (emergency help only) |
-| Pavel Straňák        | @stranak     | CUNI  | product manager (retired) |
+| ~~Ilja Livenson~~        | @livenson    | KTH   | dev (retired) |
+| ~~Pavel Straňák~~        | @stranak     | CUNI  | product manager (retired) |
