@@ -1,6 +1,6 @@
 Welcome to the B2SHARE Development wiki!
 
-[User documentation](wiki/User-Documentation) has been copied from Confluence. In order to add/edit attachments and/or images to wiki, you need to clone it: `git clone https://github.com/SimpleStore/simplestore.wiki.git`.
+[User documentation](wiki/User-Documentation) has been copied from Confluence. In order to add/edit attachments and/or images to wiki, you need to clone it: `git clone https://github.com/EUDAT-B2SHARE/b2share.wiki.git`.
 
 
 B2SHARE Instances
