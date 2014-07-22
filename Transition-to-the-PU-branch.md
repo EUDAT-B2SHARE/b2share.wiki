@@ -57,26 +57,8 @@ This will enable the debug mode (the werkzeug debugger) and automatic monitoring
 
 - the packages/blueprints/modules/extensions are automatically discovered through the use of the flask registry extension (written by the Invenio people themselves) [http://flask-registry.readthedocs.org/](http://flask-registry.readthedocs.org/). 
 
-# Transition of files
+# Unported files
 
-Below is a list of files belonging to the old "next" branch of invenio that have been modified for our purposes in b2share. For each one of these files we must find the modified code (diff) and port it to the new "b2share-pu" branch, if the change is still needed. It is preferable that the code changes be not ported at all, if they can be replaced by configuration options or by developing additional extensions.
-
-	lib/bibdocfile.py
-		- DONE
-	lib/bibformat_elements/bfe_abstract.py
-		- DONE
-	lib/bibformat_elements/bfe_authors.py
-		- DONE
-	lib/bibformat_elements/bfe_fulltext.py
-		- DONE
-	lib/bibformat_elements/bfe_fulltext_mini.py
-		- DONE
-	lib/bibformat_elements/bfe_keywords.py
-		- DONE
-	lib/bibformat_elements/bfe_metadata.py
-		- NOT USED ANYMORE
-	lib/bibupload.py
-		- unported
 	lib/inveniogc.py
 		- unported
 	lib/oai_repository_server.py
@@ -111,23 +93,11 @@ Below is a list of files belonging to the old "next" branch of invenio that have
 		- unported
 	etc/bibformat/output_formats/HDMD.bfo
 		- unported
-	templates/breadcrumbs.html
-		- unported
-	templates/footer.html
-		- unported
-	templates/format_templates
-		- unported
 	templates/format_templates/Default_HTML_brief.tpl
 		- unported
 	templates/record.html
 		- unported
-	templates/webaccount_index.html
-		- unported
-	templates/webaccount_login.html
-		- unported
 	templates/websearch_results.html
-		- unported
-	templates/websearch_search.html
 		- unported
 	templates/websession_account_address_activation_email_body.html
 		- unported
