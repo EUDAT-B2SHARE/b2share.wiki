@@ -64,17 +64,17 @@ Below is a list of files belonging to the old "next" branch of invenio that have
 	lib/bibdocfile.py
 		- unported
 	lib/bibformat_elements/bfe_abstract.py
-		- unported
+		- DONE
 	lib/bibformat_elements/bfe_authors.py
-		- unported
+		- DONE
 	lib/bibformat_elements/bfe_fulltext.py
-		- unported
+		- DONE
 	lib/bibformat_elements/bfe_fulltext_mini.py
-		- unported
+		- DONE
 	lib/bibformat_elements/bfe_keywords.py
-		- unported
+		- DONE
 	lib/bibformat_elements/bfe_metadata.py
-		- unported
+		- NOT USED ANYMORE
 	lib/bibupload.py
 		- unported
 	lib/inveniogc.py
