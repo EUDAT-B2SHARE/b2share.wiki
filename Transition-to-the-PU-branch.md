@@ -62,7 +62,7 @@ This will enable the debug mode (the werkzeug debugger) and automatic monitoring
 Below is a list of files belonging to the old "next" branch of invenio that have been modified for our purposes in b2share. For each one of these files we must find the modified code (diff) and port it to the new "b2share-pu" branch, if the change is still needed. It is preferable that the code changes be not ported at all, if they can be replaced by configuration options or by developing additional extensions.
 
 	lib/bibdocfile.py
-		- unported
+		- DONE
 	lib/bibformat_elements/bfe_abstract.py
 		- DONE
 	lib/bibformat_elements/bfe_authors.py
