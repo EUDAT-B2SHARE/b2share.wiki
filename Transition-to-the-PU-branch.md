@@ -59,8 +59,6 @@ This will enable the debug mode (the werkzeug debugger) and automatic monitoring
 
 # Unported files
 
-	lib/inveniogc.py
-		- unported
 	lib/oai_repository_server.py
 		- unported
 	lib/record_blueprint.py
