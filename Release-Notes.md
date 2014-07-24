@@ -12,18 +12,26 @@ Detailed Changelog
 
 ### Adaptions to match the latest version of Invenio
 [#298] (../issues/298) Add wiki description of the github structure for transitioning to the PU branch
+
 [#307] (../issues/307) Port simplestore depositing module to b2share-next
+
 [#308] (../issues/308) Move the `invenio-scripts/invenio-pu` installation scripts to a new branch
 
 ### Enhancements
+
 [#148] (../issues/148) Turn on Comments
 
 ### Bug fixes
 [#126] (../issues/126) Optimize our use and settings of Invenio
+
 [#203] (../issues/203) Download file button should save files always
+
 [#275] (../issues/275) Errors in adding a comment to a record
+
 [#278] (../issues/278) User password changing
+
 [#280] (../issues/280) Facet widget goes on top of searchbox
+
 [#301] (../issues/301) bibscheduler dies while starting
 
 
