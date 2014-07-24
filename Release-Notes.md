@@ -1,3 +1,33 @@
+# B2SHARE BETA version 0.6
+Released 2014-07-24
+
+Overview
+--------
+B2SHARE 0.6 has been rewritten to support the latest version of Invenio. An enhancement in this release is the enabling of comments for deposited material. The release also includes some bug fixes.
+
+Version 0.6 is only released as source code. It is not deployed in the EUDAT B2SHARE service.
+
+Detailed Changelog
+------------------
+
+### Adaptions to match the latest version of Invenio
+[#298] (../issues/298) Add wiki description of the github structure for transitioning to the PU branch
+[#307] (../issues/307) Port simplestore depositing module to b2share-next
+[#308] (../issues/308) Move the `invenio-scripts/invenio-pu` installation scripts to a new branch
+
+### Enhancements
+[#148] (../issues/148) Turn on Comments
+
+### Bug fixes
+[#126] (../issues/126) Optimize our use and settings of Invenio
+[#203] (../issues/203) Download file button should save files always
+[#275] (../issues/275) Errors in adding a comment to a record
+[#278] (../issues/278) User password changing
+[#280] (../issues/280) Facet widget goes on top of searchbox
+[#301] (../issues/301) bibscheduler dies while starting
+
+
+
 # B2SHARE BETA version 0.5.1
 Released 2014-05-22
 
