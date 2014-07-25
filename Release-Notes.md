@@ -1,5 +1,5 @@
 # B2SHARE BETA version 0.6
-Released 2014-07-24
+Released 2014-07-25
 
 Overview
 --------
