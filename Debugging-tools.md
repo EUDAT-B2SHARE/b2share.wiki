@@ -1,3 +1,6 @@
+**This page is deprecated! Waiting for `b2share-next` to become stable!**
+***
+
 ### Werkzeug debugger 
 
 In case an exception occurs while rendering a web page, the werkzeug debugger prints in the browser a stack trace with full information. On the same browser page one can view the source code for each stack frame and also create interactive Python interpreters, allowing for inspection of the variables.
