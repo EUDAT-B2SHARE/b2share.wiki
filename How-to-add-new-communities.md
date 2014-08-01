@@ -1,3 +1,6 @@
+**This page is deprecated! Waiting for `b2share-next` to become stable!**
+***
+
 1. Go to `b2share/simplestore/lib/simplestore_model/metadata`
 
 2. Copy an existing file (e.g. `bbmri_metadata_config.py`) and name it following the pattern `COMMUNITY_metadata_config.py`
