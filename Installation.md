@@ -26,7 +26,7 @@ Development requires your host system to checkout/ clone both `b2share` and `inv
 *NOTE: vagrant will throw an error if no b2share folder is present!*
 ```
 $ ls /path/to/your/repositories/
-# b2share     invenio-scripts     ...
+  b2share     invenio-scripts     ...
 ```
 Vagrant will mount the b2share (on your HOST machine) via `shared_folder` into the same directory as the deployment script will clone the latest version of `master`.
 
