@@ -1,3 +1,34 @@
+# B2SHARE BETA version 0.7
+Released 2014-08-18
+
+Overview
+--------
+B2SHARE 0.7 finalises the transition to the latest version of Invenio. An enhancement in this relase is that authentication for the REST API is now supported. We also have a new module for documentation, so documentation does not need to be copied from the wiki anymore, and automatic testing has been improved. The release also includes bug fixes.
+
+Version 0.7 is only released as source code. It is not deployed in the EUDAT B2SHARE service.
+
+Detailed Changelog
+------------------
+
+### Adaptions to match the latest version of Invenio
+[#285] (../issues/285) Integrate the invenio/PU branch
+[#323] (../issues/323) Switch repos and installation scripts to the new version
+[#335] (../issues/335) Port the remaining files to b2share-next
+[#347] (../issues/347) Error building b2share-next branch
+[#350] (../issues/350) Replace the master branch with b2share-next, make sure the scripts still work
+
+### Enhancements
+[#286] (../issues/286) Run the existing invenio tests
+[#326] (../issues/326) Create a module for b2share docs (the links at the bottom of the page: about, terms, faq, user guide)
+[#312] (../issues/312) REST API: investigate oauth support in Invenio  DONE question
+[#313] (../issues/313) REST API: Implement or port OAuth support  DONE enhancement Important
+[#344] (../issues/344) REST-API optional auth access to public
+
+### Bug fixes
+[#317] (../issues/317) 404 after clicking 'deposite another item'
+[#333] (../issues/333) Replace 'simplestore' references in source code, comments and elsewhere
+
+
 # B2SHARE BETA version 0.6
 Released 2014-07-25
 
