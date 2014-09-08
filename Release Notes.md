@@ -1,0 +1,219 @@
+# B2SHARE BETA version 0.7
+Released 2014-08-18
+
+Overview
+--------
+B2SHARE 0.7 finalises the transition to the latest version of Invenio. An enhancement in this relase is that authentication for the REST API is now supported. We also have a new module for documentation, so documentation does not need to be copied from the wiki anymore, and automatic testing has been improved. The release also includes bug fixes.
+
+Version 0.7 is only released as source code. It is not deployed in the EUDAT B2SHARE service.
+
+Detailed Changelog
+------------------
+
+### Adaptions to match the latest version of Invenio
+[#285] (../issues/285) Integrate the invenio/PU branch
+
+[#323] (../issues/323) Switch repos and installation scripts to the new version
+
+[#335] (../issues/335) Port the remaining files to b2share-next
+
+[#347] (../issues/347) Error building b2share-next branch
+
+[#350] (../issues/350) Replace the master branch with b2share-next, make sure the scripts still work
+
+### Enhancements
+[#286] (../issues/286) Run the existing invenio tests
+
+[#326] (../issues/326) Create a module for b2share docs (the links at the bottom of the page: about, terms, faq, user guide)
+
+[#312] (../issues/312) REST API: investigate oauth support in Invenio  DONE question
+
+[#313] (../issues/313) REST API: Implement or port OAuth support  DONE enhancement Important
+
+[#344] (../issues/344) REST-API optional auth access to public
+
+### Bug fixes
+[#317] (../issues/317) 404 after clicking 'deposite another item'
+
+[#333] (../issues/333) Replace 'simplestore' references in source code, comments and elsewhere
+
+
+# B2SHARE BETA version 0.6
+Released 2014-07-25
+
+Overview
+--------
+B2SHARE 0.6 has been rewritten to support the latest version of Invenio. An enhancement in this release is the enabling of comments for deposited material. The release also includes some bug fixes.
+
+Version 0.6 is only released as source code. It is not deployed in the EUDAT B2SHARE service.
+
+Detailed Changelog
+------------------
+
+### Adaptions to match the latest version of Invenio
+[#298] (../issues/298) Add wiki description of the github structure for transitioning to the PU branch
+
+[#307] (../issues/307) Port simplestore depositing module to b2share-next
+
+[#308] (../issues/308) Move the `invenio-scripts/invenio-pu` installation scripts to a new branch
+
+### Enhancements
+
+[#148] (../issues/148) Turn on Comments
+
+### Bug fixes
+[#126] (../issues/126) Optimize our use and settings of Invenio
+
+[#203] (../issues/203) Download file button should save files always
+
+[#275] (../issues/275) Errors in adding a comment to a record
+
+[#278] (../issues/278) User password changing
+
+[#280] (../issues/280) Facet widget goes on top of searchbox
+
+[#301] (../issues/301) bibscheduler dies while starting
+
+
+
+# B2SHARE BETA version 0.5.1
+Released 2014-05-22
+
+Overview
+--------
+The BETA version 0.5.1 is a strict bug fix release.
+
+Detailed Changelog
+------------------
+[#214](../issues/214) "Output format" in SEARCH SETTINGS doesn't do anything
+
+[#272](../issues/272) Comment text field too large
+
+[#282](../issues/282) Comment link is missing record path
+
+[#287](../issues/287) "Request data for closed Data" form has no recaptcha box
+
+[#290](../issues/290) Access to user account failed
+
+
+# B2SHARE BETA version 0.5
+Released 2014-04-22
+
+Overview
+--------
+- Major improvements have been made to:
+  - metadata creation interface, 
+  - depositing, and 
+  - search/browse functionality,
+- a new community extension has been added (BBMRI), and
+- various bugs have been fixed.
+
+Detailed Changelog
+---------
+
+### Metadata form and depositing:
+
+[#98](../issues/98) adding tags afterwards (improvement)
+
+[#109](../issues/109) Immediate ingest (improvement)
+
+[#154](../issues/154) Tooltips should use Bootstrap instead of JQuery (improvement)
+
+[#161](../issues/161) Fix "Creator" and "Contributor" attributes (improvement)
+
+[#167](../issues/167) Improve metadata form (tooltips texts, placeholders, input fields, automatically generated values for publisher, publication date and language) (improvement)
+
+[#194](../issues/194) Contact info attributes (improvement)
+
+[#204](../issues/204) The list controls in deposits should allow for multiple values (improvement)
+
+
+### Search and browse:
+
+[#43](../issues/43) Inconsistent placement of search bar in the blue bar (new design) (improvement)
+
+[#91](../issues/91) Truncate "latest deposits" text of each record, only show the first line(s) (improvement)
+
+[#93](../issues/93) Modify installation script to make domains to websearch configuration also (improvement)
+
+[#113](../issues/113) Make toggle character of collections obvious (improvement)
+
+[#213](../issues/213) Search results - download doesn't work (improvement)
+
+[#225](../issues/225) Some records are not displayed correctly in search results (missing title, description) (bugfix)
+
+
+### Community extensions:
+
+[#96](../issues/96) Improve the list of ontology languages for EUON (controlled vocabulary) (improvement)
+
+[#150](../issues/150) Community extension for BBMRI (new feature)
+
+[#205](../issues/205) The list fields (when depositing) should only allow predefined values from the lists (improvement)
+
+[#207](../issues/207) Change icon for Biomedical Research domain (improvement)
+
+
+### Record page:
+
+[#206](../issues/206) The record page doesn't need to show the checksum so prominently (improvement)
+
+[#209](../issues/209) Displaying records in the same collection (from record page) doesn't work (bugfix)
+
+[#224](../issues/224) Record page says new record, although the record is non-existing (bugfix)
+
+[#231](../issues/231) The record page should return "Error" when the URL is incorrect (bugfix)
+
+[#235](../issues/235) The "new record" page should look better and be dynamic (improvement)
+
+
+### Documentation:
+
+[#54](../issues/54) The ToU, FAQ, About markup documents should be copyed from the wiki during build (improvement)
+
+[#215](../issues/215) Make wiki page for adding community extensions (new feature)
+
+
+### Restricted data:
+
+[#101](../issues/101) closed data not clearly indicated in GUI. (improvement)
+
+[#187](../issues/187) "Request data" for closed resources (new feature)
+
+
+### PIDs:
+
+[#155](../issues/155) B2SHARE Handle prefix (improvement)
+
+
+### General configuration:
+
+[#139](../issues/139) CFG_SITE_NAME variable defined as "SimpleStore" in configuration (changed to 'B2SHARE') (bugfix)
+
+[#236](../issues/236) Move invenio-local.conf data to invenio.conf, keep only passwords in invenio-local.conf (improvement)
+
+
+### Metadata harvesting:
+
+[#40](../issues/40) Change /oai2d to answer through normal http, not https (bugfix)
+
+[#116](../issues/116) Improve sets provided through OAI-PMH (improvement)
+
+
+### Abuse form:
+
+[#246](../issues/246) Update abuse_form.html (bugfix)
+
+[#260](../issues/260) Abuse form returns "Internal Server Error" on submit (bugfix)
+
+[#265](../issues/265) Add field for captcha public key (bugfix)
+
+
+### Previewing:
+
+[#238](../issues/238) PDF Previewing won't work due to incorrect URL generated (bugfix)
+
+
+### User accounts:
+
+[#73](../issues/73) accounts seem to be usable even with account policy requiring account activation (bugfix)
