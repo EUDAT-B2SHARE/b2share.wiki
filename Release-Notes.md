@@ -24,11 +24,11 @@ Detailed Changelog
 ### Enhancements
 [#286] (../issues/286) Run the existing invenio tests
 
-[#326] (../issues/326) Create a module for b2share docs (the links at the bottom of the page: about, terms, faq, user guide)
+[#326] (../issues/326) Create a module for b2share docs
 
-[#312] (../issues/312) REST API: investigate oauth support in Invenio  DONE question
+[#312] (../issues/312) REST API: investigate oauth support in Invenio
 
-[#313] (../issues/313) REST API: Implement or port OAuth support  DONE enhancement Important
+[#313] (../issues/313) REST API: Implement or port OAuth support
 
 [#344] (../issues/344) REST-API optional auth access to public
 
