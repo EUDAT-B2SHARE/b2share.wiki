@@ -11,12 +11,12 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
 * Ask Lars for an overview of internals: 
   - documents vs records
   - the new json format
-* The new development workflow:
-  - branches for versions
-* **Dennis's topics:**
-  - RESTapi
-  - Development structure/ procedure/ workflow
-  - Working with GIT
+* The new development structure/procedure/workflow:
+  - branches for versions...
+* RESTapi
+* Working with GIT
+* Miscellaneous
+  - github labels for issues: copy invenio structure (priority, type, difficulty prefixes)?
 
 
 
