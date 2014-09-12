@@ -4,7 +4,7 @@ SURFsara
 SciencePark 140
 1098XG Amsterdam
 ```
-We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium/description) room, visit the link to get an impression.
+We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) room, visit the link to get an impression.
 
 #### Topics:
 
