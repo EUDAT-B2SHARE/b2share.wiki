@@ -31,3 +31,12 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
 * 13:00 - TBA
 * 17:00+ - Drinks?
 
+
+#### Participants
+
+* Carl Johan
+* Sarah
+* Lassi
+* Emanuel
+* Lars (Invenio)
+* Dennis
