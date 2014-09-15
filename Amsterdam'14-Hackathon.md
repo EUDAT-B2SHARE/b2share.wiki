@@ -15,6 +15,8 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
   - branches for versions...
 * RESTapi
   - [google drive document](https://docs.google.com/document/d/1MBxV92P1EtlKL2-8w1GsQh3iyGb4BJVKasTDJxooVaw/edit)
+* Testing 101 
+  - how to make a unit test for a new feature?
 * Working with GIT
 * Miscellaneous
   - github labels for issues: copy invenio structure (priority, type, difficulty prefixes)?
