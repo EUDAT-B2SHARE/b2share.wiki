@@ -35,6 +35,8 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
 
 #### Participants
 
+http://doodle.com/pa8t8fkxnkwy3zqf
+
 * Carl Johan
 * Sarah
 * Lassi
