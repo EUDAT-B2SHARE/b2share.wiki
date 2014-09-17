@@ -12,7 +12,7 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
   - documents vs records
   - the new json format
 * The new development structure/procedure/workflow:
-  - The new GIT structure (branches for versions...)
+  - The new GIT structure: branches for versions, see Dennis' mail
   - Coding standards for Python
   - Unit tests (how to)
   - Working with GIT
