@@ -19,9 +19,14 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
 * RESTapi
   - [google drive document](https://docs.google.com/document/d/1MBxV92P1EtlKL2-8w1GsQh3iyGb4BJVKasTDJxooVaw/edit)
 * Miscellaneous
-  - github labels for issues: copy invenio structure (priority, type, difficulty prefixes)?
+  - github labels for issues: copy invenio structure?
+    - priority: high, medium, low
+    - type: bug, feature
+    - difficulty: high, medium, low
+    - status: open, inprogress, review, closed
+    - site: production, test, trng, dev
+    - module: deposit, UI, abuse, ...
   - remove very old branches on github
-
 
 
 #### Agenda
@@ -43,4 +48,4 @@ http://doodle.com/pa8t8fkxnkwy3zqf
 * Emanuel
 * Lars (Invenio)
 * Dennis
-* Huw ?
+* Huw ? (17Sep: he said he won't)
