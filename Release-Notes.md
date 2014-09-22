@@ -3,7 +3,7 @@ Released 2014-09-22
 
 Overview
 --------
-B2SHARE version 1.0 is the first stable release of B2SHARE. To achive this a large amount of bugs have been fixed and the user interface has been improved to enhance the user experience. B2SHARE version 1.0 has been deployed in the EUDAT B2SHARE service.
+B2SHARE version 1.0 is the first stable release of B2SHARE. To achive this, a large amount of bugs have been fixed and the user interface has been improved to enhance the user experience. B2SHARE version 1.0 has been deployed in the EUDAT B2SHARE service.
 
 Detailed Changelog
 ------------------
