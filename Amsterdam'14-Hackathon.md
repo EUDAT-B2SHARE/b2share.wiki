@@ -11,6 +11,10 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
 * Ask Lars for an overview of internals: 
   - documents vs records
   - the new json format
+* B2SHARE's future direction?
+  - Integrate closer with Invenio? distance from Invenio? 
+  - ~450KLOC py/js/html in Invenio; B2SHARE part is ~7KLOC
+  - a clean B2SHARE, from scratch, could take 40K (user management, deposit upload/view, search, rest api)
 * The new development structure/procedure/workflow:
   - The new GIT structure: branches for versions, see Dennis' mail
   - Coding standards for Python
