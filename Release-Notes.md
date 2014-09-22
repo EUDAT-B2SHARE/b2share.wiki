@@ -34,7 +34,7 @@ Detailed Changelog
 
 [#375] (../issues/375) Record processing screen missing `b2share-style.css`
 
-[#379] (../issues/379) Register-account does not work on testing Bug Deployment
+[#379] (../issues/379) Register-account does not work on testing
 
 [#380] (../issues/380) Update User Guide with new features for version 1.0
 
