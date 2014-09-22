@@ -18,7 +18,7 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
 * The new development structure/procedure/workflow:
   - The new GIT structure: branches for versions, see Dennis' mail
   - Coding standards for Python
-  - Unit tests (how to)
+  - Unit tests (how to), also automatic testing in general; selenium; purpose of testing (TDD, integration,...)
   - Working with GIT
 * RESTapi
   - [google drive document](https://docs.google.com/document/d/1MBxV92P1EtlKL2-8w1GsQh3iyGb4BJVKasTDJxooVaw/edit)
