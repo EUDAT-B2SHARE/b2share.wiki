@@ -8,9 +8,13 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
 
 #### Topics:
 
-* Ask Lars for an overview of internals: 
+* Lars Holm Nielsen, overview of Invenio internals: 
   - documents vs records
   - the new json format
+  - Overlays: How to separate you code from the main Invenio repository.
+  - How to contribute (i.e. coding standards, pull request, milestones, testing).
+  - Deposit module/REST APIs
+  - Invenio future plans. 
 * B2SHARE's future direction?
   - Integrate closer with Invenio? distance from Invenio? 
   - ~450KLOC py/js/html in Invenio; B2SHARE part is ~7KLOC
