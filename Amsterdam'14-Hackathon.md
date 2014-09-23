@@ -17,6 +17,7 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
   - a clean B2SHARE, from scratch, could take 40K (user management, deposit upload/view, search, rest api)
 * The new development structure/procedure/workflow:
   - The new GIT structure: branches for versions, see Dennis' mail
+  - Release policy (how often?)
   - Coding standards for Python
   - Unit tests (how to)
   - Testing in general; selenium; purpose of testing (TDD, integration, validation, QA)
