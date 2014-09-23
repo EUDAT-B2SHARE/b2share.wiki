@@ -14,11 +14,13 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
   - Overlays: How to separate you code from the main Invenio repository.
   - How to contribute (i.e. coding standards, pull request, milestones, testing).
   - Deposit module/REST APIs
-  - Invenio future plans. 
+  - Invenio future plans.
+
 * B2SHARE's future direction?
   - Integrate closer with Invenio? distance from Invenio? 
   - ~450KLOC py/js/html in Invenio; B2SHARE part is ~7KLOC
   - a clean B2SHARE, from scratch, could take 40K (user management, deposit upload/view, search, rest api)
+
 * The new development structure/procedure/workflow:
   - GIT (github)
     - Working with GIT in general
@@ -35,6 +37,7 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
   
 * RESTapi
   - [google drive document](https://docs.google.com/document/d/1MBxV92P1EtlKL2-8w1GsQh3iyGb4BJVKasTDJxooVaw/edit)
+
 * Miscellaneous
   - github labels for issues: copy invenio structure?
     - priority: high, medium, low
