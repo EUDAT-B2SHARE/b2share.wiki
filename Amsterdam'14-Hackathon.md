@@ -16,12 +16,18 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
   - ~450KLOC py/js/html in Invenio; B2SHARE part is ~7KLOC
   - a clean B2SHARE, from scratch, could take 40K (user management, deposit upload/view, search, rest api)
 * The new development structure/procedure/workflow:
-  - The new GIT structure: branches for versions, see Dennis' mail
+  - GIT (github)
+    - Working with GIT in general
+    - The new GIT structure: branches for versions, see Dennis' mail
+    - Naming conventions
+      - Release branches
+      - Released versions/ tags
+      - Branch name on pull-request (including information)
   - Release policy (how often?)
-  - Coding standards for Python
-  - Unit tests (how to)
+  - Coding standards/ conventions for Python
   - Testing in general; selenium; purpose of testing (TDD, integration, validation, QA)
-  - Working with GIT
+    - Unit tests (how to)
+  
 * RESTapi
   - [google drive document](https://docs.google.com/document/d/1MBxV92P1EtlKL2-8w1GsQh3iyGb4BJVKasTDJxooVaw/edit)
 * Miscellaneous
@@ -29,7 +35,7 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
     - priority: high, medium, low
     - type: bug, feature
     - difficulty: high, medium, low
-    - status: open, inprogress, review, closed
+    - status: open, in-progress, review, closed
     - site: production, test, trng, dev
     - module: deposit, UI, abuse, ...
   - remove very old branches on github
