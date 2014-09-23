@@ -22,7 +22,8 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
     - Naming conventions
       - Release branches
       - Released versions/ tags
-      - Branch name on pull-request (including information)
+      - Branch name on pull-request
+      - Tagging issue #number in content body
   - Release policy (how often?)
   - Coding standards/ conventions for Python
   - Testing in general; selenium; purpose of testing (TDD, integration, validation, QA)
