@@ -6,6 +6,10 @@ SciencePark 140
 ```
 We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) room, visit the link to get an impression.
 
+#### IMPROVEMENTS based on Invenio:
+  - move assets (css/js) to the new (python coded) way, see the invenio doc.
+  - 
+
 #### Topics:
 
 * Lars Holm Nielsen, overview of Invenio internals: 
