@@ -8,7 +8,7 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
 
 #### IMPROVEMENTS based on Invenio:
   - move assets (css/js) to the new (python coded) way, see the invenio doc.
-  - 
+  - add versioning for code ...
 
 #### Topics:
 
