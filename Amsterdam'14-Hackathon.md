@@ -20,6 +20,7 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
   - Integrate closer with Invenio? distance from Invenio? 
   - ~450KLOC py/js/html in Invenio; B2SHARE part is ~7KLOC
   - a clean B2SHARE, from scratch, could take 40K (user management, deposit upload/view, search, rest api)
+  - DECISION: staying with Invenio. Keep for the moment (end of Eudat1) the current depositing module.
 
 * The new development structure/procedure/workflow:
   - GIT (github)
