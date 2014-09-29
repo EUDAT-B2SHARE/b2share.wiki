@@ -29,7 +29,7 @@ If you are not here and you should be, add yourself!
 |----------------------|--------------|-------|----------------|
 | Carl Johan Håkansson | @cjhak       | KTH   | product manager / documentation / dev |
 | Emanuel Dima         | @emanueldima | EKUT  | lead developer |
-| Klára Pešková        | @peskk3am    | CUNI  | dev            |
+| ~~Klára Pešková~~        | ~~@peskk3am~~    | ~~CUNI~~  | dev (retired) |
 | Pietari Hyvärinen    | @Kallio      | CSC   | deployment lead|
 | Lassi Lehtinen       | @llehtine    | CSC   | deployment / dev |
 | Huw Morris           | @huwmorris   | STFC  | dev            |
@@ -39,6 +39,6 @@ If you are not here and you should be, add yourself!
 | Sarah Berenji Ardestani | @sarahba  | KTH   | dev |
 | Martin Philipp Hellmich | @mhellmic | CERN  | B2SHARE (and Invenio) / B2SAFE interaction |
 | Dennis Blommensteijn | @dblommesteijn | SURFsara | dev |
-| ~~Adrian Mouat~~     | @amouat      |~~KTH~~| original architect & dev (retired) |
-| ~~Ilja Livenson~~        | @livenson    | KTH   | dev (retired) |
-| ~~Pavel Straňák~~        | @stranak     | CUNI  | product manager (retired) |
+| ~~Adrian Mouat~~     | ~~@amouat~~      |~~KTH~~| original architect & dev (retired) |
+| ~~Ilja Livenson~~        | ~~@livenson~~    | ~~KTH~~   | dev (retired) |
+| ~~Pavel Straňák~~        | ~~@stranak~~     | ~~CUNI~~  | product manager (retired) |
