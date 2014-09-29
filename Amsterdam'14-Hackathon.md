@@ -39,6 +39,13 @@ We've got the [Collaboratorium](https://surfsara.nl/systems/collaboratorium) roo
   - Coding standards/ conventions for Python
   - Testing in general; selenium; purpose of testing (TDD, integration, validation, QA)
     - Unit tests (how to)
+  - DECISIONS:
+    - Pull requests should have a description and a (linked) ticket number for the solved issue
+    - Branches for solving issues should be named on the form branch_number#issue_number-description, eg 1.0#415-Firefox-search-bar-width
+    - Branches for released versions are named with the version number only (e.g. 1.0); tags has a 'v' in front of the number
+    - The sprint cycle is two weeks. First week focus on testing and bug fixing
+    - From October milestone on, new code which is not GUI should have tests
+    - Long term, we will gradually move to test driven development
   
 * RESTapi
   - [google drive document](https://docs.google.com/document/d/1MBxV92P1EtlKL2-8w1GsQh3iyGb4BJVKasTDJxooVaw/edit)
