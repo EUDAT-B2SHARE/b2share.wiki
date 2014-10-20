@@ -1,4 +1,4 @@
-# B2HARE version 1.0.1
+# B2HARE version 1.1
 Released 2014-10-20
 
 Overview
