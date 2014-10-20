@@ -1,3 +1,27 @@
+# B2HARE version 1.0.1
+Released 2014-10-20
+
+Overview
+--------
+Release 1.0.1 is a bug fix release.
+
+Detailed Changelog
+------------------
+
+[#362] (../issues/362) Main search bar input-field full width, text above
+
+[#363] (../issues/363) Add breadcrumbs to every page
+
+[#387] (../issues/387) Multi configuration (deployment, development)
+
+[#407] (../issues/407) Record information tab doesn't work after clicking others
+
+[#415] (../issues/415) Firefox search bar text-input width too small
+
+[#430] (../issues/430) Remove BETA tag
+
+[#432] (../issues/432) Unify install_b2share and install_b2share_dev scripts with a required parameter
+
 # B2HARE version 1.0 
 Released 2014-09-22
 
