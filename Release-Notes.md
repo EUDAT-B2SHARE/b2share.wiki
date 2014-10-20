@@ -3,7 +3,7 @@ Released 2014-10-20
 
 Overview
 --------
-Release 1.0.1 is a bug fix release.
+Release 1.1 is a bug fix release.
 
 Detailed Changelog
 ------------------
