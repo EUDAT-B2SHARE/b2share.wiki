@@ -16,8 +16,6 @@ Detailed Changelog
 
 [#407] (../issues/407) Record information tab doesn't work after clicking others
 
-[#415] (../issues/415) Firefox search bar text-input width too small
-
 [#430] (../issues/430) Remove BETA tag
 
 [#432] (../issues/432) Unify install_b2share and install_b2share_dev scripts with a required parameter
