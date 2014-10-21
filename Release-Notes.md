@@ -1,9 +1,9 @@
-# B2HARE version 1.1
+# B2HARE version 1.0.1
 Released 2014-10-20
 
 Overview
 --------
-Release 1.1 is a bug fix release.
+Release 1.0.1 is a bug fix release.
 
 Detailed Changelog
 ------------------
