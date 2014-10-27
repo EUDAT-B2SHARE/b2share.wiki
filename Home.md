@@ -21,7 +21,7 @@ Developers' corner
 
 - [Useful tools for debugging](https://github.com/B2SHARE/b2share/wiki/Debugging-tools)
 
-- [[Collaborating]]
+- [[Contributing]]
 
 The team
 ---------
