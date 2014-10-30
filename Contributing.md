@@ -3,6 +3,18 @@
 
 Contributions can be done in various ways, below are some categories.
 
+## Creating a Fork
+
+* stub
+
+## Making pull-requests
+
+* stub
+
+## Syncing upstream
+
+* stub
+
 ## Testing
 
 * stub
