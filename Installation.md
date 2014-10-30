@@ -1,3 +1,6 @@
+**This page contains outdated information!! (30-10-2014)**
+***
+
 This installation guide is based on CentOS 6.5 minimal iso. All the current installation scripts have been integrated into a couple of scripts in the `install/` directory of [invenio-scripts](https://github.com/EUDAT-B2SHARE/invenio-scripts/tree/master).
 
 *NOTE: the development effort is done on the `master` branch. Old code is branched from `master` to `b2share-old` for historical purposes.*
