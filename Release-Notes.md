@@ -1,3 +1,15 @@
+# B2HARE version 1.0.2
+Released 2014-11-03
+
+Overview
+--------
+Release 1.0.2 is a bug fix release.
+
+Detailed Changelog
+------------------
+[#110] (../issues/110) Controlled vocabulary of Language Code
+[#450] (../issues/450) Typeahead seems broken in all environments
+
 # B2HARE version 1.0.1
 Released 2014-10-20
 
