@@ -1,7 +1,4 @@
-**This page is still under construction, information is missing and/or incorrect!**
-***
-
-Contributions can be done in various ways, below are some categories.
+Contributions are very much appreciated, below you'll find some of the workflows.
 
 ## Submitting a Bug
 
