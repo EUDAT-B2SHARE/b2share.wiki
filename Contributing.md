@@ -73,7 +73,4 @@ python setup.py test
 *NOTE: you can only run this within an B2SHARE environment.*
 
 
-## Documentation
-
-* stub
 
