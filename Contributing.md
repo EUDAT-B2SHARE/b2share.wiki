@@ -20,6 +20,25 @@ Pull-requests can only be made if you've can reference it to an issue `issueno`.
 6. Add a logic description in the title
 7. Add a description including issue #no (hrefs will resolve, so issues can be related to issues!)
 
+## Branch switching
+
+B2SHARE runs Python, which creates intermediate `.pyc` files. When switching branch uncommitted (ignored) files can remain. Before running the server, make sure to remove all `.pyc` files first.
+
+```bash
+cd /path/to/b2share
+find . -name "*.pyc" -exec rm -rf {} \;
+git branch `<targetbranch#issueno-some-desc>`
+```
+
+## Syncing files with VM
+
+Run rsync to push local changes to the VM.
+
+```bash
+cd /path/to/b2share/install/
+vagrant rsync
+```
+
 ## Syncing upstream
 
 Once you have your fork, and local branch, keeping your branches updated is important. After numerous merges your branches can become outdated, and pull-requests are no longer able to automatically-merge, so fetch upstream regularly! *NOTE: before merging upstream, make sure you're on the correct branch locally!*
@@ -63,11 +82,26 @@ git push -u origin `<targetbranch#issueno-some-desc>`
 
 ## Testing
 
-The backend system of B2SHARE (Invenio) has facilities for automated testing.
+The backend system of B2SHARE (Invenio) has facilities for automated testing. The example below will run all tests. 
 
 ```bash
 cd /path/to/b2share
 python setup.py test
+```
+
+Python files containing, the code snippet below, are runnable by the test suite.
+
+```python
+TEST_SUITE = make_test_suite(...)
+if __name__ == "__main__":
+    run_test_suite(TEST_SUITE)
+```
+
+Targeting a single module can be done with the `-s` argument.
+
+```bash
+# replace `xyz` with module name like: `invenio.testsuite.test_bibauthority`
+python setup.py test -s xzy
 ```
 
 *NOTE: you can only run this within an B2SHARE environment.*
