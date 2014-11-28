@@ -22,7 +22,9 @@ Pull-requests can only be made if you've can reference it to an issue `issueno`.
 
 ## Branch switching
 
-B2SHARE runs Python, which creates intermediate `.pyc` files. When switching branch uncommitted (ignored) files can remain. Before running the server, make sure to remove all `.pyc` files first.
+B2SHARE runs Python, which creates intermediate `.pyc` files. When switching branch uncommitted (ignored) files can remain. Before running the server, make sure to remove all `.pyc` files first. 
+
+*NOTE: don't forget to rsync your files to the VM, if you're running Vagrant*
 
 ```bash
 cd /path/to/b2share
@@ -30,18 +32,11 @@ find . -name "*.pyc" -exec rm -rf {} \;
 git branch `<targetbranch#issueno-some-desc>`
 ```
 
-## Syncing files with VM
-
-Run rsync to push local changes to the VM.
-
-```bash
-cd /path/to/b2share/install/
-vagrant rsync
-```
-
 ## Syncing upstream
 
-Once you have your fork, and local branch, keeping your branches updated is important. After numerous merges your branches can become outdated, and pull-requests are no longer able to automatically-merge, so fetch upstream regularly! *NOTE: before merging upstream, make sure you're on the correct branch locally!*
+Once you have your fork, and local branch, keeping your branches updated is important. After numerous merges your branches can become outdated, and pull-requests are no longer able to automatically-merge, so fetch upstream regularly! 
+
+*NOTE: before merging upstream, make sure you're on the correct branch locally!*
 
 **Add remote upstream**
 
@@ -59,7 +54,6 @@ git checkout master
 git fetch upstream
 git merge upstream/master
 ```
-
 *NOTE: when you've got pending commits, an error will be thrown*
 
 **Update other branches**
@@ -104,7 +98,7 @@ Targeting a single module can be done with the `-s` argument.
 python setup.py test -s xzy
 ```
 
-*NOTE: you can only run this within an B2SHARE environment.*
+*NOTE: you can only run this within an B2SHARE environment, `workon b2share`.*
 
 
 
