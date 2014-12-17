@@ -1,7 +1,7 @@
 [](#)[](#)
 
-IMPORTANT NOTE: this document describes the B2SHARE REST API at a point in time when the API is still in a development state. This document is currently also under development. What is said below might change. The
-API is planned to be production ready in December 2014. However, the API will also continue to be further developed after December 2014.
+> *IMPORTANT NOTE: this document describes the B2SHARE REST API at a point in time when the API is still in a development state. This document is currently also under development. What is said below might change. The
+API is planned to be production ready in December 2014. However, the API will also continue to be further developed after December 2014.*
 
 The B2SHARE HTTP REST API
 =========================
@@ -46,8 +46,7 @@ https://trng-b2share.eudat.eu \- the base url for the training site. Use this ba
 
 [](#)[](#)
 
-Note: during development are new versions of the API only available on
-the development server: https://test-eudatis.csc.fi
+*Note: during development are new versions of the API only available on the development server: https://test-eudatis.csc.fi*
 
 Each allowed request is described below as follows:
 
