@@ -154,10 +154,12 @@ All response bodies are JSON encoded (UTF-8 encoded).
 
 A deposition is represented as a JSON object: { "field1": value, … }
 
-A collection of depositions is represented as a JSON array of objects: [
-{ "field1": value, ... }, … ]
+A collection of depositions is represented as a JSON array of objects:
+
+[{ "field1": value, ... }, … ]
 
 Timestamps are in UTC and formatted according to ISO 8601:
+
 YYYY-MM-DDTHH:MM:SS+00:00
 
 ### Response Fields
@@ -176,4 +178,4 @@ YYYY-MM-DDTHH:MM:SS+00:00
 |email|String|Depositor’s e-mail|
 |file\_url|String|URL(s) to the deposited file(s)|
 |licence|String|License type for the deposit|
-|files|Object Array|Deposited file’s/files’: {"full\_name": file name with extension (String), "url": relative url path to file (String), "size": size of the file (Number)}|
+|files|Object Array|Deposited file’s/files’: [{"full\_name": file name with extension (String), "url": relative url path to file (String), "size": size of the file (Number)}]|
