@@ -6,29 +6,21 @@ API is planned to be production ready in December 2014. However, the API will al
 The B2SHARE HTTP REST API
 =========================
 
-The B2HARE HTTP REST API can be used for interacting with B2SHARE via
-external programs, for example for integrating with other web-sites,
-like e.g. research community portals, or for up- or downloading of large
-data sets that are not easily handled via a web browser. The REST API
-can also be used for metadata harvesting.
+The B2HARE HTTP REST API can be used for interacting with B2SHARE via external programs, for example for integrating with other web-sites, like e.g. research community portals, or for up- or downloading of large
+data sets that are not easily handled via a web browser. The REST API can also be used for metadata harvesting.
 
 Using the API
 -------------
 
-The REST API is used by letting a program make requests by calling a URL
-via the standard HTTP protocol’s GET or POST methods.
+The REST API is used by letting a program make requests by calling a URL via the standard HTTP protocol’s GET or POST methods.
 
 Authentication
 --------------
 
-Only authenticated users can use the API. Authentication is made by
-passing an access token in the request. The access token is an encrypted
-string which can be created in the user profile when logged in to the
-B2SHARE web user interface. B2SHARE’s access tokens follow the OAuth 2.0
-standard.
+Only authenticated users can use the API. Authentication is made by passing an access token in the request. The access token is an encrypted string which can be created in the user profile when logged in to the
+B2SHARE web user interface. B2SHARE’s access tokens follow the OAuth 2.0 standard.
 
-To get an access token, login to B2SHARE and click your username, then
-choose “Account” and then click “Applications” in the menu to the left.
+To get an access token, login to B2SHARE and click your username, then choose “Account” and then click “Applications” in the menu to the left.
 
 ![Screenshot 1](img/rest-api/image00.png)
 
@@ -36,27 +28,21 @@ Click on “New token”, enter a name and click “Create”:
 
 ![Screenshot 2](img/rest-api/image02.png)
 
-This will create an access token, your access token is visible under
-“Access token” on the screen:
+This will create an access token, your access token is visible under “Access token” on the screen:
 
 ![Screenshot 3](img/rest-api/image01.png)
 
-Please note that this is the only time the access token is visible, so
-copy it to a safe place. Then click “Save”. The access token is now
-ready for use. Access tokens can be deleted with the delete button for
-the particular token, which is found by clicking the token’s name in the
-menu “Applications”.
+Please note that this is the only time the access token is visible, so copy it to a safe place. Then click “Save”. The access token is now ready for use. Access tokens can be deleted with the delete button for
+the particular token, which is found by clicking the token’s name in the menu “Applications”.
 
 Making Requests
 ---------------
 
-Requests are made by calling an URL with parameters as described below.
-Each URL consists of a base url and a path. One of the following base
-urls can be used for the current B2SHARE instance:
+Requests are made by calling an URL with parameters as described below. Each URL consists of a base url and a path. One of the following base urls can be used for the current B2SHARE instance:
 
-[https://b2share.eudat.eu](https://www.google.com/url?q=https%3A%2F%2Fb2share.eudat.eu&sa=D&sntz=1&usg=AFQjCNGUtofAql6OeOosSL21GrwxjxJsmQ) \- the base url for the production site.
+https://b2share.eudat.eu \- the base url for the production site.
 
-[https://trng-b2share.eudat.eu](https://www.google.com/url?q=https%3A%2F%2Ftrng-b2share.eudat.eu&sa=D&sntz=1&usg=AFQjCNHWfDuXYe9lmS0o0ABNE5CJlIHwWA) \- the base url for the training site. Use this base URL for testing.
+https://trng-b2share.eudat.eu \- the base url for the training site. Use this base URL for testing.
 
 [](#)[](#)
 
@@ -95,7 +81,7 @@ RECORD\_ID - identifier for a specific deposition
 Description: List all depositions for a specific community (and
 accessible for the authenticated user).
 
-URL suffixes:
+URL paths:
 
 /api/depositions/COMMUNITY\_NAME?access\_token=ACCESS\_TOKEN
 
@@ -105,15 +91,13 @@ URL suffixes:
 
 HTTP method: GET
 
-Example: curl -i
-http://example.org/api/depositions/BBMRI/2/3?access\_token=LKR35GP7TF
+Example: curl -i http://example.org/api/depositions/BBMRI/2/3?access\_token=LKR35GP7TF
 
 ### List all accessible depositions
 
-Description: List all depositions (which are accessible for the
-authenticated user)
+Description: List all depositions (which are accessible for the authenticated user)
 
-URL suffixes:
+URL paths:
 
 /api/depositions?access\_token=ACCESS\_TOKEN
 
@@ -123,24 +107,21 @@ URL suffixes:
 
 Http Method: GET
 
-Example: curl -i
-http://example.org/api/depositions?access\_token=LKR35GP7TF
+Example: curl -i http://example.org/api/depositions?access\_token=LKR35GP7TF
 
 ### List information about a deposit
 
 Description: Retrieve information about requested record
 
-URL suffix: /api/deposit/RECORD\_ID?access\_token=ACCESS\_TOKEN
+URL path: /api/deposit/RECORD\_ID?access\_token=ACCESS\_TOKEN
 
 Http Method: GET
 
-Example: curl -i
-http://example.org/api/deposit/57?access\_token=LKR35GP7TF
+Example: curl -i http://example.org/api/deposit/57?access\_token=LKR35GP7TF
 
 ### Create depositions
 
-Description: Deposit (a collection of) deposition(s) (for a specific
-community) for the currently authenticated user
+Description: Deposit (a collection of) deposition(s) (for a specific community) (for the currently authenticated user)
 
 URL path: under development
 
