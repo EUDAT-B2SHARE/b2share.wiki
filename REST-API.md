@@ -54,11 +54,9 @@ Requests are made by calling an URL with parameters as described below.
 Each URL consists of a base url and a path. One of the following base
 urls can be used for the current B2SHARE instance:
 
-[https://b2share.eudat.eu](https://www.google.com/url?q=https%3A%2F%2Fb2share.eudat.eu&sa=D&sntz=1&usg=AFQjCNGUtofAql6OeOosSL21GrwxjxJsmQ)
-- the base url for the production site.
+[https://b2share.eudat.eu](https://www.google.com/url?q=https%3A%2F%2Fb2share.eudat.eu&sa=D&sntz=1&usg=AFQjCNGUtofAql6OeOosSL21GrwxjxJsmQ) \- the base url for the production site.
 
-[https://trng-b2share.eudat.eu](https://www.google.com/url?q=https%3A%2F%2Ftrng-b2share.eudat.eu&sa=D&sntz=1&usg=AFQjCNHWfDuXYe9lmS0o0ABNE5CJlIHwWA)
-- the base url for the training site. Use this base URL for testing.
+[https://trng-b2share.eudat.eu](https://www.google.com/url?q=https%3A%2F%2Ftrng-b2share.eudat.eu&sa=D&sntz=1&usg=AFQjCNHWfDuXYe9lmS0o0ABNE5CJlIHwWA) \- the base url for the training site. Use this base URL for testing.
 
 [](#)[](#)
 
@@ -154,9 +152,11 @@ Example: TBD
 
 All response bodies are JSON encoded (UTF-8 encoded).
 
-A deposition is represented as a JSON object: { "field1": value, … }\
+A deposition is represented as a JSON object: { "field1": value, … }
+
 A collection of depositions is represented as a JSON array of objects: [
-{ "field1": value, ... }, … ]\
+{ "field1": value, ... }, … ]
+
 Timestamps are in UTC and formatted according to ISO 8601:
 YYYY-MM-DDTHH:MM:SS+00:00
 
