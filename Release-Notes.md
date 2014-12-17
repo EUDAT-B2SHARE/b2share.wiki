@@ -3,7 +3,7 @@ Released 2014-12-17
 
 Overview
 --------
-B2SHARE version 1.1 brings a new License wizard - a helpful tool for choosing the correct license when uploading data to B2SHARE - and a REST API for integration and retrieval of data and metadata.
+B2SHARE version 1.1 brings a new License Wizard - a helpful tool for choosing the correct license when uploading data to B2SHARE - and a REST API for integration and retrieval of data and metadata.
 
 Detailed Changelog
 ------------------
