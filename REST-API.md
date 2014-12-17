@@ -1,18 +1,7 @@
-Document state: DRAFT
-
-Document version: 0.2
-
-Updated: 2014-12-17
-
-Author: Carl Johan Håkansson (cjhak@kth.se)
-
 [](#)[](#)
 
-IMPORTANT NOTE: this document describes the B2SHARE REST API at a point
-in time when the API is still in a development state. This document is
-currently also under development. What is said below might change. The
-API is planned to be production ready in December 2014. However, the API
-will also continue to be further developed after December 2014.
+IMPORTANT NOTE: this document describes the B2SHARE REST API at a point in time when the API is still in a development state. This document is currently also under development. What is said below might change. The
+API is planned to be production ready in December 2014. However, the API will also continue to be further developed after December 2014.
 
 The B2SHARE HTTP REST API
 =========================
@@ -41,16 +30,16 @@ standard.
 To get an access token, login to B2SHARE and click your username, then
 choose “Account” and then click “Applications” in the menu to the left.
 
-![Screenshot from 2014-11-18 12:54:11.png](img/rest-api/image00.png)
+![Screenshot 1](img/rest-api/image00.png)
 
 Click on “New token”, enter a name and click “Create”:
 
-![Screenshot from 2014-11-18 12:55:03.png](img/rest-api/image02.png)
+![Screenshot 2](img/rest-api/image02.png)
 
 This will create an access token, your access token is visible under
 “Access token” on the screen:
 
-![Screenshot from 2014-11-18 13:16:07.png](img/rest-api/image01.png)
+![Screenshot 3](img/rest-api/image01.png)
 
 Please note that this is the only time the access token is visible, so
 copy it to a safe place. Then click “Save”. The access token is now
@@ -155,7 +144,7 @@ http://example.org/api/deposit/57?access\_token=LKR35GP7TF
 Description: Deposit (a collection of) deposition(s) (for a specific
 community) for the currently authenticated user
 
-URL suffix: under development
+URL path: under development
 
 Http Method: POST
 
@@ -175,81 +164,16 @@ YYYY-MM-DDTHH:MM:SS+00:00
 
 [](#)[](#)
 
-Field name
-
-JSON data type
-
-Description
-
-recordID
-
-Number
-
-The depositions’s unique ID number
-
-authors
-
-String
-
-Creator’s full name (comma separated if more than one)
-
-title
-
-String
-
-Name of the deposition
-
-description
-
-String
-
-Description of the deposition
-
-domain
-
-String
-
-Scientific domain
-
-date
-
-String
-
-Deposit date
-
-pid
-
-String
-
-The persistent identifier for the deposition
-
-email
-
-String
-
-Depositor’s e-mail
-
-file\_url
-
-String
-
-URL(s) to the deposited file(s)
-
-licence
-
-String
-
-License type for the deposit
-
-files
-
-Object Array
-
-Deposited file’s/files’:
-
--   full\_name: file name with extension (String)
--   url: relative url path to file (String)
--   size: size of the file (Number)
-
-
-
+|Field name|JSON data type|Description|
+|:---------:|:-----------|:----------:|
+|recordID   |Number      |The depositions’s unique ID number|
+|authors|String|Creator’s full name (comma separated if more than one)|
+|title|String|Name of the deposition|
+|description|String|Description of the deposition|
+|domain|String|Scientific domain|
+|date|String|Deposit date|
+|pid|String|The persistent identifier for the deposition|
+|email|String|Depositor’s e-mail|
+|file\_url|String|URL(s) to the deposited file(s)|
+|licence|String|License type for the deposit|
+|files|Object Array|Deposited file’s/files’: {"full\_name": file name with extension (String), "url": relative url path to file (String), "size": size of the file (Number)}|
