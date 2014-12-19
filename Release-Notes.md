@@ -1,3 +1,20 @@
+# B2HARE version 1.1.1
+Released 2015-12-19
+
+Overview
+--------
+Release 1.1.1 is a bug fix release.
+
+Detailed Changelog
+------------------
+[#512] (../issues/512) Progressbar won't update when uploading files / link to uploaded files won't work
+
+[#519] (../issues/519) REST API response field 'authors' is null when more than one creator
+
+[#522] (../issues/522) REST API: files with non-ascii letters in file name returns "Internal server error" on API requests
+
+
+
 # B2HARE version 1.1 
 Released 2014-12-17
 
