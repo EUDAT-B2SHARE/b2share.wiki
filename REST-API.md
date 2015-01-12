@@ -106,7 +106,6 @@ List the metadata of the record specified by RECORD_ID
 * URL path: /api/record/RECORD_ID
 * HTTP method: GET
 * Required parameters: access\_token
-* Optional parameters: [none]
 
 Example: curl -i http://example.org/api/record/1?access\_token=LKR35GP7TF
 
@@ -119,18 +118,49 @@ Create a new deposition.
 * Returns: the URL of the deposition (both as json and in the Location header)
 
 Example: curl -i -X POST http://example.org/api/depositions?access\_token=LKR35GP7TF
->> Location: http:// .../api/deposition/23k85hjfiu2y346
+> Location: http:// .../api/deposition/23k85hjfiu2y346
 
 ### Upload a new file into a deposition object
 
 Upload a new file into a deposition object
 * URL path: /api/deposition/DEPOSITION_ID/files
 * Http Method: POST
+* Required input data: the file, sent as multipart/form-data
+* Required parameters: access\_token
+* Returns: the name and size of the newly uploaded file
 
-Example: curl -i http://example.org/api/deposit/57?access\_token=LKR35GP7TF
+Example: curl -i -X POST -F file=@TestFileToBeUploaded.txt http://example.org/api/deposition/23k85hjfiu2y346/files?access\_token=LKR35GP7TF
+
+### List the files uploaded into a deposition object
+
+List the files uploaded into a deposition object
+* URL path: /api/deposition/DEPOSITION_ID/files
+* Http Method: GET
+* Required parameters: access\_token
+* Returns: the name and size of all the files in the deposition object
+
+Example: curl -i http://example.org/api/deposition/23k85hjfiu2y346/files?access\_token=LKR35GP7TF
 
 
+### Commit deposition
 
+This action transforms a deposition into a immutable record.
+* URL path: /api/deposition/DEPOSITION_ID/commit
+* Http Method: POST
+* Required input data: the metadata for the record object to be created. This metadata must be sent as a list of fields (key:value pairs). The absolutely required fields are:
+    - domain [string] is the id of the community to which the record belongs
+    - open_acces [boolean] is the access restriction of the new record
+    - title [string] is the title of the new record
+    - description [string] is the description of the new record
+Depending on the domain specification, other fields could be required in order to make a successful commit. The list of all the fields, with their description, multiplicity and controlled vocabulary, is automatically returned to the user in case one of the required fields is missing.
+* Required parameters: access\_token
+* Returns: the location URL of the new record if the submitted metadata is valid; otherwise, the list of all the metadata fields that can be filled in and details on each one.
+
+Example: curl -i -X POST -H "Content-Type: application/json" -d '{"domain":"generic", "title":"REST Test Title", "description":"REST Test Description", "open_access:true}' http://.../api/deposition/DEPOSITION_ID/commit\?access\_token=LKR35GP7TF
+>   Location: http://.../api/record/new_RECORD_ID
+
+Example: curl -i -X POST -H "Content-Type: application/json" -d '{"domain":"generic"}' http://.../api/deposition/DEPOSITION_ID/commit\?access\_token=LKR35GP7TF
+>   {'message':'Invalid metadata, please review the required fields', 'status':400, 'fields':...}
 
 
 
