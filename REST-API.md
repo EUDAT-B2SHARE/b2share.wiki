@@ -73,60 +73,67 @@ PAGE\_SIZE - size of page for pagination of output data (optional)
 PAGE\_OFFSET - page offset (page number) for paginated output data
 (optional)
 
-RECORD\_ID - identifier for a specific deposition
+RECORD\_ID - identifier for a specific record
 
-### List depositions per community
+DEPOSITION\_ID - identifier for a specific deposition
 
-Description: List all depositions for a specific community (and
-accessible for the authenticated user).
+***Note***: A ***record*** is unchangeable and has a PID assigned to it. A user can create a record by first creating a ***deposition***, which is modifiable. Files and metadata can be placed into a deposition, but not into a record.
 
-URL paths:
+### List all the records
 
-/api/depositions/COMMUNITY\_NAME?access\_token=ACCESS\_TOKEN
+List all the records, without any filtering.
+* HTTP method: GET
+* URL path: /api/records
+* Required parameters: access\_token
+* Optional parameters: page_size, page_offset
 
-/api/depositions/COMMUNITY\_NAME/PAGE\_SIZE?access\_token=ACCESS\_TOKEN
+Example: curl -i http://example.org/api/records?access\_token=LKR35GP7TF&page_size=5&page_offset=2
 
-/api/depositions/COMMUNITY\_NAME/PAGE\_SIZE/PAGE\_OFFSET?access\_token=ACCESS\_TOKEN
+### List records per community
 
-HTTP method: GET
+List all records of a specific community.
+* URL path: /api/records/COMMUNITY\_NAME
+* HTTP method: GET
+* Required parameters: access\_token
+* Optional parameters: page_size, page_offset
+* Returns: the list of records (as json) or an error message with the list of valid community identifiers if the COMMUNITY_ID is wrong.
 
-Example: curl -i http://example.org/api/depositions/BBMRI/2/3?access\_token=LKR35GP7TF
+Example: curl -i http://example.org/api/records/BBMRI?access\_token=LKR35GP7TF&page_size=10&page_offset=3
 
-### List all accessible depositions
+### List a specific record
 
-Description: List all depositions (which are accessible for the authenticated user)
+List the metadata of the record specified by RECORD_ID
+* URL path: /api/record/RECORD_ID
+* HTTP method: GET
+* Required parameters: access\_token
+* Optional parameters: [none]
 
-URL paths:
+Example: curl -i http://example.org/api/record/1?access\_token=LKR35GP7TF
 
-/api/depositions?access\_token=ACCESS\_TOKEN
+### Create a new deposition
 
-/api/depositions/PAGE\_SIZE?access\_token=ACCESS\_TOKEN
+Create a new deposition. 
+* URL path: /api/depositions
+* HTTP method: POST
+* Required parameters: access\_token
+* Returns: the URL of the deposition (both as json and in the Location header)
 
-/api/depositions/PAGE\_SIZE/PAGE\_OFFSET?access\_token=ACCESS\_TOKEN
+Example: curl -i -X POST http://example.org/api/depositions?access\_token=LKR35GP7TF
+>> Location: http:// .../api/deposition/23k85hjfiu2y346
 
-Http Method: GET
+### Upload a new file into a deposition object
 
-Example: curl -i http://example.org/api/depositions?access\_token=LKR35GP7TF
-
-### List information about a deposit
-
-Description: Retrieve information about requested record
-
-URL path: /api/deposit/RECORD\_ID?access\_token=ACCESS\_TOKEN
-
-Http Method: GET
+Upload a new file into a deposition object
+* URL path: /api/deposition/DEPOSITION_ID/files
+* Http Method: POST
 
 Example: curl -i http://example.org/api/deposit/57?access\_token=LKR35GP7TF
 
-### Create depositions
 
-Description: Deposit (a collection of) deposition(s) (for a specific community) (for the currently authenticated user)
 
-URL path: under development
 
-Http Method: POST
 
-Example: TBD
+
 
 ### Responses
 
