@@ -60,15 +60,13 @@ Substitute “example.org” with a base URL from the list above.
 
 Variables in the descriptions:
 
-ACCESS\_TOKEN - represents an access token created as described above
-(mandatory)
+ACCESS\_TOKEN - represents an access token created as described above (mandatory)
 
 COMMUNITY\_NAME - name of a user community in B2SHARE (optional)
 
 PAGE\_SIZE - size of page for pagination of output data (optional)
 
-PAGE\_OFFSET - page offset (page number) for paginated output data
-(optional)
+PAGE\_OFFSET - page offset (page number) for paginated output data (optional)
 
 RECORD\_ID - identifier for a specific record
 
@@ -93,7 +91,7 @@ List all records of a specific community.
 * HTTP method: GET
 * Required parameters: access\_token
 * Optional parameters: page_size, page_offset
-* Returns: the list of records (in JSON format) or an error message with the list of valid community identifiers if the COMMUNITY_ID is wrong.
+* Returns: the list of records (in JSON format) or an error message with the list of valid community identifiers if the COMMUNITY_ID is invalid.
 
 Example: curl -i http://example.org/api/records/BBMRI?access\_token=LKR35GP7TF&page_size=10&page_offset=3
 
@@ -112,7 +110,7 @@ Create a new deposition.
 * URL path: /api/depositions
 * HTTP method: POST
 * Required parameters: access\_token
-* Returns: the URL of the deposition (both as JSON and in the Location header)
+* Returns: the URL of the deposition (both as JSON and in the field 'Location' in the http header)
 
 Example: curl -i -X POST http://example.org/api/depositions?access\_token=LKR35GP7TF
 
@@ -120,7 +118,7 @@ Example: curl -i -X POST http://example.org/api/depositions?access\_token=LKR35G
 
 Upload a new file into a deposition object
 * URL path: /api/deposition/DEPOSITION_ID/files
-* Http Method: POST
+* HTTP Method: POST
 * Required input data: the file, sent as multipart/form-data
 * Required parameters: access\_token
 * Returns: the name and size of the newly uploaded file
@@ -137,24 +135,22 @@ List the files uploaded into a deposition object
 
 Example: curl -i http://example.org/api/deposition/23k85hjfiu2y346/files?access\_token=LKR35GP7TF
 
-
 ### Commit deposition
 
 This action transforms a deposition into an immutable record.
 * URL path: /api/deposition/DEPOSITION_ID/commit
-* Http Method: POST
+* HTTP Method: POST
 * Required input data: the metadata for the record object to be created. This metadata must be sent as a list of fields (key:value pairs). The required fields are:
     - domain [string] is the id of the community to which the record belongs
     - open_acces [boolean] is the access restriction of the new record
     - title [string] is the title of the new record
     - description [string] is the description of the new record
+
 Depending on the domain specification, other fields could be required in order to make a successful commit. The list of all the fields, with their description, multiplicity and controlled vocabulary, is automatically returned to the user in case one of the required fields is missing.
 * Required parameters: access\_token
 * Returns: the location URL of the new record if the submitted metadata is valid; otherwise, the list of all the metadata fields that can be filled in and details on each one.
 
 Example: curl -i -X POST -H "Content-Type: application/json" -d '{"domain":"generic", "title":"REST Test Title", "description":"REST Test Description", "open_access":"true"}' http://.../api/deposition/DEPOSITION_ID/commit\?access\_token=LKR35GP7TF
-
-Example: curl -i -X POST -H "Content-Type: application/json" -d '{"domain":"generic"}' http://.../api/deposition/DEPOSITION_ID/commit\?access\_token=LKR35GP7TF
 
 ### Responses
 
