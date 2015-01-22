@@ -141,10 +141,10 @@ This action transforms a deposition into an immutable record.
 * URL path: /api/deposition/DEPOSITION_ID/commit
 * HTTP Method: POST
 * Required input data: the metadata for the record object to be created. This metadata must be sent as a list of fields (key:value pairs). The required fields are:
-    - domain [string] is the id of the community to which the record belongs
-    - open_acces [boolean] is the access restriction of the new record
-    - title [string] is the title of the new record
-    - description [string] is the description of the new record
+    - domain [string]: the id of the community to which the record belongs
+    - open_access [boolean]: the access restriction of the new record
+    - title [string]: the title of the new record
+    - description [string]: the description of the new record
 
 Depending on the domain specification, other fields could be required in order to make a successful commit. The list of all the fields, with their description, multiplicity and controlled vocabulary, is automatically returned to the user in case one of the required fields is missing.
 * Required parameters: access\_token
