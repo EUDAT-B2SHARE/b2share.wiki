@@ -1,5 +1,24 @@
+# B2HARE version 1.2
+Released 2015-02-02
+
+Overview
+--------
+Release 1.2 includes improvements of the REST API and a new community domain, GBIF
+
+Detailed Changelog
+------------------
+[#521] (../issues/521) REST API: Domain specific metadata response fields
+
+[#499] (../issues/499) REST API: create deposits in multiple requests
+
+[#491] (../issues/491) Add new community/domain extension: GBIF
+
+[#431] (../issues/431)	REST API: upload via http multipart
+
+[#415] (../issues/415) Firefox search bar text-input width too small
+
 # B2HARE version 1.1.1
-Released 2015-12-19
+Released 2015-01-19
 
 Overview
 --------
