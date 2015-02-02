@@ -18,7 +18,7 @@ Detailed Changelog
 [#415] (../issues/415) Firefox search bar text-input width too small
 
 # B2HARE version 1.1.1
-Released 2015-01-19
+Released 2014-12-19
 
 Overview
 --------
