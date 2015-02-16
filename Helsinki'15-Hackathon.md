@@ -1,6 +1,8 @@
-# Date, Location & Room
+**27th of March, 2015, 9:00 - 16:00 (?)**
 
-27th of March, 2015, 9:00 - 16:00 (?)
+# Location & Room
+
+?
 
 # Agenda
 
