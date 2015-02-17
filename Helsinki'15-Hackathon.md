@@ -14,7 +14,7 @@
 - Sarah
 - Lassi
 - Mikael
-- Dennis (waiting on confirmation from SURFsara)
+- Dennis
 - Huw?
 - Emanuel
 
