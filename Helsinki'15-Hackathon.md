@@ -8,15 +8,6 @@
 
 ?
 
-# Participants
-
-- Carl Johan
-- Sarah
-- Lassi
-- Mikael
-- Dennis
-- Emanuel
-
 # Topics
 
 * UI remake:
@@ -30,3 +21,12 @@
 * Invenio backend upgrade
 
 * git development workflow updates?
+
+# Participants
+
+- Carl Johan
+- Sarah
+- Lassi
+- Mikael
+- Dennis
+- Emanuel
