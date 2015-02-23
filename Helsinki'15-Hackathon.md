@@ -2,7 +2,7 @@
 
 # Location & Room
 
-CSC, Keilaranta 14
+CSC, Keilaranta 14,
 Room 7327 ("Serveri")
 
 # Agenda
