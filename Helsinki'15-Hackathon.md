@@ -15,7 +15,6 @@
 - Lassi
 - Mikael
 - Dennis
-- Huw?
 - Emanuel
 
 # Topics
@@ -23,6 +22,10 @@
 * UI remake:
     - technologies, libraries: React, Jinja?
     - schedule
+ 
+* Domain metadata schema:
+    - allow customization of basic fields for each domain
+    - a better metadata model?
  
 * Invenio backend upgrade
 
