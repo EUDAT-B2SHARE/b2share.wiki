@@ -1,3 +1,42 @@
+# B2HARE version 1.3
+Released 2015-03-02
+
+Overview
+--------
+Release 1.3 includes metadata improvements, documentation updates, REST API documentation and a new community domain, RDA. It also includes some bug fixes.
+
+Detailed Changelog
+------------------
+[#566] (../issues/566) Check against duplication of domain field names when invenio starts 
+
+[#563] (../issues/563) RestAPI record incorrect url prefix in JSON
+
+[#559] (../issues/559) RestAPI authentication bugs
+
+[#543] (../issues/543) Multi file upload not working
+
+[#542] (../issues/542) RestAPI: URL for restricted files should be hidden
+
+[#541] (../issues/541) "Discipline" field in the generic schema 
+
+[#540] (../issues/540) Add new community/domain extension: RDA
+
+[#536] (../issues/536) ListMetadataFormats: metadata prefixes point to wrong schema
+
+[#535] (../issues/535) Update user guide for B2SHARE 
+
+[#534] (../issues/534) License wizard documentation 
+
+[#484] (../issues/484) record: Show dataset license more conspicuous 
+
+[#482] (../issues/482) Update user guide screenshots 
+
+[#367] (../issues/367) REST API User's Guide
+
+[#273] (../issues/273) Resource Type duplicated Bug
+
+
+
 # B2HARE version 1.2
 Released 2015-02-02
 
