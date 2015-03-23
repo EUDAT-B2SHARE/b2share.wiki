@@ -25,7 +25,9 @@ Room 7327 ("Serveri")
     - allow customization of basic fields for each domain
     - a better metadata model?
  
-* Invenio backend upgrade
+* merging of Invenio2
+
+* HTTP API session outcomes
 
 * git development workflow updates?
 
