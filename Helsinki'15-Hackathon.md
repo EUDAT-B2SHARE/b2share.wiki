@@ -11,6 +11,12 @@ Room 7327 ("Serveri")
 
 # Topics
 
+* B2SHARE 2.0
+    - layered architecture
+    - brainstorming (apis)
+
+* AAI demo: login with GitHub
+
 * UI remake:
     - technologies, libraries: React, Jinja?
     - schedule
