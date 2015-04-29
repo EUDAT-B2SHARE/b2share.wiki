@@ -1,3 +1,34 @@
+
+# B2HARE version 1.4
+Released 2015-04-29
+
+Overview
+--------
+Release 1.4 upgrades B2SHARE to support Invenio 2.0.1. Support for authentication via B2ACCESS is also added with this release (B2ACCESS is still in development, and more Identity Providers will be added in B2ACCESS in the near future). The release also includes some bug fixes.
+
+Detailed Changelog
+------------------
+[#617] (../issues/617) Resource type selection not functional for Linguistics deposits (bugfix)
+
+[#579] (../issues/579) Domains hang at deposit step, when restricted access (bugfix)  
+
+[#573] (../issues/573) Add defaults to UI select controls  
+
+[#556] (../issues/556) OAI identifiers are not custom/unique
+
+[#555] (../issues/555) Improve oai_dc content
+
+[#544] (../issues/544) RestAPI body (JSON) structure
+
+[#523] (../issues/523) Files with non-ascii letters in file name can not be downloaded (bugfix)
+
+[#474] (../issues/474) AAI: Unity authentication for B2SHARE
+
+[#437] (../issues/437) account activation is not working (bugfix)
+
+[#428] (../issues/428) Help: web admin guides (bugfix)
+
+
 # B2HARE version 1.3
 Released 2015-03-02
 
