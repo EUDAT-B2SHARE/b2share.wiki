@@ -1,4 +1,26 @@
 
+# B2HARE version 1.4.1
+Released 2015-05-13
+
+Overview
+--------
+Release 1.4.1 includes the new EUDAT2020 graphics design and several bug-fixes.
+
+Detailed Changelog
+------------------
+
+[#636] (../issues/636) No marcxml metadata for OAI-PMH (bugfix)
+
+[#635] (../issues/635) Uploading sometimes not working (bugfix)
+
+[#634] (../issues/634) Search bar text field too narrow (bugfix)
+
+[#625] (../issues/625) REST API: Need to fix moved model in invenio2 (bugfix)
+
+[#624] (../issues/624) Update graphics design for EUDAT2020
+
+
+
 # B2HARE version 1.4
 Released 2015-04-29
 
