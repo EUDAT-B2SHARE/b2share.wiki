@@ -1,3 +1,29 @@
+# B2HARE version 1.4.2
+Released 2015-06-02
+
+Overview
+--------
+Release 1.4.2 is a pure bug fix release.
+
+Detailed Changelog
+------------------
+[#652] (../issues/652)  Global search not working because of missing Bibindex
+
+[#651] (../issues/651)  RDA "date" field should accept only date format
+
+[#649] (../issues/649)  Dead link to FAQ
+
+[#647] (../issues/647)  Clean and document vagrant install process
+
+[#645] (../issues/645)  "Alternate Identifier" metadata field not showing
+
+[#628] (../issues/628)  B2Share oai identfier change in production
+
+[#595] (../issues/595)  Checksums in B2SHARE
+
+[#177] (../issues/177)  The "similar records" feature always reports "Your search did not match any records. Please try again."
+
+
 
 # B2HARE version 1.4.1
 Released 2015-05-13
