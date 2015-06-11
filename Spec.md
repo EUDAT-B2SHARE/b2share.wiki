@@ -46,8 +46,18 @@ Depending on the access rights of the record and the identity of the current use
 
 ### 9. Request Data Access page
 
-### 10. Various documentation pages
+### 10. Search page
+
+ - must provide a search bar control and a paginated list of hits for the current query
+ - a search hit must provide basic information on the record and a one-click-away list of its filenames
+ - each search hit must link to the View Record page
+
+### 11. Various documentation pages
 
 ***
 
 # 2. REST API
+
+The REST API is properly documented [here](https://github.com/EUDAT-B2SHARE/b2share/wiki/REST-API). The following statements must apply:
+
+The REST A
