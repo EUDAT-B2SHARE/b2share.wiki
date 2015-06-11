@@ -64,6 +64,8 @@ The REST API must provide the following basic functions:
  - creation of new records, with all the options provided by the web UI
  - updating of existing records (depending on the record state and access rights)
 
+The REST API must always return a top-level JSON object (no top-level arrays).
+
 The REST API is documented [here](https://github.com/EUDAT-B2SHARE/b2share/wiki/REST-API).
 
 The REST API should not allow retrieval or update of information that the UI does not allow. All the access rights must apply.
