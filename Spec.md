@@ -34,13 +34,19 @@ Depending on the access rights of the record and the identity of the current use
  - must provide options to export the record into various file formats
    - most important: Dublin Core, (Marc XML - used by B2FIND?)
  - must provide a link to editing the record, if the current user has the appropriate rights
+ - must provide a link to Report Abuse
+ - when the current user does not have access rights to view the list of files, the page must provide a way to request access to the data from the owner of the record
 
 ### 7. Edit Record page
  - must only allow users with the appropriate rights, otherwise displaying an error message
  - must allow for editing of any piece of metadata the user inserted at deposit time
  - must allow for changing the file names and deleting files
 
-### 8. Various documentation pages
+### 8. Report Abuse page
+
+### 9. Request Data Access page
+
+### 10. Various documentation pages
 
 ***
 
