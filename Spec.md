@@ -31,6 +31,7 @@ Depending on the access rights of the record and the identity of the current use
  - must describe all the metadata provided by the user, including the domain
  - must show all the files, for each file: its name, size, PID and checksum
  - must additionally provide the PID and checksum of the entire record
+ - must additionally display the owner of the record
  - must provide options to export the record into various file formats
    - most important: Dublin Core, (Marc XML - used by B2FIND?)
  - must provide a link to editing the record, if the current user has the appropriate rights
@@ -58,6 +59,11 @@ Depending on the access rights of the record and the identity of the current use
 
 # 2. REST API
 
-The REST API is properly documented [here](https://github.com/EUDAT-B2SHARE/b2share/wiki/REST-API). The following statements must apply:
+The REST API must provide the following basic functions:
+ - paginated list of records, optionally filtered by: domain
+ - creation of new records, with all the options provided by the web UI
+ - updating of existing records (depending on the record state and access rights)
 
-The REST A
+The REST API is properly documented [here](https://github.com/EUDAT-B2SHARE/b2share/wiki/REST-API).
+
+The REST API should not allow retrieval or update of information that the UI does not allow. All the access rights must apply.
