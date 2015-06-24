@@ -4,11 +4,13 @@
 
 CERN, Geneva
 
-Building 513?
+Building 513? 
 
 # Agenda
 
-?
+Wednesday 8 July 12:00 - 18:00: Discussion of the new architecture for B2SHARE 2.0
+
+Thursday 9 July 9:00 - 16:30: Start developing B2SHARE 2.0
 
 # Topics
 
