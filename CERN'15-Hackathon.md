@@ -4,8 +4,10 @@
 
 CERN, Geneva
 
-Room 600-R-002 (Building 600) on the 8th of July
+Room 600-R-002 (Building 600) on the 8th of July.
+
 Room 513-R-068 (Building 513) on the 9th of July morning.
+
 Room 600-R-001 (Building 600) on the 9th of July afternoon.
 
 # Agenda
