@@ -19,6 +19,8 @@ Thursday 9 July 9:00 - 16:30: Start developing B2SHARE 2.0
     - backend API sketch
     - UI remake (tech, design)
     - domain metadata schema
+
+* Rediscuss the git development workflow, write down the correct workflow and make sure we all understand and respect it
  
 # Participants
 
