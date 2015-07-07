@@ -172,7 +172,7 @@ YYYY-MM-DDTHH:MM:SS+00:00
 
 |Field name|JSON data type|Description|
 |:---------:|:-----------|:----------:|
-|recordID   |Number      |The depositions’s unique ID number|
+|record_id   |Number      |The depositions’s unique ID number|
 |authors|String|Creator’s full name (comma separated if more than one)|
 |title|String|Name of the deposition|
 |description|String|Description of the deposition|
