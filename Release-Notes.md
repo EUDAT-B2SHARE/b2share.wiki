@@ -1,3 +1,38 @@
+# B2HARE version 1.5
+Released 2015-07-07
+
+Overview
+--------
+Release 1.5 contains Role-Based Access Control and serveral bug fixes.
+
+Detailed Changelog
+------------------
+
+[#712] (../issues/712) Production-server bibsched not processing bibupload
+
+[#695] (../issues/695) b2deposit: GET /api/records does not work
+
+[#693] (../issues/693) b2deposit: add functional tests for the REST API
+
+[#677] (../issues/677) b2deposit: fix REST API documentation on wiki page
+
+[#670] (../issues/670) Make travis run (only) the B2SHARE tests
+
+[#667] (../issues/667) Deny uploading empty files via REST API 
+
+[#664] (../issues/664) The admin interface does not work
+
+[#660] (../issues/660) b2deposit: improve checksum tests.
+
+[#658] (../issues/658) B2Share guide is having old interface
+
+[#552] (../issues/552) RestAPI: Remove the existing deposition folder
+
+[#532] (../issues/532) File deletion by data manager
+
+[#530] (../issues/530) Role-based access control
+
+
 # B2HARE version 1.4.2
 Released 2015-06-02
 
