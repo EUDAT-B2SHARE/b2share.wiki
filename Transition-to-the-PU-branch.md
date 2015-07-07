@@ -1,3 +1,6 @@
+**This page is obsolete**
+
+
 # git repository structure
 
 During the transition to the new version of the invenio/next branch, there will be two important git branches in our repository: 

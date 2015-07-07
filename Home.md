@@ -31,11 +31,12 @@ If you are not here and you should be, add yourself!
 | ~~Klára Pešková~~        | ~~@peskk3am~~    | ~~CUNI~~  | dev (retired) |
 | Pietari Hyvärinen    | @Kallio      | CSC   | deployment lead|
 | Lassi Lehtinen       | @llehtine    | CSC   | deployment / dev |
-| Huw Morris           | @huwmorris   | STFC  | dev            |
+| ~~Huw Morris~~           | ~~@huwmorris~~   | ~~STFC~~  | dev (retired) |
 | Urpo Kaila           | @ukaila      | CSC   | security       |
 | Hilary Hanahoe       | @hhanahoe    | TRUST | communications |
 | Mikael Karlsson      | @noumar      | CSC   | OAI-PMH, metadata |
 | Sarah Berenji Ardestani | @sarahba  | KTH   | dev |
+| Nicolas Harraudeau  | @nharraud  | CERN | dev |
 | Martin Philipp Hellmich | @mhellmic | CERN  | B2SHARE (and Invenio) / B2SAFE interaction |
 | Dennis Blommensteijn | @dblommesteijn | SURFsara | dev |
 | ~~Adrian Mouat~~     | ~~@amouat~~      |~~KTH~~| original architect & dev (retired) |
