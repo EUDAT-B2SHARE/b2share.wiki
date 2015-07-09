@@ -72,7 +72,7 @@ The AngularJS UI will use the REST API which we will implement in our overlay of
 
 #### How:
 1. The current B2Deposit module contains a lot of things which could be in different modules. The first step is to split b2deposit.
-2. Then we remove b2deposit and refactor what need to be refactor in order to use Invenio deposit module.
+2. Then we remove b2deposit and refactor what need to be refactored in order to use Invenio deposit module.
 
 
 ## We will have multiple repositories on Github and use Invenio as a dependency.
@@ -106,4 +106,7 @@ We will also have a repository for the new UI.
 
 This is only a one time solution. In the future we decided that we will still branch new releases from `master` branch. This branching will be done AT CODE FREEZE as suggested by Denis.
 
-
+## We will propose a REST API ASAP to the REST API committee
+#### Why
+- There will be an external service providing an HTTP REST API for all EUDAT services. The REST API committee is starting to work on it now and we are still free to make suggestions.
+- Also we are the only one to have a REST API and it has been suggested by the committee itself that they might use our API.
