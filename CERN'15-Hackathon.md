@@ -110,3 +110,76 @@ This is only a one time solution. In the future we decided that we will still br
 #### Why
 - There will be an external service providing an HTTP REST API for all EUDAT services. The REST API committee is starting to work on it now and we are still free to make suggestions.
 - Also we are the only one to have a REST API and it has been suggested by the committee itself that they might use our API.
+
+#### How
+1. Define the features we need to have access to though the REST API.
+2. Define the endpoints. There is an agreement that merging `/api/depositions` and `api/records` in one endpoint would make things simpler.
+3. Define parameters.
+
+
+## We agreed on a record/deposit `state-machine`
+
+#### Why
+There where multiple issues. We were not sure of
+- when we wanted PID to be created and assigned.
+- if embargo needed to have its own state.
+- if we wanted access control at all levels.
+- when was the record/deposition editable and when not. Did it depend only of the public access?
+
+#### The final diagram
+```
+      Start
+     +-+++-----------------------------------------------------------+
+     | +++                                                           |
+     | +++  create   +-------+       delete     +---------+          |
+     | +++---------> | Draft +----------------->| Deleted |          |
+     |               +-------+ <-+              +---------+          |
+     |                ^ |  |     | save             ^   ^            |
+     |                | |  +-----+                  |   |            |
+     |                | |                           |   |            |
+     |         reject | | submit                    |   |            |
+     |                | v                           |   |            |
+     |                +-----------+         delete  |   |            |
+     |                | Submitted | ----------------+   |            |
+     |                +-----------+                     |            |
+     |                  |                               |            |
+     |                  | accept                        |            |
+     |                  |                               |            |
+     |                  v                               |            |
+     |            +----------+              delete      |            |
+     |            | Released | -------------------------+            |
+     |            +----------+                                       |
+     |                 |                                             |
+     |                 v                                             |
+     +---------------++++--------------------------------------------+
+                     ++++                                             
+                     End                                              
+
+```
+
+The naming is not decided yet. This diagram is only here to show the different steps we agreed on.
+
+- Draft:
+ - no PID
+ - Editable without creating new versions (we might just add some "history" of modifications later on to make undo easy)
+- Submitted:
+ - Here we use Invenio Submit module workflows. It would enable a community administrator to specify a list of actions which have to be performed before the record is accepted. It can for example be spam filtering, curator editing...
+ - no PID
+ - Editable without creating new versions.
+- Released:
+ - has a PID
+ - Metadata can be modified by submitting a JSON patch which has to go though all previous steps (Draft, submitted) and thus be validated by admin/curator if necessary. The current record is still accessible in the mean time. Once the JSON patch is accepted, a new version of the record is added to the existing record. It keeps its PID. We would only allow metadata modification even though Invenio also allows files versioning.
+- Deleted:
+ - this is mostly an implementation detail. We don't delete the record/deposition but only mark it as deleted.
+
+When a user wants to create a new version of a record with different files, he has to create a new record.
+Thus we might have two buttons on a released record: "edit metadata" and "submit new record from this record"
+
+# What we are unsure of right now
+
+### We might have private endpoints for the AngularJS UI in addition to the REST API endpoints.
+
+# Next steps
+
+### Decide the name of record/deposition
+Denis explained that for librarians `record` is comprehensible. Thus we agreed that it could be used as the official name. Emanuel was not there at the time so still marked as TODO.
