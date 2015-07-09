@@ -102,6 +102,8 @@ We will also have a repository for the new UI.
 2. *Nicolas* creates ASAP the `evolution` branch from `master`
 3. On the 10th of August branch `master` is renamed as `1.6` and then the branch `evolution` is renamed as `master`. We have to change the "default" branch to the new `master` too.
 
+#### Note
 
+This is only a one time solution. In the future we decided that we will still branch new releases from `master` branch. This branching will be done AT CODE FREEZE as suggested by Denis.
 
 
