@@ -162,18 +162,24 @@ The naming is not decided yet. This diagram is only here to show the different s
 - Draft:
  - no PID
  - Editable without creating new versions (we might just add some "history" of modifications later on to make undo easy)
+ - Private to the user (we might one day enable multiple people to work on it but this is not a current need)
 - Submitted:
  - Here we use Invenio Submit module workflows. It would enable a community administrator to specify a list of actions which have to be performed before the record is accepted. It can for example be spam filtering, curator editing...
  - no PID
  - Editable without creating new versions.
+ - Visible to people in the workflows only.
 - Released:
  - has a PID
  - Metadata can be modified by submitting a JSON patch which has to go though all previous steps (Draft, submitted) and thus be validated by admin/curator if necessary. The current record is still accessible in the mean time. Once the JSON patch is accepted, a new version of the record is added to the existing record. It keeps its PID. We would only allow metadata modification even though Invenio also allows files versioning.
+ - complex access control policies possible.
 - Deleted:
  - this is mostly an implementation detail. We don't delete the record/deposition but only mark it as deleted.
 
 When a user wants to create a new version of a record with different files, he has to create a new record.
 Thus we might have two buttons on a released record: "edit metadata" and "submit new record from this record"
+
+Records in embargo mode are in `Released` state with ACL giving new access permissions after some time.
+
 
 # What we are unsure of right now
 
