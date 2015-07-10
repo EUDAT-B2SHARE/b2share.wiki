@@ -189,3 +189,17 @@ Records in embargo mode are in `Released` state with ACL giving new access permi
 
 ### Decide the name of record/deposition
 Denis explained that for librarians `record` is comprehensible. Thus we agreed that it could be used as the official name. Emanuel was not there at the time so still marked as TODO.
+
+### Assigned Task
+
+1/ Lassi
+ - IRods integration
+2/ Emanuel
+ - ?
+3/ Dennis
+ - AngularJS UI
+4/ Sarah
+ - ?
+5/ Nicolas
+ - Merge Invenio maintenance branch
+ - Separate Invenio from B2Share
