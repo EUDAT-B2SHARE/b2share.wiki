@@ -113,7 +113,7 @@ This is only a one time solution. In the future we decided that we will still br
 
 #### How
 1. Define the features we need to have access to though the REST API.
-2. Define the endpoints. There is an agreement that merging `/api/depositions` and `api/records` in one endpoint would make things simpler.
+2. Define the endpoints. There is an agreement that merging `/api/depositions` and `api/records` in one endpoint would make things simpler. Also, general terms should be in plural, e.g. `records`, not `record`. In the current version we mix record/records and deposit/deposits. As a consequence, our current API functionality will be covered by `api/records`.
 3. Define parameters.
 
 
