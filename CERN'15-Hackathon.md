@@ -180,6 +180,9 @@ Thus we might have two buttons on a released record: "edit metadata" and "submit
 
 Records in embargo mode are in `Released` state with ACL giving new access permissions after some time.
 
+#### Notes
+
+We don't plan to have workflows with curators for B2Share 2.0. This will be added later on. For 2.0 the records will be automatically accepted when they are submitted.
 
 # What we are unsure of right now
 
