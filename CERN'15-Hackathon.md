@@ -184,6 +184,13 @@ Records in embargo mode are in `Released` state with ACL giving new access permi
 
 We don't plan to have workflows with curators for B2Share 2.0. This will be added later on. For 2.0 the records will be automatically accepted when they are submitted.
 
+## Unify terms `deposition` and `record` as `record` only
+
+#### Why
+Having only one name will simplify greatly the REST API and the UI. We will be able to search for all `records` and filter on their state.
+
+Denis explained that for librarians `record` is comprehensible. Thus we agreed that it could be used as the official name.
+
 # What we are unsure of right now
 
 ### We might have private endpoints for the AngularJS UI in addition to the REST API endpoints.
@@ -191,7 +198,7 @@ We don't plan to have workflows with curators for B2Share 2.0. This will be adde
 # Next steps
 
 ### Decide the name of record/deposition
-Denis explained that for librarians `record` is comprehensible. Thus we agreed that it could be used as the official name. Emanuel was not there at the time so still marked as TODO.
+
 
 ### Assigned Task
 
