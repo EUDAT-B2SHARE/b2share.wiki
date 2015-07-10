@@ -192,14 +192,14 @@ Denis explained that for librarians `record` is comprehensible. Thus we agreed t
 
 ### Assigned Task
 
-1/ Lassi
+1. Lassi
  - IRods integration
-2/ Emanuel
+2. Emanuel
  - ?
-3/ Dennis
+3. Dennis
  - AngularJS UI
-4/ Sarah
+4. Sarah
  - ?
-5/ Nicolas
+5. Nicolas
  - Merge Invenio maintenance branch
  - Separate Invenio from B2Share
