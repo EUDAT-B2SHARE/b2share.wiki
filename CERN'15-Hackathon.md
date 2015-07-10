@@ -197,9 +197,6 @@ Denis explained that for librarians `record` is comprehensible. Thus we agreed t
 
 # Next steps
 
-### Decide the name of record/deposition
-
-
 ### Assigned Task
 
 1. Lassi
