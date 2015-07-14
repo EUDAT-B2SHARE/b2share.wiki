@@ -3,34 +3,12 @@
 The B2SHARE HTTP REST API
 =========================
 
-The B2HARE HTTP REST API can be used for interacting with B2SHARE via external programs, for example for integrating with other web-sites, like e.g. research community portals, or for up- or downloading of large
-data sets that are not easily handled via a web browser. The REST API can also be used for metadata harvesting.
-
-Using the API
--------------
-
-The REST API is used by letting a program make requests by calling a URL via the standard HTTP protocol’s GET or POST methods.
+This is now a draft for the B2SHARE 2.0 version of the HTTP REST API.
 
 Authentication
 --------------
 
-Only authenticated users can use the API. Authentication is made by passing an access token in the request. The access token is an encrypted string which can be created in the user profile when logged in to the
-B2SHARE web user interface. B2SHARE’s access tokens follow the OAuth 2.0 standard.
-
-To get an access token, login to B2SHARE and click your username, then choose “Account” and then click “Applications” in the menu to the left.
-
-![Screenshot 1](img/rest-api/image00.png)
-
-Click on “New token”, enter a name and click “Create”:
-
-![Screenshot 2](img/rest-api/image02.png)
-
-This will create an access token, your access token is visible under “Access token” on the screen:
-
-![Screenshot 3](img/rest-api/image01.png)
-
-Please note that this is the only time the access token is visible, so copy it to a safe place. Then click “Save”. The access token is now ready for use. Access tokens can be deleted with the delete button for
-the particular token, which is found by clicking the token’s name in the menu “Applications”.
+As before?
 
 Making Requests
 ---------------
