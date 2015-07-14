@@ -206,7 +206,7 @@ Denis explained that for librarians `record` is comprehensible. Thus we agreed t
 3. Dennis
  - AngularJS UI
 4. Sarah
- - ?
+ - REST API development
 5. Nicolas
  - Merge Invenio maintenance branch
  - Separate Invenio from B2Share
