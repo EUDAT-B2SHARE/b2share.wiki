@@ -3,7 +3,7 @@
 The B2SHARE HTTP REST API
 =========================
 
-This is now a draft for the B2SHARE 2.0 version of the HTTP REST API.
+This page is a draft for the B2SHARE 2.0 version of the HTTP REST API. The page shows work in progress and can be updated at any time.
 
 Authentication
 --------------
