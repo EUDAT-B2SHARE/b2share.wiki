@@ -1,3 +1,32 @@
+# B2HARE version 1.6
+Released 2015-09-02
+
+Overview
+--------
+Release 1.6 features embargo functionality and editable metadata together with serveral bug fixes.
+
+Detailed Changelog
+------------------
+
+[#752] (../issues/752) Improved security
+
+[#745] (../issues/745) Remove "Community" link from home page
+
+[#719] (../issues/719) OAI-PMH: "Resource Identifier" should be the PID
+
+[#663] (../issues/663) Cannot run `inveniogc`
+
+[#657] (../issues/657) Faceted search gone
+
+[#646] (../issues/646) Merge invenio 2.0.x (latest maintenance) branch in B2SHARE
+
+[#586] (../issues/586) 'Resource type' saved in wrong MARC field
+
+[#173] (../issues/173) Depositions by a specific user
+
+[#123] (../issues/123) Embargo feature
+
+
 # B2HARE version 1.5
 Released 2015-07-07
 
