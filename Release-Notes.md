@@ -1,3 +1,29 @@
+# B2HARE version 1.6.1
+Released 2015-09-30
+
+Overview
+--------
+Release 1.6.1 is a bug fix release. It also enables login in via B2ACCESS again.
+
+Detailed Changelog
+------------------
+[#790] (../issues/790) Show on login page if a user is logged in
+
+[#786] (../issues/786) B2Access / googleauth
+
+[#774] (../issues/774) Remove service description text from front page
+
+[#758] (../issues/758) Add RDA user as RDA administrator
+
+[#738] (../issues/738) search: repeated title and description in search results
+
+[#737] (../issues/737) b2deposit: "biodiversity" and "biomedical research" form not generated
+
+[#696] (../issues/696) Login links between B2SHARE and B2ACCESS
+
+[#539] (../issues/539) Metadata exports do not work
+
+
 # B2HARE version 1.6
 Released 2015-09-02
 
