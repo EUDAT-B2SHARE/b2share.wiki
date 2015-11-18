@@ -1,3 +1,17 @@
+# B2HARE version 1.6.2
+Released 2015-11-18
+
+Overview
+--------
+Release 1.6.2 is a maintenance release preparing for only allowing authentication via B2ACCESS.
+
+Detailed Changelog
+------------------
+[#796] (../issues/796) Re-direct B2SHARE users registered in B2SHARE to register in B2ACCESS upon login.
+
+[#795] (../issues/795) Remove/hide user registration
+
+
 # B2HARE version 1.6.1
 Released 2015-09-30
 
