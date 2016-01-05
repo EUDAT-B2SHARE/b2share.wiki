@@ -4,7 +4,6 @@
 - B2SHARE FAQ
 - B2SHARE TOU
 - Contributing
-- Debugging tools
 - How to add new communities
 - Installation
 - Metadata mapping
@@ -18,5 +17,6 @@
 - CERN'15 Hackathon (done)
 - Helsinki'15 Hackathon (ENDED)
 
-### Old pages
+### Old and deprecated pages
 - Transition to the PU branch
+- Debugging tools
