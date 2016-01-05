@@ -26,19 +26,19 @@ If you are not here and you should be, add yourself!
 
 |dev's name            | Github login | From  | Responsibility |
 |----------------------|--------------|-------|----------------|
-| Carl Johan Håkansson | @cjhak       | KTH   | product manager / documentation / dev |
-| Emanuel Dima         | @emanueldima | EKUT  | lead developer |
-| ~~Klára Pešková~~        | ~~@peskk3am~~    | ~~CUNI~~  | dev (retired) |
-| Pietari Hyvärinen    | @Kallio      | CSC   | deployment lead|
+| Carl Johan Håkansson | @cjhak       | KTH   | SAM / documentation |
+| Emanuel Dima         | @emanueldima | EKUT  | coordinator / lead developer |
+| Nicolas Harraudeau   | @nharraud    | CERN  | dev |
+| Sarah Berenji Ardestani | @sarahba  | KTH   | dev |
 | Lassi Lehtinen       | @llehtine    | CSC   | deployment / dev |
-| ~~Huw Morris~~           | ~~@huwmorris~~   | ~~STFC~~  | dev (retired) |
+| Pietari Hyvärinen    | @Kallio      | CSC   | deployment lead|
 | Urpo Kaila           | @ukaila      | CSC   | security       |
 | Hilary Hanahoe       | @hhanahoe    | TRUST | communications |
-| Mikael Karlsson      | @noumar      | CSC   | OAI-PMH, metadata |
-| Sarah Berenji Ardestani | @sarahba  | KTH   | dev |
-| Nicolas Harraudeau  | @nharraud  | CERN | dev |
-| Martin Philipp Hellmich | @mhellmic | CERN  | B2SHARE (and Invenio) / B2SAFE interaction |
-| Dennis Blommensteijn | @dblommesteijn | SURFsara | dev |
+| ~~Klára Pešková~~        | ~~@peskk3am~~    | ~~CUNI~~  | dev (retired) |
+| ~~Huw Morris~~           | ~~@huwmorris~~   | ~~STFC~~  | dev (retired) |
+| ~~Mikael Karlsson~~      | ~~@noumar~~      | ~~CSC~~   | ~~OAI-PMH, metadata~~ |
+| ~~Martin Philipp Hellmich~~ | ~~@mhellmic~~ | ~~CERN~~  | ~~B2SHARE (and Invenio) / B2SAFE interaction~~ |
+| ~~Dennis Blommensteijn~~ | ~~@dblommesteijn~~ | ~~SURFsara~~ | ~~dev~~ |
 | ~~Adrian Mouat~~     | ~~@amouat~~      |~~KTH~~| original architect & dev (retired) |
 | ~~Ilja Livenson~~        | ~~@livenson~~    | ~~KTH~~   | dev (retired) |
 | ~~Pavel Straňák~~        | ~~@stranak~~     | ~~CUNI~~  | product manager (retired) |
