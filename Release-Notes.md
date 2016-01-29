@@ -1,3 +1,16 @@
+# B2HARE version 1.7.0
+Released 2016-01-29
+
+Add support for the Aalto University project metadata template.
+
+### Changelog
+
+[#819] (../issues/819) Add new community/domain for the Aalto University project
+
+
+***
+
+
 # B2HARE version 1.6.2
 Released 2015-11-18
 
