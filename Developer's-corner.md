@@ -2,6 +2,6 @@
 
 1. Have a b2share v2 installation: run `devenv/run_demo.sh` in one terminal window
 2. Open another terminal window and go to the b2share installation directory, and into the `webui` directory: `workon b2share && cdvirtualenv src/b2share/webui`
-3. Run this command: `node_modules/webpack/bin/webpack.js -dw`
+3. Run this command: `node_modules/webpack/bin/webpack.js --config webpack.config.devel.js -dw`
 
 Changing one .jsx file now automatically updates the visible html in the browser
