@@ -16,8 +16,13 @@ BSC, Barcelona
 ## Topics B2SHARE 2.0
 
 - backend
-- frontend
+    - invenio 3 module structure
+    - the important modules
 - metadata & schema
+- HTTP API 
+- frontend: 
+    - React, flux, immutable data, stores, server caches
+    - design
 - git, development
 
 ## Agenda
