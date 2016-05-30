@@ -24,6 +24,7 @@ BSC, Barcelona
     - React, flux, immutable data, stores, server caches
     - design
 - git, development
+- roadmap for the next 2 months and the subsequent 6 months
 
 ## Agenda
 
