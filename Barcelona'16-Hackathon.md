@@ -28,7 +28,7 @@ BSC, Barcelona
 
 ## Agenda
 
-?
+see the confluence page: https://confluence.csc.fi/display/EUDAT2/WP5+F2F+Developers+meeting%2C+20-21+June+2016+@BSC
 
 ## Decisions
 
