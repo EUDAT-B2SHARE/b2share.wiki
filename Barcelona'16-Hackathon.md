@@ -7,11 +7,21 @@ BSC, Barcelona
 
 ## Participants
 
-- Sarah
+- Sarah (? - visa issues)
 - Nicolas
 - Lassi
 - Emanuel
 - Carl Johan
+
+## B2SHARE RC1 topics
+
+- reshaping outgoing json (records and drafts)
+- filebucket 404 error when creating new record/draft
+- permissions
+- PID creation for records and files: triggers
+- OAI-PMH
+- invenio_oauth2server for access_token
+- B2DROP integration (review)
 
 ## Topics B2SHARE 2.0
 
