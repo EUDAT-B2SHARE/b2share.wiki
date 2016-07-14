@@ -26,14 +26,15 @@ If you are not here and you should be, add yourself!
 
 |dev's name            | Github login | From  | Responsibility |
 |----------------------|--------------|-------|----------------|
-| Carl Johan Håkansson | @cjhak       | KTH   | SAM / documentation |
 | Emanuel Dima         | @emanueldima | EKUT  | coordinator / lead developer |
 | Nicolas Harraudeau   | @nharraud    | CERN  | dev |
 | Sarah Berenji Ardestani | @sarahba  | KTH   | dev |
+| Thijs Cobben | @thijscobben  | SURFsara   | dev |
 | Lassi Lehtinen       | @llehtine    | CSC   | deployment / dev |
 | Pietari Hyvärinen    | @Kallio      | CSC   | deployment lead|
 | Urpo Kaila           | @ukaila      | CSC   | security       |
 | Hilary Hanahoe       | @hhanahoe    | TRUST | communications |
+| ~~Carl Johan Håkansson~~ | ~~@cjhak~~       | ~~KTH~~   | ~~SAM / documentation~~ |
 | ~~Klára Pešková~~        | ~~@peskk3am~~    | ~~CUNI~~  | dev (retired) |
 | ~~Huw Morris~~           | ~~@huwmorris~~   | ~~STFC~~  | dev (retired) |
 | ~~Mikael Karlsson~~      | ~~@noumar~~      | ~~CSC~~   | ~~OAI-PMH, metadata~~ |
