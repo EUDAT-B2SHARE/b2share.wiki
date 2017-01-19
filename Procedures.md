@@ -1,4 +1,4 @@
-These are the workflows the V2SHARE team currently follows:
+These are the workflows the B2SHARE team currently follows:
 ===========================================================
 
 Release B2Share:
