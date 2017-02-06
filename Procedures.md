@@ -5,12 +5,14 @@ Release B2Share:
 
 1. run all the tests and test manually
 
-2. create a tag
+2. go through the list of commits and create a coherent change log, put it in the CHANGELOG file and the release notes
 
-3. ask devop to update the server
+3. create a tag
 
-4.1. if it works create the release
+4. ask devop to update the server
 
-4.2. if it does not work, remove the tag, fix and back to [1]
+5.1. if it works create the release
+
+5.2. if it does not work, remove the tag, fix and back to [1]
 
 **Note**: CSC server update might not be part of the release procedure in the future.
