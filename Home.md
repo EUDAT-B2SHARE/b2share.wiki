@@ -18,8 +18,9 @@ These are the versions of B2SHARE with the corresponding level of maintenance:
 | Version | Maintained |
 |---------|:----------:|
 |   1.x   |    NO      |
-|   2.x   |    YES     |
+|   2.0.x |    YES     |
 
+A non maintained version will not have any new version released. Thus any security issue will not be fixed.
 
 Developers' corner
 ------------------
