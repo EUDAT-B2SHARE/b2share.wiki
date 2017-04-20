@@ -4,6 +4,10 @@ Contributions are very much appreciated, below you'll find some of the workflows
 
 The quickest way you can get involved with the B2SHARE project is if you [report issues](https://github.com/EUDAT-B2SHARE/b2share/issues/new)! Provide a logic and clear `title` and `comment`, and tag labels accordingly.
 
+## Submitting a security issue
+
+PLEASE DO NOT CREATE AN ISSUE DESCRIBING THE PROBLEM. Contact the developers directly via the EUDAT support (https://eudat.eu/support-request). The issue will be publicly announced once a new release fixing the issue is published. This is to prevent any attack on running B2SHARE instances.
+
 ## Creating a Fork
 
 * Goto https://github.com/EUDAT-B2SHARE/b2share and click 'fork' (top right)
