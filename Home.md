@@ -11,6 +11,16 @@ We run three publicly available B2SHARE instances managed by the CSC deployment 
 - **[https://test-eudatis.csc.fi](https://test-eudatis.csc.fi)**
     - this is our developers' testing repository: We deploy new features here, complete and test releases before deployment. Running the latest HEAD from our Master branch.
 
+Maintained versions:
+--------------------
+These are the versions of B2SHARE with the corresponding level of maintenance:
+
+| Version | Maintained |
+|---------|------------|
+|   1.x   |    NO      |
+|   2.x   |    YES     |
+
+
 Developers' corner
 ------------------
 
