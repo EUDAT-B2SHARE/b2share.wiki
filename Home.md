@@ -16,7 +16,7 @@ Maintained versions:
 These are the versions of B2SHARE with the corresponding level of maintenance:
 
 | Version | Maintained |
-|---------|------------|
+|---------|:----------:|
 |   1.x   |    NO      |
 |   2.x   |    YES     |
 
