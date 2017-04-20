@@ -1,3 +1,11 @@
+# Workflows
+
+### Where to register a security issue
+
+Go see the spreadsheet named "B2SHARE software security issues" in the shared Google drive directory and follow the instructions in it.
+
+# Code
+
 ### How to work on the web UI 
 
 1. Have a b2share v2 installation: run `devenv/run_demo.sh` in one terminal window
