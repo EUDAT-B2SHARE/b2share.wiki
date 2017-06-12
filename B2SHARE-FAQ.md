@@ -29,7 +29,7 @@ There is no limit to the number of files you can deposit in B2SHARE. Currently t
 4. What is the maximum file size I can upload?
 -----------------------------------------------
 
-Currently there is a limit of 2GB per file. If you would like to upload larger files, please get in touch with us at eudat-simplestore@postit.csc.fi 
+Currently there is a limit of 10GB per file and 20GB per record. If you would like to upload larger files, please get in touch with us at eudat-simplestore@postit.csc.fi 
 
  5. Is B2SHARE meant for individual researchers or communities?
 -----------------------------------------------
