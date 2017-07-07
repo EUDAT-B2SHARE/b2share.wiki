@@ -44,7 +44,7 @@ $ pip install pip-tools
 Here are the steps to update the `requirements.txt`:
 ```sh
 # Generate the list of requirements with open versions in case the setup.py changed
-$ requirements-builder --level=pypi setup.py > requirements.in
+$ requirements-builder --level=pypi -e postgresql setup.py > requirements.in
 # Update the list of dependencies for production and travis, i.e. the requirements.txt file
 $ pip-compile requirements.in
 ```
