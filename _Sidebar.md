@@ -1,6 +1,5 @@
 ### Home
 
-- [Barcelona'16 Hackathon](https://github.com/EUDAT-B2SHARE/b2share/wiki/Barcelona'16-Hackathon)
 - [B2SHARE About](https://github.com/EUDAT-B2SHARE/b2share/wiki/B2SHARE-About)
 - [B2SHARE FAQ](https://github.com/EUDAT-B2SHARE/b2share/wiki/B2SHARE-FAQ)
 - [B2SHARE TOU](https://github.com/EUDAT-B2SHARE/b2share/wiki/B2SHARE-TOU)
@@ -11,6 +10,7 @@
 - [Spec](https://github.com/EUDAT-B2SHARE/b2share/wiki/Spec)
 
 ### Old Hackatons
+- [Barcelona'16 Hackathon](https://github.com/EUDAT-B2SHARE/b2share/wiki/Barcelona'16-Hackathon)
 - [Amsterdam'14 Hackathon](https://github.com/EUDAT-B2SHARE/b2share/wiki/Amsterdam'14-Hackathon-(FINISHED))
 - [CERN'15 Hackathon](https://github.com/EUDAT-B2SHARE/b2share/wiki/CERN'15-Hackathon-(done))
 - [Helsinki'15 Hackathon](https://github.com/EUDAT-B2SHARE/b2share/wiki/Helsinki'15-Hackathon-(ENDED))
