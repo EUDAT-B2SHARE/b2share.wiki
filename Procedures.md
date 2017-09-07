@@ -14,7 +14,7 @@ Release B2Share:
 - build the docker image, something like:
 ````
   # current directory must be src/b2share
-  docker build . -f dockerize/Dockerfile -t eudatb2share/b2share:`grep __version__ b2share/version.py | cut -f2 -d'"'`
+  docker build . --no-cache -f dockerize/Dockerfile -t eudatb2share/b2share:`grep __version__ b2share/version.py | cut -f2 -d'"'`
   docker login
   docker push eudatb2share/b2share
 ````
