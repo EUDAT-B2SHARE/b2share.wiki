@@ -3,6 +3,7 @@
 
   * checkout the version you want from git to a folder
   * from there you run
+
     $ docker build -t "image_name" -f dockerize/Dockerfile .
 
   * checkout the dockerize folder
