@@ -31,6 +31,8 @@ Developers' corner
 
 - [[Contributing]]
 
+- [[Running alternative versions/branches in a Docker container]]
+
 The team
 ---------
 see https://github.com/EUDAT-B2SHARE/b2share/blob/evolution/AUTHORS.rst
