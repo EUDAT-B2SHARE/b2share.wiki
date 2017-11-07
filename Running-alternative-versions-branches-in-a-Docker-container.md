@@ -1,9 +1,8 @@
 4. Running different versions within a docker container
 =======================================================
 
-  * checkout the version you want from git to a folder say $B2SHARE_DIR
+  * checkout the version you want from git to a folder
   * from there you run
-  .. code-block:: console
     $ docker build -t "image_name" -f dockerize/Dockerfile .
 
   * checkout the dockerize folder
