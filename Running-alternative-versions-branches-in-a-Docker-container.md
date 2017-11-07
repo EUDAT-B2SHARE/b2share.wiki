@@ -7,13 +7,13 @@
         $ docker build -t "image_name" -f dockerize/Dockerfile .
 
     * checkout the dockerize repository (link see below)
-    * change the ["b2share" container's `image` line in the docker-compose.yml](https://github.com/EUDAT-B2SHARE/dockerize/blob/ab530cdb0368e86532bcf09b5194c9f19ddd1246/docker-compose.yml#L15) file.
+    * [In the docker-compose.yml](https://github.com/EUDAT-B2SHARE/dockerize/blob/ab530cdb0368e86532bcf09b5194c9f19ddd1246/docker-compose.yml#L15) file, change the "b2share" container's `image` line to `build` and reference the new image name.
 
-    Example:
+    Example: Change this
 
         image: eudatb2share/b2share:2.0.1
 
-    to
+    to this
 
         build: image_name
 
