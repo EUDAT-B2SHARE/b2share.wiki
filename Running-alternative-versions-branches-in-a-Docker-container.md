@@ -15,7 +15,7 @@
 
     to this
 
-        build: image_name
+        image: image_name
 
     where "image_name" is the string that you provided in the docker build command above.
     Now you can run docker-compose up from that directory.
