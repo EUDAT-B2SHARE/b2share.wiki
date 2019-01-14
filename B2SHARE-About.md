@@ -28,39 +28,10 @@ The B2SHARE service provider will respect the user’s access restrictions, assi
 
 ## Who can use it?
 
-The EUDAT B2SHARE service is open to all researchers and scientists who are affiliated to research institutions, universities as well as to individual researchers (citizen scientists). Researchers who want to deposit research data must register, a requirement for the upload service.
+The EUDAT B2SHARE service is open to all researchers and scientists who are affiliated to research institutions, universities as well as to individual researchers (citizen scientists). Researchers who want to deposit research data must register, a requirement for the upload service. More information about this service can be found on the [EUDAT website](https://eudat.eu/services/userdoc/b2share).
+
+Communities and institutions can use the software provided in this repository to set up their own instance of B2SHARE.
 
 ## How can I use it?
 
 The [user documentation](http://www.eudat.eu/userdoc) describes how to use the B2SHARE service. Educational material (such as screencasts) and a service helpdesk are available. Community managers who want to get more details about this service, please contact [EUDAT support](https://www.eudat.eu/contact-support-request).
-
-## What about Costs and Trust?
-
-The B2SHARE service is free of charge for European scientists and researchers. The service is professionally managed and data is safely preserved via  a backup or replication service, and a disaster recovery plan is available.
-
-## Current Service and future Advancements
-
-The basic production service will be offered from January 2014 and comprises following features:
-
-* self-service registration for any scientists and researchers,
-* free upload and registration of stable research data,
-* data access policy is defined by the data owner,
-* metadata is openly accessible and harvestable,
-* customized metadata handling and customized user interfaces (e.g. for metadata acquisition),
-* data integrity is ensured by checksums which are calculated during data ingest,
-* the data is kept online, the storage usage base on the principle of fair share,
-* the B2SHARE service is professionally managed, the data is stored at Datacenter CSC Kajaani, certified by the ISO/IEC 27001:2005 standard for its information security management system,
-* user support is provided via the EUDAT ticketing system,
-* the service availability and the usage of the storage is monitored,
-* in the unlikely event that the upload service has to be closed, the data and metadata will still remain accessible for the following two years.
-
-The B2SHARE service will be advanced on top of the existing features:
-
-* the basic B2SHARE service will be provided by multiple service providers,
-* communities can request a premium service,
-* larger storage capacity for the premium service,
-* service provisioning based on SLAs,
-* users can select their service provider of choice and trust,
-* the B2SAFE repositories will be connected to the safe replication service,
-* sharing data with user groups (extended restricted access),
-* social tagging.
