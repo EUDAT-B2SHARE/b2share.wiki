@@ -17,7 +17,7 @@
 - [How to add new communities](https://github.com/EUDAT-B2SHARE/b2share/wiki/How-to-add-new-communities)
 - [Installation](https://github.com/EUDAT-B2SHARE/b2share/wiki/Installation)
 - [Metadata mapping](https://github.com/EUDAT-B2SHARE/b2share/wiki/Metadata-mapping)
-- [Release Notes](https://github.com/EUDAT-B2SHARE/b2share/wiki/Release-Notes)
+- [Old release Notes](https://github.com/EUDAT-B2SHARE/b2share/wiki/Release-Notes)
 - [REST API](https://github.com/EUDAT-B2SHARE/b2share/wiki/REST-API)
 - [Spec](https://github.com/EUDAT-B2SHARE/b2share/wiki/Spec)
 - [Testing](https://github.com/EUDAT-B2SHARE/b2share/wiki/Testing)
