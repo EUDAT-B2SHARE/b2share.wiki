@@ -1,5 +1,4 @@
-# About B2SHARE
-## What is it?
+## What is B2SHARE?
 
 The majority of researchers need a user-friendly, reliable way to store and share their research data. Data which is often smaller in volume per user, but more complex. The users often have large numbers of small files, for example, files containing derived data in the form of spread sheets or analysis results. And while the information in these small data sets is important, often these data sets do not belong to users from large research collaborations which follow well-defined data management strategies. This type of data, known as “long tail data”, is often stored on disconnected machines such as notebooks, desktops or departmental servers thereby risking scientific data loss, either because other researchers do not have easy access to the data or because such storage is often relatively insecure. EUDAT offers the B2SHARE service that addresses this by:
 
@@ -7,7 +6,6 @@ The majority of researchers need a user-friendly, reliable way to store and shar
 * lowering barriers to allow registered researchers and scientists to upload and store smaller scientific data sets into the B2SHARE repository,
 * enabling users to share their data with other researchers, and 
 * utilising other EUDAT services (such as [B2SAFE](http://www.eudat.eu/b2safe) and [B2STAGE](http://www.eudat.eu/b2stage)) to provide reliability and data retention.
-
 
 B2SHARE provides a simple submission process, proper management of rights, long-term persistence of data, and metadata enrichment for a wide variety of data types. This service is not designed for scientific workflows that generate very large data sets; the purpose of this service focuses on smaller data sets that are in danger of not be taken care of otherwise.
 
@@ -65,4 +63,3 @@ The B2SHARE service will be advanced on top of the existing features:
 * the B2SAFE repositories will be connected to the safe replication service,
 * sharing data with user groups (extended restricted access),
 * social tagging.
-
