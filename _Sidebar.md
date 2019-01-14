@@ -6,8 +6,6 @@
 - [Developer's corner](https://github.com/EUDAT-B2SHARE/b2share/wiki/Developer's-corner)
 - [Contributing](https://github.com/EUDAT-B2SHARE/b2share/wiki/Contributing)
 - [Release Notes](https://github.com/EUDAT-B2SHARE/b2share/wiki/Release-Notes)
-- [REST API](https://github.com/EUDAT-B2SHARE/b2share/wiki/REST-API)
-- [Spec](https://github.com/EUDAT-B2SHARE/b2share/wiki/Spec)
 
 ### Old Hackatons
 - [Barcelona'16 Hackathon](https://github.com/EUDAT-B2SHARE/b2share/wiki/Barcelona'16-Hackathon)
@@ -20,4 +18,6 @@
 - [How to add new communities](https://github.com/EUDAT-B2SHARE/b2share/wiki/How-to-add-new-communities)
 - [Installation](https://github.com/EUDAT-B2SHARE/b2share/wiki/Installation)
 - [Metadata mapping](https://github.com/EUDAT-B2SHARE/b2share/wiki/Metadata-mapping)
+- [REST API](https://github.com/EUDAT-B2SHARE/b2share/wiki/REST-API)
+- [Spec](https://github.com/EUDAT-B2SHARE/b2share/wiki/Spec)
 - [Testing](https://github.com/EUDAT-B2SHARE/b2share/wiki/Testing)
