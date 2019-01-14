@@ -1,6 +1,8 @@
 ## 1. What can I deposit in B2SHARE?
 
-B2SHARE is a service for what is commonly called the “long tail of data” which is a key component of scientific research but is often under-exploited and even at risk when only stored on separate machines and storage devices, such as notebooks, desktops or departmental servers. Any kind of stable research data which you want to preserve and share in a safe environment can be deposited in B2SHARE. Research data can be primary data or processed data, data as the basis for a publication. The research data can be empirical or theoretical and it can have various formats - papers, spreadsheets, audio-visual media, practically any kind file and format, provided the data source or purpose of the data has a scientific background.  The data is uploaded from your local or departmental storage device as digital objects which are then automatically assigned with persistent identifiers, ensuring long-lasting access and reference to the data, and metadata can also be added. Please read the service Terms of Use for further information.
+B2SHARE is a service for what is commonly called the “long tail of data” which is a key component of scientific research but is often under-exploited and even at risk when only stored on separate machines and storage devices, such as notebooks, desktops or departmental servers. Any kind of stable research data which you want to preserve and share in a safe environment can be deposited in B2SHARE. 
+
+Research data can be primary data or processed data, data as the basis for a publication. The research data can be empirical or theoretical and it can have various formats - papers, spreadsheets, audio-visual media, practically any kind file and format, provided the data source or purpose of the data has a scientific background.  The data is uploaded from your local or departmental storage device as digital objects which are then automatically assigned with persistent identifiers, ensuring long-lasting access and reference to the data, and metadata can also be added. Please read the service Terms of Use for further information.
 
 ### What is not allowed to be deposited in B2SHARE?
 
@@ -17,7 +19,7 @@ There is no limit to the number of files you can deposit in B2SHARE. Currently t
 
 ## 4. What is the maximum file size I can upload?
 
-Currently there is a limit of 10GB per file and 20GB per record. If you would like to upload larger files, please get in touch with us at [eudat-simplestore@postit.csc.fi].
+Currently there is a limit of 10GB per file and 20GB per record. If you would like to upload larger files, please get in touch with us at eudat-simplestore@postit.csc.fi.
 
 ## 5. Is B2SHARE meant for individual researchers or communities?
 
@@ -47,4 +49,4 @@ B2SHARE is provided via EUDAT which is co-funded by the European Commission. EUD
 
 Technical and operational support is available via the EUDAT website:
 [http://www.eudat.eu/support-request](http://www.eudat.eu/support-request).
-If you are interested in contributing to the development of the service, or wish to offer a customised interface for your community or project, please contact: eudat-b2share@postit.csc.fi 
+If you are interested in contributing to the development of the service, or wish to offer a customised interface for your community or project, please contact: eudat-b2share@postit.csc.fi.
