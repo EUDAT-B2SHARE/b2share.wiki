@@ -1,7 +1,8 @@
 ## What is B2SHARE?
 
-The majority of researchers need a user-friendly, reliable way to store and share their research data. Data which is often smaller in volume per user, but more complex. The users often have large numbers of small files, for example, files containing derived data in the form of spread sheets or analysis results. And while the information in these small data sets is important, often these data sets do not belong to users from large research collaborations which follow well-defined data management strategies. This type of data, known as “long tail data”, is often stored on disconnected machines such as notebooks, desktops or departmental servers thereby risking scientific data loss, either because other researchers do not have easy access to the data or because such storage is often relatively insecure. EUDAT offers the B2SHARE service that addresses this by:
+The majority of researchers need a user-friendly, reliable way to store and share their research data. Data which is often smaller in volume per user, but more complex. The users often have large numbers of small files, for example, files containing derived data in the form of spread sheets or analysis results. And while the information in these small data sets is important, often these data sets do not belong to users from large research collaborations which follow well-defined data management strategies. This type of data, known as “long tail data”, is often stored on disconnected machines such as notebooks, desktops or departmental servers thereby risking scientific data loss, either because other researchers do not have easy access to the data or because such storage is often relatively insecure.
 
+EUDAT offers the B2SHARE service that addresses this by:
 * offering a simple self-service registration for data providers,
 * lowering barriers to allow registered researchers and scientists to upload and store smaller scientific data sets into the B2SHARE repository,
 * enabling users to share their data with other researchers, and 
@@ -27,11 +28,11 @@ The B2SHARE service provider will respect the user’s access restrictions, assi
 
 ## Who can use it?
 
-B2SHARE is open to all researchers and scientists who are affiliated to research institutions, universities as well as to individual researchers (citizen scientists). Researchers who want to deposit research data must register, a requirement for the upload service.
+The EUDAT B2SHARE service is open to all researchers and scientists who are affiliated to research institutions, universities as well as to individual researchers (citizen scientists). Researchers who want to deposit research data must register, a requirement for the upload service.
 
 ## How can I use it?
 
-The [user documentation](http://www.eudat.eu/userdoc) and the [FAQ](http://www.eudat.eu/b2share-faq-generic) describe how to use the B2SHARE service. Educational material (such as screencasts) and a service helpdesk are available . Community managers who want to get more details about this service, please contact [http://www.eudat.eu/support-request](http://www.eudat.eu/support-request).
+The [user documentation](http://www.eudat.eu/userdoc) describes how to use the B2SHARE service. Educational material (such as screencasts) and a service helpdesk are available. Community managers who want to get more details about this service, please contact [EUDAT support](https://www.eudat.eu/contact-support-request).
 
 ## What about Costs and Trust?
 
