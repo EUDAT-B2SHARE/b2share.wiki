@@ -1,4 +1,5 @@
-[](#)[](#)
+**This page is deprecated! Go to the [B2SHARE HTTP REST API](https://b2share.eudat.eu/help/api) help page for more information**
+***
 
 The B2SHARE HTTP REST API
 =========================
