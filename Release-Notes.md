@@ -1,3 +1,6 @@
+**This page is no longer updated! Go to the [B2SHARE releases page](https://github.com/EUDAT-B2SHARE/releases) for more latest release information**
+***
+
 # B2HARE version 1.7.0
 Released 2016-01-29
 
