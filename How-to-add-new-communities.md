@@ -1,4 +1,4 @@
-**This page is deprecated! Go to the [B2SHARE Training material](https://github.com/EUDAT-Training/B2SHARE) for more information**
+**This page is deprecated! Go to the [B2SHARE Training material](https://github.com/EUDAT-Training/B2SHARE-Training/blob/master/deploy/12_Community_integration.md) for more information**
 ***
 
 1. Go to `b2share/simplestore/lib/simplestore_model/metadata`
