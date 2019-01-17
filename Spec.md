@@ -1,3 +1,6 @@
+*This page is deprecated!*
+***
+
 This page describes the specification for the B2SHARE service, describing what the service should provide. Differences to the actual behavior are considered bugs. The specification is also intended to be used as basis of a manual test plan.
 
 # 1. Web UI
