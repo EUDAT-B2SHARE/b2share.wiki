@@ -1,5 +1,14 @@
 Welcome to the B2SHARE Development wiki!
 
+General information
+-------------------
+For more general information about B2SHARE, please see the [EUDAT website](https://eudat.eu):
+- [B2SHARE general information](https://eudat.eu/services/userdoc/b2share)
+- [B2SHARE FAQ](https://eudat.eu/services/userdoc/b2share-faq)
+- [B2SHARE Usage](https://eudat.eu/services/userdoc/b2share-usage)
+- [B2SHARE Deployment](https://eudat.eu/services/userdoc/b2share-deployment)
+- [B2SHARE REST API](https://eudat.eu/services/userdoc/b2share-http-rest-api)
+
 B2SHARE Instances
 ------------------
 We run three publicly available B2SHARE instances managed by the CSC deployment team (@Kallio and @llehtine):
