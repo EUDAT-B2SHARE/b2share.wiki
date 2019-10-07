@@ -1,7 +1,5 @@
 ### Home
 
-- [B2SHARE About](https://github.com/EUDAT-B2SHARE/b2share/wiki/B2SHARE-About)
-- [B2SHARE FAQ](https://github.com/EUDAT-B2SHARE/b2share/wiki/B2SHARE-FAQ)
 - [Developer's corner](https://github.com/EUDAT-B2SHARE/b2share/wiki/Developer's-corner)
 - [Contributing](https://github.com/EUDAT-B2SHARE/b2share/wiki/Contributing)
 
